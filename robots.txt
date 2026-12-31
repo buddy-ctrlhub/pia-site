@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pia-digital-person.surge.sh/sitemap.xml

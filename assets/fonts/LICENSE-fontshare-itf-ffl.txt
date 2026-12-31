@@ -1,0 +1,45 @@
+Clash Display and Satoshi — license summary
+============================================
+
+These two families are published by the Indian Type Foundry (ITF) through
+Fontshare and are licensed under the ITF Free Font License (a closed-source
+EULA — it is NOT the SIL Open Font License).
+
+Official, binding license text:
+  https://www.fontshare.com/licenses/fs-1-1
+Retrieved and read on 2026-12-30. This file is a plain-language summary for
+our own records; the official text above governs.
+
+What it allows (section 01, Grant of License)
+- Use for personal or commercial purposes, free of charge, for an unlimited
+  period, at any scale, worldwide, in any media — including websites, mobile
+  and desktop applications, print, logos/wordmarks, video and games.
+- Self-hosting the font files on our own servers/infrastructure for our own
+  websites and applications, including through standard CSS @font-face.
+  Self-hosting is expressly permitted and recommended; using the Fontshare
+  API is optional. (This is exactly how Pia's site uses them.)
+- Embedding in applications and digital documents (documents must not allow
+  extracting the font for independent use).
+- Use on any number of devices; internal sharing among employees of one
+  organisation; a reasonable number of backup copies.
+- Crediting Indian Type Foundry / Fontshare is optional.
+
+What it forbids (sections 02 and 05)
+- Modifying the font software in any way without ITF's prior written
+  consent — including subsetting, format conversion, editing glyphs,
+  spacing/kerning, or altering font names/metadata. Keep the downloaded
+  woff2 files byte-identical (checksums in FONTS.md).
+- Redistributing the font files themselves, by any means, free or paid.
+- Giving the files to external designers, agencies, contractors or printers;
+  each third party must obtain their own copy directly from Fontshare.
+- Hosting the fonts so third parties can use them to create their own
+  content (e.g. as a selectable font in a SaaS product, design tool or
+  template editor), even if they cannot download the files.
+- Creating derivative works without prior written consent.
+
+Other terms
+- Provided "as is", without warranty; ITF is not liable for damages.
+- The Fontshare API is a convenience with no availability guarantee.
+- Breach can terminate the license; on termination all copies must be deleted.
+- Governed by the laws of India; courts in Ahmedabad, Gujarat have
+  exclusive jurisdiction.
