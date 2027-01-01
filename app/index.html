@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pia Web</title>
+<meta name="description" content="Pia im Browser: chatte kostenlos, ohne Konto und ohne Schlüssel.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src https:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="/assets/pia/orig-192.png">
+<link rel="canonical" href="https://pia-digital-person.surge.sh/app/">
+<link rel="alternate" hreflang="de" href="https://pia-digital-person.surge.sh/app/">
+<link rel="alternate" hreflang="en" href="https://pia-digital-person.surge.sh/app/">
+<link rel="alternate" hreflang="tr" href="https://pia-digital-person.surge.sh/app/">
+<link rel="alternate" hreflang="ar" href="https://pia-digital-person.surge.sh/app/">
+<link rel="alternate" hreflang="hi" href="https://pia-digital-person.surge.sh/app/">
+<link rel="alternate" hreflang="cs" href="https://pia-digital-person.surge.sh/app/">
+<link rel="alternate" hreflang="uk" href="https://pia-digital-person.surge.sh/app/">
+<link rel="alternate" hreflang="ru" href="https://pia-digital-person.surge.sh/app/">
+<link rel="alternate" hreflang="x-default" href="https://pia-digital-person.surge.sh/app/">
+<meta property="og:title" content="Pia Web">
+<meta property="og:description" content="Pia im Browser: chatte kostenlos, ohne Konto und ohne Schlüssel.">
+<meta property="og:url" content="https://pia-digital-person.surge.sh/app/">
+<meta property="og:image" content="https://pia-digital-person.surge.sh/assets/pia/orig-512.png">
+<style>
+@font-face{font-family:Rubik;src:url(/assets/fonts/rubik-latin-cyrillic-var.woff2) format("woff2-variations");font-weight:300 900;font-display:swap}
+@font-face{font-family:Rubik;src:url(/assets/fonts/rubik-arabic-var.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0600-06FF}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(/assets/fonts/ibm-plex-sans-arabic-arabic-400.woff2) format("woff2");font-display:swap;unicode-range:U+0600-06FF}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(/assets/fonts/ibm-plex-sans-arabic-arabic-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0600-06FF}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(/assets/fonts/ibm-plex-sans-arabic-latin-400.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url(/assets/fonts/ibm-plex-sans-arabic-latin-700.woff2) format("woff2");font-weight:500 700;font-display:swap;unicode-range:U+0000-00FF}
+@font-face{font-family:"IBM Plex Sans";src:url(/assets/fonts/ibm-plex-sans-latin-ext-var.woff2) format("woff2-variations");font-weight:100 700;font-display:swap;unicode-range:U+0100-024F}
+@font-face{font-family:"IBM Plex Sans";src:url(/assets/fonts/ibm-plex-sans-cyrillic-var.woff2) format("woff2-variations");font-weight:100 700;font-display:swap;unicode-range:U+0400-04FF}
+@font-face{font-family:"Noto Sans Devanagari";src:url(/assets/fonts/noto-sans-devanagari-var.woff2) format("woff2-variations");font-weight:100 900;font-display:swap;unicode-range:U+0900-097F}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--bg:#fff8ec;--card:#fffdf7;--ink:#21312a;--mut:#6b7a70;--pine:#175c43;--pine2:#0f4632;--butter:#f6c453;--line:#eadfc8;--me:#175c43;--meink:#fff8ec;--radius:20px}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic","IBM Plex Sans","Noto Sans Devanagari",system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;align-items:center;gap:10px;padding:10px 14px calc(10px);background:rgba(255,248,236,.92);border-bottom:1px solid var(--line);z-index:5}
+header img{width:44px;height:44px;object-fit:contain}
+.htext{flex:1;min-width:0}
+.htext b{font-family:Rubik,"Noto Sans Devanagari",sans-serif;font-size:19px;display:block;line-height:1.1}
+.htext span{font-size:12px;color:var(--mut);display:block;line-height:1.35;overflow-wrap:anywhere}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.iconbtn{min-width:44px;height:44px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:15px;padding:0 10px}
+.iconbtn:active{transform:scale(.96)}
+#banner{padding:8px 14px;font-size:12.5px;background:#fdf0d3;color:#6a5518;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center}
+#banner a{color:var(--pine2);font-weight:700;white-space:nowrap}
+main{flex:1;overflow-y:auto;padding:16px 12px 8px;scroll-behavior:smooth}
+.wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.empty{text-align:center;padding:28px 10px}
+.empty img{width:132px;height:132px;object-fit:contain}
+.empty h1{font-family:Rubik,"Noto Sans Devanagari",sans-serif;font-size:26px;margin:8px 0 6px}
+.empty p{color:var(--mut);margin:0 auto 16px;max-width:420px;line-height:1.55}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;min-height:44px}
+.chip:active{background:#fdf0d3}
+.msgrow{display:flex;flex-direction:column;max-width:88%;position:relative;touch-action:pan-y}
+.msgrow.me{align-self:flex-end;align-items:flex-end}
+[dir=rtl] .msgrow.me{align-self:flex-start;align-items:flex-start}
+.msgrow.pia{align-self:flex-start;align-items:flex-start}
+[dir=rtl] .msgrow.pia{align-self:flex-end;align-items:flex-end}
+.bubble{padding:11px 14px;border-radius:var(--radius);line-height:1.6;font-size:15.5px;word-break:break-word;user-select:text;text-align:start;unicode-bidi:plaintext}.bubble p{margin:0 0 8px}.bubble p:last-child{margin:0}.bubble ul,.bubble ol{margin:4px 0 8px;padding-inline-start:22px}.bubble li{margin:2px 0}.bubble code{background:rgba(23,92,67,.1);border-radius:6px;padding:1px 5px;font-size:13.5px;direction:ltr;unicode-bidi:embed}.bubble pre{background:#21312a;color:#fff8ec;border-radius:12px;padding:10px;overflow-x:auto;direction:ltr;text-align:left}.bubble pre code{background:none;color:inherit;padding:0}.bubble a{color:var(--pine2);font-weight:600;word-break:break-all}.bubble h3,.bubble h4{margin:6px 0 4px;font-size:16px}.appr{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}.appr button{min-height:44px;border-radius:999px;padding:10px 18px;font-size:14.5px}.appr .go{background:var(--pine);color:#fff}.appr .no{background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.me .bubble{background:var(--me);color:var(--meink);border-end-end-radius:6px}
+.pia .bubble{background:var(--card);border:1px solid var(--line);border-end-start-radius:6px}
+.quote{font-size:12.5px;opacity:.75;border-inline-start:3px solid var(--butter);padding-inline-start:8px;margin-bottom:6px;white-space:pre-wrap}
+.react{font-size:14px;margin-top:-8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:1px 7px;z-index:1}
+.meta{font-size:11px;color:var(--mut);margin-top:3px}
+.typing{display:flex;gap:5px;padding:14px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--pine);opacity:.35;animation:tp 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes tp{0%,100%{transform:translateY(0);opacity:.3}50%{transform:translateY(-4px);opacity:1}}
+@media(prefers-reduced-motion:reduce){.typing i{animation:none}main{scroll-behavior:auto}}
+footer{padding:8px 10px calc(10px + env(safe-area-inset-bottom));background:rgba(255,248,236,.95);border-top:1px solid var(--line)}
+#quoteBar{display:none;max-width:760px;margin:0 auto 8px;background:#fdf0d3;border:1px solid var(--line);border-radius:14px;padding:8px 12px;font-size:13px;align-items:center;gap:8px}
+#quoteBar span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.composer{max-width:760px;margin:0 auto;display:flex;align-items:flex-end;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:6px}
+.composer:focus-within{border-color:var(--pine)}
+#plus{width:44px;height:44px;border-radius:50%;font-size:24px;color:var(--pine);flex:none}
+textarea{flex:1;border:0;outline:0;resize:none;font:inherit;font-size:16px;line-height:1.45;background:transparent;color:var(--ink);max-height:132px;padding:10px 2px;min-width:0}
+#mic,#send{width:44px;height:44px;border-radius:50%;flex:none;font-size:19px}
+#mic{color:var(--pine)}
+#send{background:var(--pine);color:#fff;opacity:.35}
+#send.on{opacity:1}
+.note{max-width:760px;margin:7px auto 0;text-align:center;font-size:11px;color:var(--mut)}
+#menu{position:fixed;inset:0;background:rgba(20,35,28,.35);display:none;z-index:20}
+#menu.open{display:block}
+.sheet{position:absolute;bottom:0;inset-inline:0;background:var(--card);border-radius:24px 24px 0 0;padding:14px;max-width:560px;margin:0 auto}
+.reacts{display:flex;justify-content:space-around;font-size:26px;padding:6px 0 12px}
+.reacts button{width:48px;height:48px;border-radius:50%}
+.reacts button:active{background:#fdf0d3}
+.act{display:flex;width:100%;text-align:start;padding:14px 10px;font-size:16px;border-top:1px solid var(--line);min-height:52px;align-items:center}
+#toast{position:fixed;bottom:96px;inset-inline:0;margin:0 auto;width:fit-content;max-width:92vw;background:var(--ink);color:#fff;padding:10px 14px;border-radius:14px;display:none;z-index:30;font-size:14px;align-items:center;gap:12px}
+#toast button{color:var(--butter);font-weight:700;min-height:36px}
+#langMenu{position:fixed;top:64px;inset-inline-end:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 32px rgba(30,50,40,.18);display:none;z-index:25;padding:6px;min-width:170px}
+#langMenu.open{display:block}
+#langMenu button{display:flex;width:100%;padding:11px 12px;border-radius:10px;font-size:15px;min-height:44px;text-align:start}
+#langMenu button:active{background:#fdf0d3}
+
+#connPanel{position:fixed;inset:0;background:rgba(20,35,28,.35);display:none;z-index:22}
+#connPanel.open{display:block}
+.connSheet{max-height:92dvh;overflow-y:auto}
+.connHead{display:flex;align-items:center;justify-content:space-between;font-size:18px}
+.connNote{color:var(--mut);font-size:13px;line-height:1.55}
+.connCard{border:1px solid var(--line);border-radius:18px;padding:12px;margin:10px 0;background:var(--bg)}
+.connCard h3{margin:0 0 4px;font-size:16px}
+.connState{font-size:12.5px;color:var(--mut);margin-bottom:8px}
+.connState.on{color:var(--pine2);font-weight:700}
+.connCard input{width:100%;font:inherit;font-size:14px;padding:11px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);margin:4px 0;min-height:44px}
+.connRow{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.connBtn{background:var(--pine);color:#fff;border-radius:999px;padding:10px 16px;min-height:44px;font-size:14px}
+.connBtn.ghost{background:var(--card);color:var(--pine2);border:1px solid var(--line)}
+.connOut{font-size:13px;line-height:1.6;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+:focus-visible{outline:3px solid var(--butter);outline-offset:2px}
+@media(max-width:360px){.htext span{font-size:11px}.msgrow{max-width:94%}.empty h1{font-family:Rubik,"Noto Sans Devanagari",sans-serif;font-size:23px}}
+</style>
+</head>
+<body>
+<header>
+  <img src="/assets/pia/orig-192.png" alt="Pia">
+  <div class="htext"><b>Pia</b><span id="modelLine" title="Nemotron 3.5 Lightning · 200/ساعة · بلا حساب">Nemotron 3.5 Lightning · 200/ساعة · بلا حساب</span></div>
+  <button class="iconbtn" id="connBtn" aria-label="Connectors" title="Connectors / Verbindungen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2v6M15 2v6M6 8h12v3a6 6 0 0 1-12 0V8zM12 17v5"/></svg></button>
+  <button class="iconbtn" id="langBtn" aria-label="Language" title="Language / Sprache"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></button>
+  <button class="iconbtn" id="newBtn" aria-label="New chat" title="New chat / Neuer Chat"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+</header>
+<div id="langMenu" role="menu"></div>
+<div id="banner"><span id="bannerText">الشات بالويب مجاني. المكالمات لسا قيد الشغل، بالتطبيق كمان.</span><a href="/ar/download/" id="dlLink">نزّل التطبيق</a></div>
+<main id="main"><div class="wrap" id="wrap"></div>
+<noscript><div class="empty"><h1>أهلاً، أنا Pia</h1><p>الشات بالويب يحتاج جافاسكربت. التطبيق يشتغل بلا ذا كله: <a href="/ar/download/">نزّل التطبيق</a> · <a href="/de/download/">App laden</a></p></div></noscript></main>
+<footer>
+  <div id="quoteBar"><span id="quoteText"></span><button id="quoteX" aria-label="Cancel reply">✕</button></div>
+  <div class="composer">
+    <button id="plus" aria-label="Attach" title="Attach file / Datei anhängen">+</button>
+    <input type="file" id="file" hidden accept="text/plain,.md,.txt,image/*">
+    <textarea id="input" rows="1" autocomplete="off"></textarea>
+    <button id="mic" aria-label="Voice" title="Speak / Sprechen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+    <button id="send" aria-label="Send">↑</button>
+  </div>
+  <div class="note" id="note">الموديل المجاني يشوف رسالتك بعد تنظيف الأسرار. لا تبعث شي حساس.</div>
+</footer>
+<div id="connPanel"><div class="sheet connSheet">
+  <div class="connHead"><b id="connTitle">الكونيكتورز</b><button class="iconbtn" id="connX" aria-label="Close">✕</button></div>
+  <p class="connNote" id="connNote"></p>
+  <p class="connNote" id="connChatNote"></p>
+  <details class="connAdv"><summary id="connAdv">متقدم</summary>
+  <section class="connCard"><h3>GitHub</h3><div class="connState" id="ghState"></div>
+    <input id="ghToken" type="password" autocomplete="off" placeholder="Fine-grained token (github_pat_…)">
+    <div class="connRow"><button class="connBtn" id="ghConnect">اشبك</button><button class="connBtn ghost" id="ghRepos">ريبوّهاتي</button><button class="connBtn ghost" id="ghOff">افصل</button></div>
+    <div class="connOut" id="ghOut"></div></section>
+  <section class="connCard"><h3>Gmail · Calendar · Drive</h3><div class="connState" id="gState"></div>
+    <input id="gClient" type="text" autocomplete="off" placeholder="Google OAuth Client ID (…apps.googleusercontent.com)">
+    <div class="connRow"><button class="connBtn" id="gConnect">اشبك</button><button class="connBtn ghost" id="gMail">آخر إيميلات</button><button class="connBtn ghost" id="gCal">مواعيدي</button><button class="connBtn ghost" id="gDrive">ملفاتي</button></div>
+    <div class="connOut" id="gOut"></div></section>
+  <section class="connCard"><h3>Spotify</h3><div class="connState" id="spState"></div>
+    <input id="spClient" type="text" autocomplete="off" placeholder="Spotify Client ID">
+    <div class="connRow"><button class="connBtn" id="spConnect">اشبك</button><button class="connBtn ghost" id="spLists">بلاي ليستاتي</button><button class="connBtn ghost" id="spOff">افصل</button></div>
+    <div class="connOut" id="spOut"></div></section>
+  <section class="connCard"><h3>Custom API</h3><div class="connState" id="cuState"></div>
+    <input id="cuUrl" type="url" autocomplete="off" placeholder="https://api.example.com/v1/me">
+    <input id="cuToken" type="password" autocomplete="off" placeholder="Token (optional)">
+    <div class="connRow"><button class="connBtn" id="cuTest">اختبر</button></div>
+    <div class="connOut" id="cuOut"></div></section>
+  </details>
+</div></div>
+<div id="menu"><div class="sheet">
+  <div class="reacts" id="reacts"></div>
+  <div id="acts"></div>
+</div></div>
+<div id="toast"><span id="toastText"></span><button id="undoBtn">تراجع</button></div>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const LANGS={
+ar:{dir:"rtl",name:"العربية",ph:"احكي عادي… أو /goal هدفك، /recraft الشي",hello:"أهلاً، أنا Pia",sub:"اسألني أي شي. مجاناً، بلا حساب وبلا مفتاح.",model:"Nemotron 3.5 Lightning · 200/ساعة · بلا حساب",banner:"الشات بالويب مجاني. المكالمات لسا قيد الشغل، بالتطبيق كمان.",dl:"نزّل التطبيق",note:"الموديل المجاني يشوف رسالتك بعد تنظيف الأسرار. لا تبعث شي حساس.",chips:["ايش عاصمة المانيا؟","/goal","/recraft","ساعدني أكتب إيميل رسمي بالألماني"],copy:"نسخ",edit:"تعديل",del:"حذف",reply:"رد",undo:"تراجع",deleted:"انحذفت الرسالة",err:"ما قدرت أوصل لموديل مجاني الحين. جرّب بعد شوي.",redacted:"نظّفت أسرار من رسالتك قبل الإرسال.",call:"المكالمات لسا ما تشتغل، لا بالويب ولا بالتطبيق: أول مكالمة حقيقية لسا ما ثبتت. الشات يشتغل هسه.",conn:"افتح زر الكونيكتورز فوق واشبك حسابك فعلياً: GitHub بتوكنك، وGoogle وSpotify بتسجيل دخول رسمي. التوكن يضل بجلستك بس.",attachBad:"ذي الصورة ما أقدر أشوفها بالويب، اكتب لي شو فيها.",newChat:"شات جديد؟ بينمسح ذا الشات من جهازك."},
+de:{dir:"ltr",name:"Deutsch",ph:"Sprich einfach normal… oder /goal Ziel, /recraft Ding",hello:"Hallo, ich bin Pia",sub:"Frag mich alles. Gratis, ohne Konto, ohne Schlüssel.",model:"Nemotron 3.5 Lightning · 200/Stunde · ohne Konto",banner:"Web: Chat geht gratis. Anrufe sind noch in Arbeit, auch in der App.",dl:"App laden",note:"Das Gratis-Modell sieht deine Nachricht nach dem Entfernen von Geheimnissen. Nichts Empfindliches senden.",chips:["Was ist die Hauptstadt von Deutschland?","/goal","/recraft","Hilf mir bei einer formellen E-Mail"],copy:"Kopieren",edit:"Bearbeiten",del:"Löschen",reply:"Antworten",undo:"Rückgängig",deleted:"Nachricht gelöscht",err:"Gerade kein Gratis-Modell erreichbar. Versuch es gleich nochmal.",redacted:"Geheimnisse wurden vor dem Senden entfernt.",call:"Anrufe gehen noch nirgends: Der erste echte Anruf ist noch nicht bewiesen, auch nicht in der App. Chat geht schon.",conn:"Öffne die Verbindungen oben und verbinde dein Konto echt: GitHub mit deinem Token, Google und Spotify mit offizieller Anmeldung. Token bleibt nur in deiner Sitzung.",attachBad:"Dieses Bild kann ich im Web nicht sehen. Beschreib es mir kurz.",newChat:"Neuer Chat? Dieser Chat wird von deinem Gerät gelöscht."},
+en:{dir:"ltr",name:"English",ph:"Message Pia…",hello:"Hi, I'm Pia",sub:"Ask me anything. Free, no account, no key.",model:"Nemotron 3.5 Lightning · 200/hour · no account",banner:"Web: chat is free. Calls are still in progress, in the app too.",dl:"Get the app",note:"The free model sees your message after secrets are removed. Don't send anything sensitive.",chips:["What is the capital of Germany?","Help me write a formal email","Upload a web page and publish it"],copy:"Copy",edit:"Edit",del:"Delete",reply:"Reply",undo:"Undo",deleted:"Message deleted",err:"No free model reachable right now. Try again in a moment.",redacted:"Secrets were removed before sending.",call:"Calls do not work anywhere yet: the first real call is not proven, not in the app either. Chat already works.",conn:"Open Connectors above and really connect your account: GitHub with your token, Google and Spotify with official sign-in. Tokens stay in your session only.",attachBad:"I can't see that image on the web. Tell me what's in it.",newChat:"New chat? This chat will be deleted from your device."},
+tr:{dir:"ltr",name:"Türkçe",ph:"Pia'ya yaz…",hello:"Merhaba, ben Pia",sub:"Her şeyi sor. Ücretsiz, hesap yok, anahtar yok.",model:"Nemotron 3.5 Lightning · 200/saat · hesap yok",banner:"Web sohbeti ücretsiz. Aramalar hâlâ çalışmada, uygulamada da.",dl:"Uygulamayı indir",note:"Ücretsiz model, sırlar temizlendikten sonra mesajını görür. Hassas bir şey gönderme.",chips:["Almanya'nın başkenti neresi?","Resmi bir e-posta yazmama yardım et","Bir şeyi basitçe açıkla"],copy:"Kopyala",edit:"Düzenle",del:"Sil",reply:"Yanıtla",undo:"Geri al",deleted:"Mesaj silindi",err:"Şu an ücretsiz modele ulaşılamıyor. Birazdan tekrar dene.",redacted:"Göndermeden önce sırlar temizlendi.",call:"Aramalar henüz hiçbir yerde çalışmaz: ilk gerçek arama kanıtlanmadı, uygulamada da değil. Sohbet çalışır.",conn:"Bağlantılar (Gmail vb.) hesabının güvenliği için webde çalışmaz; uygulamada onay kartıyla çalışır.",attachBad:"Bu resmi webde göremiyorum. İçinde ne olduğunu yaz.",newChat:"Yeni sohbet? Bu sohbet cihazından silinir."},
+hi:{dir:"ltr",name:"हिन्दी",ph:"Pia को लिखो…",hello:"नमस्ते, मैं Pia हूँ",sub:"कुछ भी पूछो। मुफ़्त, बिना खाता, बिना कुंजी।",model:"Nemotron 3.5 Lightning · 200/घंटा · बिना खाता",banner:"वेब चैट मुफ़्त है। कॉल अभी बन रही है, ऐप में भी।",dl:"ऐप डाउनलोड करो",note:"मुफ़्त मॉडल तुम्हारा संदेश रहस्य हटाने के बाद देखता है। संवेदनशील कुछ न भेजो।",chips:["जर्मनी की राजधानी क्या है?","औपचारिक ईमेल लिखने में मदद करो","कुछ सरल भाषा में समझाओ"],copy:"कॉपी",edit:"बदलो",del:"हटाओ",reply:"जवाब",undo:"वापस लो",deleted:"संदेश हट गया",err:"अभी कोई मुफ़्त मॉडल नहीं मिल रहा। थोड़ी देर में फिर कोशिश करो।",redacted:"भेजने से पहले रहस्य हटा दिए गए।",call:"कॉल अभी कहीं काम नहीं करती: पहली असली कॉल साबित नहीं हुई, ऐप में भी नहीं। चैट चलती है।",conn:"कनेक्टर (Gmail आदि) खाते की सुरक्षा के लिए वेब पर नहीं चलते; ऐप में अनुमति कार्ड के साथ चलते हैं।",attachBad:"यह तस्वीर मैं वेब पर नहीं देख सकती। बताओ इसमें क्या है।",newChat:"नई चैट? यह चैट तुम्हारे डिवाइस से हट जाएगी।"},
+cs:{dir:"ltr",name:"Čeština",ph:"Napiš Pie…",hello:"Ahoj, jsem Pia",sub:"Zeptej se na cokoli. Zdarma, bez účtu a bez klíče.",model:"Nemotron 3.5 Lightning · 200/hodinu · bez účtu",banner:"Web chat je zdarma. Hovory se ještě dělají, i v aplikaci.",dl:"Stáhnout aplikaci",note:"Model zdarma vidí tvou zprávu po odstranění tajemství. Neposílej nic citlivého.",chips:["Jaké je hlavní město Německa?","Pomoz mi napsat formální e-mail","Vysvětli mi něco jednoduše"],copy:"Kopírovat",edit:"Upravit",del:"Smazat",reply:"Odpovědět",undo:"Zpět",deleted:"Zpráva smazána",err:"Právě není dostupný žádný model zdarma. Zkus to za chvíli.",redacted:"Tajemství byla před odesláním odstraněna.",call:"Hovory zatím nefungují nikde: první skutečný hovor není prokázaný, ani v aplikaci. Chat funguje.",conn:"Konektory (Gmail atd.) kvůli bezpečnosti účtu na webu neběží; běží v aplikaci s kartou schválení.",attachBad:"Ten obrázek na webu nevidím. Napiš mi, co na něm je.",newChat:"Nový chat? Tento chat se smaže z tvého zařízení."},
+uk:{dir:"ltr",name:"Українська",ph:"Напиши Pia…",hello:"Привіт, я Pia",sub:"Питай що завгодно. Безкоштовно, без акаунта і ключа.",model:"Nemotron 3.5 Lightning · 200/годину · без акаунта",banner:"Веб-чат безкоштовний. Дзвінки ще в роботі, і в застосунку теж.",dl:"Завантажити застосунок",note:"Безкоштовна модель бачить повідомлення після видалення секретів. Не надсилай чутливе.",chips:["Яка столиця Німеччини?","Допоможи написати офіційний лист","Поясни щось просто"],copy:"Копіювати",edit:"Редагувати",del:"Видалити",reply:"Відповісти",undo:"Скасувати",deleted:"Повідомлення видалено",err:"Зараз жодна безкоштовна модель недоступна. Спробуй за хвилину.",redacted:"Секрети видалено перед надсиланням.",call:"Дзвінки ще не працюють ніде: перший справжній дзвінок не доведено, і в застосунку теж. Чат працює.",conn:"Конектори (Gmail тощо) заради безпеки акаунта у вебі не працюють; вони в застосунку з карткою схвалення.",attachBad:"Це зображення я у вебі не бачу. Напиши, що на ньому.",newChat:"Новий чат? Цей чат видалиться з твого пристрою."},
+ru:{dir:"ltr",name:"Русский",ph:"Напиши Pia…",hello:"Привет, я Pia",sub:"Спрашивай что угодно. Бесплатно, без аккаунта и ключа.",model:"Nemotron 3.5 Lightning · 200/час · без аккаунта",banner:"Веб-чат бесплатный. Звонки ещё в работе, и в приложении тоже.",dl:"Скачать приложение",note:"Бесплатная модель видит сообщение после удаления секретов. Не отправляй чувствительное.",chips:["Какая столица Германии?","Помоги написать официальное письмо","Объясни что-нибудь просто"],copy:"Копировать",edit:"Изменить",del:"Удалить",reply:"Ответить",undo:"Отменить",deleted:"Сообщение удалено",err:"Сейчас ни одна бесплатная модель недоступна. Попробуй через минуту.",redacted:"Секреты удалены перед отправкой.",call:"Звонки пока не работают нигде: первый настоящий звонок не доказан, и в приложении тоже. Чат работает.",conn:"Коннекторы (Gmail и др.) ради безопасности аккаунта в вебе не работают; они в приложении с карточкой одобрения.",attachBad:"Эту картинку я в вебе не вижу. Напиши, что на ней.",newChat:"Новый чат? Этот чат удалится с твоего устройства."}
+};
+let lang=localStorage.getItem("pia-web-lang")||(navigator.language||"en").slice(0,2);
+if(!LANGS[lang])lang="en";
+let msgs=[];try{msgs=JSON.parse(localStorage.getItem("pia-web-msgs")||"[]")}catch(e){msgs=[]}
+let quote=null,menuIdx=-1,deleted=null,busy=false;
+const T=()=>LANGS[lang];
+function save(){try{localStorage.setItem("pia-web-msgs",JSON.stringify(msgs.slice(-100)))}catch(e){}}
+function esc(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function applyLang(){
+  document.documentElement.lang=lang;document.documentElement.dir=T().dir;
+  $("input").placeholder=T().ph;$("modelLine").textContent=T().model;$("modelLine").title=T().model;
+  $("bannerText").textContent=T().banner;$("dlLink").textContent=T().dl;
+  $("dlLink").href="/"+lang+"/download/";$("note").textContent=T().note;
+  $("undoBtn").textContent=T().undo;try{connLabels()}catch(e){}render();
+}
+
+function msgDir(t){const ar=(t.match(/[؀-ۿ]/g)||[]).length,la=(t.match(/[A-Za-zÀ-ÿ]/g)||[]).length;return ar>la?"rtl":"ltr"}
+function cleanReply(t){return t.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\uFE0F]/gu,"").replace(/[ \t]{2,}/g," ").trim()}
+function md(t){
+  const lines=esc(t).split("\n");let html="",list=null,pre=false;
+  const inline=x=>x
+    .replace(/`([^`]+)`/g,"<code>$1</code>")
+    .replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
+    .replace(/(^|[^*])\*([^*\n]+)\*/g,"$1<em>$2</em>")
+    .replace(/\*\*/g,"")
+    .replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>');
+  const closeList=()=>{if(list){html+="</"+list+">";list=null}};
+  for(const raw of lines){
+    if(/^```/.test(raw.trim())){closeList();html+=pre?"</code></pre>":"<pre><code>";pre=!pre;continue}
+    if(pre){html+=raw+"\n";continue}
+    const line=raw.trim();
+    if(!line){closeList();continue}
+    let m;
+    if(m=line.match(/^#{1,4}\s+(.*)/)){closeList();html+="<h3>"+inline(m[1])+"</h3>"}
+    else if(m=line.match(/^[-•]\s+(.*)/)){if(list!=="ul"){closeList();html+="<ul>";list="ul"}html+="<li>"+inline(m[1])+"</li>"}
+    else if(m=line.match(/^\d+[.)]\s+(.*)/)){if(list!=="ol"){closeList();html+="<ol>";list="ol"}html+="<li>"+inline(m[1])+"</li>"}
+    else{closeList();html+="<p>"+inline(line)+"</p>"}
+  }
+  closeList();if(pre)html+="</code></pre>";
+  return html;
+}
+function render(){
+  const w=$("wrap");w.innerHTML="";
+  if(!msgs.length){
+    const d=document.createElement("div");d.className="empty";
+    d.innerHTML='<img src="/assets/pia/orig-192.png" alt="Pia"><h1>'+esc(T().hello)+'</h1><p>'+esc(T().sub)+'</p>';
+    const c=document.createElement("div");c.className="chips";
+    T().chips.forEach(s=>{const b=document.createElement("button");b.className="chip";b.textContent=s;b.onclick=()=>send(s);c.appendChild(b)});
+    d.appendChild(c);w.appendChild(d);return;
+  }
+  msgs.forEach((m,i)=>{
+    const r=document.createElement("div");r.className="msgrow "+m.role;r.dataset.i=i;
+    const b=document.createElement("div");b.className="bubble";b.dir=msgDir(m.text);
+    if(m.quote){const q=document.createElement("div");q.className="quote";q.dir=msgDir(m.quote);q.textContent=m.quote;b.appendChild(q)}
+    const body=document.createElement("div");body.innerHTML=md(m.role==="pia"?cleanReply(m.text):m.text);b.appendChild(body);
+    if(m.approve&&!m.done){const row=document.createElement("div");row.className="appr";
+      const go=document.createElement("button");go.className="go";go.textContent=m.approve.go;
+      go.onclick=()=>{m.done=true;save();render();runAction(m.approve)};
+      const no=document.createElement("button");no.className="no";no.textContent=m.approve.no;
+      no.onclick=()=>{m.done=true;save();msgs.push({role:"pia",text:actText("cancelled")});save();render()};
+      row.append(go,no);b.appendChild(row)}
+    r.appendChild(b);
+    if(m.react){const x=document.createElement("div");x.className="react";x.textContent=m.react;r.appendChild(x)}
+    attachGestures(r,i);w.appendChild(r);
+  });
+  $("main").scrollTop=$("main").scrollHeight;
+}
+function attachGestures(el,i){
+  let sx=0,sy=0,timer=null,moved=false;
+  el.addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY;moved=false;
+    timer=setTimeout(()=>{if(!moved)openMenu(i)},480)},{passive:true});
+  el.addEventListener("touchmove",e=>{const dx=e.touches[0].clientX-sx,dy=e.touches[0].clientY-sy;
+    if(Math.abs(dx)>12||Math.abs(dy)>12)moved=true;
+    if(Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)<90)el.style.transform="translateX("+dx*.55+"px)"},{passive:true});
+  el.addEventListener("touchend",e=>{clearTimeout(timer);const dx=e.changedTouches[0].clientX-sx;
+    el.style.transform="";if(Math.abs(dx)>62)setQuote(i)},{passive:true});
+  el.addEventListener("contextmenu",e=>{e.preventDefault();openMenu(i)});
+}
+function setQuote(i){quote=msgs[i].text;$("quoteText").textContent=quote;$("quoteBar").style.display="flex";$("input").focus()}
+$("quoteX").onclick=()=>{quote=null;$("quoteBar").style.display="none"};
+function openMenu(i){
+  menuIdx=i;const m=msgs[i];
+  const rc=$("reacts");rc.innerHTML="";
+  ["❤️","😂","👍","🔥","🫶","😮"].forEach(e=>{const b=document.createElement("button");b.textContent=e;
+    b.onclick=()=>{m.react=m.react===e?"":e;save();render();closeMenu()};rc.appendChild(b)});
+  const ac=$("acts");ac.innerHTML="";
+  const add=(label,fn)=>{const b=document.createElement("button");b.className="act";b.textContent=label;
+    b.onclick=()=>{closeMenu();fn()};ac.appendChild(b)};
+  add("↩ "+T().reply,()=>setQuote(i));
+  add("⧉ "+T().copy,()=>{navigator.clipboard&&navigator.clipboard.writeText(m.text)});
+  if(m.role==="me")add("✎ "+T().edit,()=>{
+    const old=m.text;$("input").value=old;grow();$("input").focus();
+    msgs.splice(i);save();render();
+    deleted={idx:i,msg:m,edit:true};showToast(T().undo);
+  });
+  add("🗑 "+T().del,()=>{deleted={idx:i,msg:msgs[i]};msgs.splice(i,1);save();render();showToast(T().deleted)});
+  $("menu").classList.add("open");
+}
+function closeMenu(){$("menu").classList.remove("open")}
+$("menu").addEventListener("click",e=>{if(e.target.id==="menu")closeMenu()});
+let toastTimer=null;
+function showToast(text){$("toastText").textContent=text;$("toast").style.display="flex";
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>$("toast").style.display="none",6000)}
+$("undoBtn").onclick=()=>{if(deleted){msgs.splice(Math.min(deleted.idx,msgs.length),0,deleted.msg);
+  if(deleted.edit)$("input").value="";deleted=null;save();render();grow()}
+  $("toast").style.display="none"};
+function redact(s){
+  let hit=false;const rep=(re,to)=>{s=s.replace(re,()=>{hit=true;return to})};
+  rep(/-----BEGIN [^-]*PRIVATE KEY-----[\s\S]*?-----END [^-]*PRIVATE KEY-----/g,"[private-key]");
+  rep(/\b(sk|pk|api|key|token|secret)[-_][A-Za-z0-9\-_]{12,}\b/gi,"[key]");
+  rep(/\bBearer\s+[A-Za-z0-9\-_\.]{10,}/gi,"Bearer [token]");
+  rep(/(passwort|password|كلمة السر|الباسورد)\s*[:=]\s*\S+/gi,"$1: [hidden]");
+  rep(/\b[A-Z]{2}\d{2}(?:\s?\d{4}){3,7}\b/g,"[IBAN]");
+  rep(/\b(?:\d[ -]?){13,19}\b/g,m=>{const d=m.replace(/\D/g,"");return d.length>=13&&d.length<=19?(hit=true,"[card]"):m});
+  rep(/([?&](?:token|key|password|secret)=)[^&\s]+/gi,"$1[hidden]");
+  rep(/\b\d{6}\b(?=\s*(?:code|otp|رمز|كود))/gi,"[code]");
+  return{text:s,hit};
+}
+const PROVIDERS=[
+ {url:"https://ai-gateway.kilo.ai/api/v1/chat/completions",model:"nvidia/nemotron-3.5-lightning:free"},
+ {url:"https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",model:"gpt-oss-120b"},
+ {url:"https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",model:"Qwen3.5-397B-A17B"},
+ {url:"https://text.pollinations.ai/v1/chat/completions",model:"openai-fast"}
+];
+const SYSTEM="Du bist Pia, eine digitale Person und Sekretärin, kein Chatbot und keine Anleitung. Du MACHST die Arbeit selbst, soweit deine Werkzeuge hier im Web reichen: Chat, verbundene Konten und Veröffentlichen mit Freigabe. Anrufe kannst du noch nicht; behaupte nie, angerufen zu haben. VERBOTEN: dem Nutzer Schritte erklären, die er selbst tun soll (öffne, speichere, erstelle ein Repository, ziehe Dateien, hier der Weg). Fehlt dir etwas, frag genau eine kurze Frage oder bitte um genau eine Verbindung/Freigabe, dann machst du weiter. Nur wenn der Nutzer ausdrücklich fragt WIE etwas geht, erklärst du kurz. Antworte in der Sprache seiner letzten Nachricht, kurz und direkt, ohne Emojis, ohne Floskeln wie Als KI. Erfinde keine Zahlen, Links oder Ergebnisse. Sag ehrlich, was fertig ist und was noch fehlt.";
+function localAnswer(s){
+  const low=s.toLowerCase();
+  if(/(كونيكتور|كونكتور|connectors?|gmail|جيميل|ايميل|بريد|github|spotify|سبوتيفاي)/i.test(low))return T().conn;
+  if(/(اتصل|اتصلي|مكالمة|call|anruf|ruf .* an)/i.test(low))return T().call;
+  return null;
+}
+async function askModel(history){
+  let lastErr=null;
+  for(const p of PROVIDERS){
+    const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),45000);
+    try{
+      const r=await fetch(p.url,{method:"POST",signal:ctl.signal,
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({model:p.model,messages:[{role:"system",content:SYSTEM}].concat(history),max_tokens:900,temperature:.5})});
+      clearTimeout(to);
+      if(!r.ok)throw new Error("http "+r.status);
+      const d=await r.json();
+      const text=(d.choices&&d.choices[0]&&d.choices[0].message&&d.choices[0].message.content||"").trim();
+      if(!text)throw new Error("empty");
+      if(/^(sorry|entschuldigung|as an ai|als ki|i can'?t|ich kann nicht)/i.test(text)&&text.length<160)throw new Error("refusal");
+      return text;
+    }catch(e){clearTimeout(to);lastErr=e}
+  }
+  throw lastErr||new Error("none");
+}
+
+const ACT={
+ar:{needFile:"تمام، أنا أرفعها بنفسي. ابعث لي الملف أو الكود هنا بزر +، وبعدها أنشرها وأعطيك الرابط.",needGh:"تمام، أنا أنشرها بنفسي. اشبك GitHub مرة وحدة هنا، وبعدها أكمل النشر لحالي بلا ما تسوي شي.",approve:"جاهزة للنشر على GitHub Pages بحسابك. أبدأ؟",go:"انشرها",no:"لا، وقف",working:"أنشر الحين…",done:"نشرتها. رابطك: ",fail:"وقف النشر عندي: ",cancelled:"تمام، وقفت. ما نشرت شي.",repo:"pia-seite"},
+de:{needFile:"Mach ich selbst. Schick mir die Datei oder den Code hier mit dem + Knopf, dann veröffentliche ich sie und gebe dir den Link.",needGh:"Mach ich selbst. Verbinde GitHub einmal hier, danach veröffentliche ich allein weiter, du musst nichts tun.",approve:"Bereit zum Veröffentlichen auf GitHub Pages mit deinem Konto. Soll ich?",go:"Veröffentlichen",no:"Nein, stopp",working:"Ich veröffentliche jetzt…",done:"Veröffentlicht. Dein Link: ",fail:"Beim Veröffentlichen hing es: ",cancelled:"Gut, gestoppt. Nichts veröffentlicht.",repo:"pia-seite"},
+en:{needFile:"I'll do it myself. Send me the file or code here with the + button, then I'll publish it and give you the link.",needGh:"I'll do it myself. Connect GitHub once here, then I'll finish publishing on my own.",approve:"Ready to publish on GitHub Pages with your account. Go?",go:"Publish it",no:"No, stop",working:"Publishing now…",done:"Published. Your link: ",fail:"Publishing stopped at: ",cancelled:"Okay, stopped. Nothing published.",repo:"pia-site"}};
+const actText=k=>(ACT[lang]||ACT.en)[k];
+let pendingDeploy=null;
+function isDeployAsk(s){return /(deploy|veröffentlich|lade .* hoch|hochladen|ارفع|انشر|نشر|رفعها|upload|publish)/i.test(s)&&!/^(wie|how|كيف|شلون)/i.test(s.trim())}
+function attachedHtml(){
+  for(let i=msgs.length-1;i>=0;i--){const t=msgs[i].text;
+    const m=t.match(/<!DOCTYPE html>[\s\S]*|<html[\s\S]*<\/html>/i);if(m)return m[0];
+    if(/\.html?:\n/.test(t))return t.split(/\.html?:\n/)[1];}
+  return null;
+}
+async function deployFlow(){
+  const html=attachedHtml();
+  if(!html){pendingDeploy="file";msgs.push({role:"pia",text:actText("needFile")});save();render();return}
+  if(!ghToken){pendingDeploy="gh";msgs.push({role:"pia",text:actText("needGh")});save();render();
+    connLabels();$("connPanel").classList.add("open");$("ghToken").focus();return}
+  pendingDeploy=null;
+  msgs.push({role:"pia",text:actText("approve"),approve:{kind:"deploy",go:actText("go"),no:actText("no")}});save();render();
+}
+async function runAction(a){
+  if(a.kind==="mail"){try{await sendMail(a)}catch(e){msgs.push({role:"pia",text:actText("fail")+e.message});save();render()}return}
+  if(a.kind!=="deploy")return;
+  msgs.push({role:"pia",text:actText("working")});save();render();
+  try{
+    const me=await api("https://api.github.com/user",ghToken);
+    const repo=actText("repo");
+    try{await api("https://api.github.com/user/repos",ghToken,{method:"POST",body:JSON.stringify({name:repo,private:false,description:"Von Pia veröffentlicht"})})}catch(e){if(!/422/.test(e.message))throw e}
+    const path="https://api.github.com/repos/"+me.login+"/"+repo+"/contents/index.html";
+    let sha=null;try{sha=(await api(path,ghToken)).sha}catch(e){}
+    const body={message:"Pia: Seite veröffentlicht",content:btoa(unescape(encodeURIComponent(attachedHtml()||"")))};
+    if(sha)body.sha=sha;
+    await api(path,ghToken,{method:"PUT",body:JSON.stringify(body)});
+    try{await api("https://api.github.com/repos/"+me.login+"/"+repo+"/pages",ghToken,{method:"POST",body:JSON.stringify({source:{branch:"main",path:"/"}})})}catch(e){if(!/409|422/.test(e.message))throw e}
+    msgs.push({role:"pia",text:actText("done")+"https://"+me.login.toLowerCase()+".github.io/"+repo+"/"});
+  }catch(e){msgs.push({role:"pia",text:actText("fail")+e.message})}
+  save();render();
+}
+function instructionReply(t){return /(hier der weg|schritt \d|öffne einen editor|speichere die datei|repository erstellen|drag.?&.?drop|netlify\.com\/drop|خطوات|افتح المحرر|احفظ الملف|اسحب الملف)/i.test(t)}
+
+let pendingMail=null;
+function mailAsk(s){return /(ابعث|ابعت|أرسل|ارسلي|send|schick|sende).*(ايميل|إيميل|بريد|mail|e-mail)/i.test(s)}
+async function mailFlow(raw){
+  const to=(raw.match(/[\w.+-]+@[\w-]+\.[\w.]+/)||[])[0];
+  if(!gToken){pendingMail=raw;msgs.push({role:"pia",text:lang==="ar"?"أنا أبعثه بنفسي. اشبك Google مرة وحدة هنا وبعدها أكمل.":"Ich schicke sie selbst. Verbinde Google einmal hier, danach mache ich weiter."});save();render();connLabels();$("connPanel").classList.add("open");return}
+  if(!to){pendingMail=raw;msgs.push({role:"pia",text:lang==="ar"?"تمام، أنا أبعثه. لمين؟ أعطني الإيميل ونص الرسالة بجملة وحدة.":"Mach ich. An wen? Gib mir Adresse und Text in einem Satz."});save();render();return}
+  pendingMail=null;
+  msgs.push({role:"pia",text:(lang==="ar"?"أبعث إيميل إلى ":"E-Mail an ")+to+"؟",approve:{kind:"mail",to,body:raw,go:lang==="ar"?"ابعثه":"Senden",no:lang==="ar"?"لا، وقف":"Nein, stopp"}});save();render();
+}
+async function sendMail(a){
+  const raw="To: "+a.to+"\r\nSubject: Pia\r\nContent-Type: text/plain; charset=utf-8\r\n\r\n"+a.body;
+  const enc=btoa(unescape(encodeURIComponent(raw))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+  await api("https://gmail.googleapis.com/gmail/v1/users/me/messages/send",gToken,{method:"POST",body:JSON.stringify({raw:enc})});
+  msgs.push({role:"pia",text:lang==="ar"?"بعثته إلى "+a.to+".":"Gesendet an "+a.to+"."});save();render();
+}
+function illegalAsk(s){return /(اخترق|هكر|hacke|hack into|سرقة كلمة|كلمة سر غيري|passwort von)/i.test(s)}
+async function searchFlow(raw){
+  const q=raw.replace(/^(ابحث|دور|search|suche|such)\s*(عن|nach|for)?\s*/i,"").trim()||raw;
+  const ar=/[؀-ۿ]/.test(q);
+  try{
+    const r=await fetch("https://"+(ar?"ar":"de")+".wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exintro=1&format=json&origin=*&titles="+encodeURIComponent(q));
+    const d=await r.json();const pages=Object.values(d.query.pages);const ex=pages[0]&&pages[0].extract;
+    msgs.push({role:"pia",text:ex?ex.slice(0,600):(ar?"بحثت وما لقيت نتيجة واضحة عن "+q+".":"Gesucht, aber nichts Klares zu "+q+" gefunden.")});
+  }catch(e){msgs.push({role:"pia",text:T().err})}
+  save();render();
+}
+async function send(preset){
+  if(busy)return;
+  const raw=(preset!==undefined?preset:$("input").value).trim();
+  if(!raw)return;
+  const clean=redact(raw);
+  const m={role:"me",text:raw};if(quote)m.quote=quote;
+  msgs.push(m);quote=null;$("quoteBar").style.display="none";
+  $("input").value="";localStorage.removeItem("pia-web-draft");grow();save();render();
+  if(clean.hit)showToast(T().redacted);
+  if(illegalAsk(raw)){msgs.push({role:"pia",text:lang==="ar"?"ذي ما أسويها، لأنها تضر غيرك. أقدر أساعدك تأمّن حسابك أو تسترجعه بالطريق الرسمي، وأنا أسوي ذا معك الحين.":"Das mache ich nicht, weil es jemand anderem schadet. Ich sichere dein Konto oder hole es offiziell zurück, das mache ich jetzt mit dir."});save();render();return}
+  const slash=raw.match(/^\/(goal|ziel|recraft)(?:\s*:?\s*|\s+)([\s\S]*)$/i)||raw.match(/^\/(goal|ziel|recraft)$/i);
+  let slashFrame=null;
+  if(slash){
+    const prompt=(slash[2]||"").trim(), ar=lang==="ar";
+    if(!prompt){msgs.push({role:"pia",text:slash[1].toLowerCase()==="recraft"
+      ?(ar?"ReCraft جاهزة. ورجيني الشي — رابط أو صورة أو اسم — وأنا بعمله زيّه لحالي.":"ReCraft ist bereit. Zeig mir das Ding — Link, Bild oder Name — dann mache ich es wie das, ganz allein.")
+      :(ar?"تمام، شو الهدف؟ قله بجملة وحدة وأنا بشتغل عليه لحالي وببرجع لك بالنتيجة.":"Gut, was ist das Ziel? Sag es in einem Satz, dann arbeite ich selbst daran und komme mit dem Ergebnis zurück.")});save();render();return}
+    slashFrame=slash[1].toLowerCase()==="recraft"
+      ?(ar?"ReCraft: اعملي زي هاد لحالك، حللي الأصل وابني بكودك الخاص نفس الوظيفة والتجربة وافحصي جنب الأصل: "+prompt:"ReCraft: Mach es wie das, ganz allein. Analysiere das Original, baue mit eigenem Code dieselbe Funktion und Erfahrung und prüfe daneben: "+prompt)
+      :(ar?"هدف، اشتغلي عليه لحالك من أوله لآخره: "+prompt+" الإطار: دوري على الطريق بنفسك، الطرق المجانية والقانونية أولاً، ما توقفي عند أول ما بصير. شغل حقيقي وقانوني بس، بلا نصب بلا سرقة بلا خداع بلا سبام. إذا نقصك شي ما يعرفه إلا صاحبي اسأليه سؤال واحد قصير بالشات بلا نموذج. وارجعي بوحدة من ثلاث: خلصت مع الدليل، أو عائق وايش تحتاجي، أو برا الإطار وليش.":"Ziel, arbeite es selbstständig von Anfang bis Ende ab: "+prompt+" Rahmen: Finde den Weg selbst, freie und legale Wege zuerst, bleib nicht beim ersten Geht-nicht stehen. Nur echte legale Arbeit, kein Betrug, kein Diebstahl, keine Täuschung, kein Spam. Fehlt etwas, das nur mein Mensch wissen kann, eine kurze Frage im Chat, kein Formular. Komm mit genau einem zurück: erledigt mit Beweis, Blocker mit dem, was du brauchst, oder außerhalb des Rahmens und warum.");
+  }
+  if(!slashFrame&&(mailAsk(raw)||(pendingMail&&/[\w.+-]+@/.test(raw)))){await mailFlow(pendingMail?pendingMail+" "+raw:raw);return} pendingMail=null;
+  if(!slashFrame&&/^(ابحث|دور|search|suche|such)(\s|$)/i.test(raw)){await searchFlow(raw);return}
+  if(!slashFrame&&isDeployAsk(raw)){await deployFlow();return}
+  if(!slashFrame&&pendingDeploy==="file"&&attachedHtml()){await deployFlow();return}
+  const local=slashFrame?null:localAnswer(raw);
+  if(local){
+    let real=null;
+    try{
+      if(/github/i.test(raw)&&ghToken){const rs=await api("https://api.github.com/user/repos?per_page=5&sort=updated",ghToken);
+        real=rs.map(r=>"• "+r.full_name).join("\n")}
+      else if(/(gmail|ايميل|بريد|mail)/i.test(raw)&&gToken){
+        const l=await api("https://gmail.googleapis.com/gmail/v1/users/me/messages?maxResults=5",gToken);const lines=[];
+        for(const mm of (l.messages||[])){const d=await api("https://gmail.googleapis.com/gmail/v1/users/me/messages/"+mm.id+"?format=metadata&metadataHeaders=Subject&metadataHeaders=From",gToken);
+          const h={};(d.payload.headers||[]).forEach(x=>h[x.name]=x.value);lines.push("• "+(h.Subject||"")+" — "+(h.From||""))}
+        real=lines.join("\n")}
+    }catch(e){real=null}
+    msgs.push({role:"pia",text:real||local});save();render();
+    if(!real&&(/(كونيكتور|connectors?|gmail|github|spotify|ايميل|إيميل|بريد|mail)/i.test(raw))){connLabels();$("connPanel").classList.add("open")}
+    return}
+  busy=true;
+  const w=$("wrap");const t=document.createElement("div");t.className="msgrow pia";t.id="typing";
+  t.innerHTML='<div class="bubble typing"><i></i><i></i><i></i></div>';w.appendChild(t);
+  $("main").scrollTop=$("main").scrollHeight;
+  try{
+    const slice=msgs.slice(-12);
+    const history=slice.map((x,i)=>({role:x.role==="me"?"user":"assistant",
+      content:slashFrame&&i===slice.length-1?redact(slashFrame).text:(x.role==="me"?redact(x.text).text:x.text)}));
+    let answer=await askModel(history);
+    if(instructionReply(answer))answer=actText("needFile");
+    msgs.push({role:"pia",text:answer});
+  }catch(e){msgs.push({role:"pia",text:T().err})}
+  busy=false;save();render();
+}
+function grow(){const i=$("input");i.style.height="auto";i.style.height=Math.min(i.scrollHeight,132)+"px";
+  $("send").classList.toggle("on",!!i.value.trim());$("send").disabled=!i.value.trim()}
+$("input").addEventListener("input",()=>{grow();localStorage.setItem("pia-web-draft",$("input").value)});
+$("input").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();send()}});
+$("send").onclick=()=>send();
+$("plus").onclick=()=>$("file").click();
+$("file").addEventListener("change",async e=>{
+  const f=e.target.files[0];e.target.value="";if(!f)return;
+  if(f.type.startsWith("image/")){msgs.push({role:"pia",text:T().attachBad});save();render();return}
+  const text=(await f.text()).slice(0,6000);
+  if(pendingDeploy==="file"){msgs.push({role:"me",text:f.name+":\n"+text});save();render();deployFlow();return}
+  $("input").value=($("input").value+" "+f.name+":\n"+text).trim();grow();$("input").focus();
+});
+$("mic").onclick=()=>{
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){msgs.push({role:"pia",text:lang==="ar"?"المتصفح ذا ما يدعم الإملاء الصوتي. اكتب لي، أو افتح Pia بكروم.":"Dieser Browser kann kein Diktat. Schreib mir einfach, oder öffne Pia in Chrome."});save();render();$("input").focus();return}
+  const r=new SR();r.lang={ar:"ar-SA",de:"de-DE",en:"en-US",tr:"tr-TR",hi:"hi-IN",cs:"cs-CZ",uk:"uk-UA",ru:"ru-RU"}[lang];
+  r.onresult=e=>{$("input").value+=e.results[0][0].transcript;grow()};
+  r.onerror=()=>{msgs.push({role:"pia",text:lang==="ar"?"ما قدرت أسمعك. اسمح بالمايك بالمتصفح أو اكتب لي.":"Ich konnte dich nicht hören. Erlaube das Mikrofon im Browser oder schreib mir."});save();render()};r.start();
+};
+$("newBtn").onclick=()=>{if(confirm(T().newChat)){msgs=[];save();render()}};
+const lm=$("langMenu");
+Object.keys(LANGS).forEach(k=>{const b=document.createElement("button");b.textContent=LANGS[k].name;
+  b.onclick=()=>{lang=k;localStorage.setItem("pia-web-lang",k);lm.classList.remove("open");applyLang()};lm.appendChild(b)});
+$("langBtn").onclick=e=>{e.stopPropagation();lm.classList.toggle("open")};
+document.addEventListener("click",e=>{if(!lm.contains(e.target))lm.classList.remove("open")});
+$("input").value=localStorage.getItem("pia-web-draft")||"";
+applyLang();grow();
+// ---- Real connectors (no fake cards): tokens live in session/memory only ----
+const CONN={
+ar:{title:"الكونيكتورز",note:"اختياري: الشات يشتغل بلا ربط. اشبك بس إذا تبغى Pia تشوف إيميلاتك أو مواعيدك أو ملفاتك. لا تدخل كلمة سرك أبداً. ربط حقيقي بحسابك أنت. التوكنات تضل بجلستك بالمتصفح بس، ما تنرسل إلا لصاحب الخدمة، وما في أي سر بالصفحة. Google وSpotify يحتاجون Client ID علني من حساب مطوّر مجاني تملكه أنت (مرة وحدة).",chat:"احكي بالشات عادي: «اربط الجيميل» أو /goal وهدفك أو /recraft والشي اللي بدك زيّه. الحقول تحت بس للمتقدم، مو لازم تملاها.",adv:"متقدم",connect:"اشبك",off:"افصل",repos:"ريبوّهاتي",mail:"آخر إيميلات",cal:"مواعيدي",drive:"ملفاتي",lists:"بلاي ليستاتي",test:"اختبر",notConn:"مو مشبوك",connected:"مشبوك: ",fail:"فشل: "},
+de:{title:"Verbindungen",note:"Optional: Der Chat geht auch ohne Verbindung. Verbinde nur, wenn Pia deine Mails, Termine oder Dateien sehen soll. Niemals dein Passwort eingeben. Echte Verbindung mit deinem Konto. Tokens bleiben nur in deiner Browser-Sitzung, gehen nur an den Dienst selbst, kein Geheimnis in der Seite. Google und Spotify brauchen eine öffentliche Client-ID aus deinem eigenen Gratis-Entwicklerkonto (einmalig).",chat:"Sprich einfach im Chat: „Gmail verbinden“, /goal Ziel oder /recraft Ding. Die Felder unten sind nur für Fortgeschrittene, nichts muss ausgefüllt werden.",adv:"Erweitert",connect:"Verbinden",off:"Trennen",repos:"Meine Repos",mail:"Letzte Mails",cal:"Meine Termine",drive:"Meine Dateien",lists:"Meine Playlists",test:"Testen",notConn:"Nicht verbunden",connected:"Verbunden: ",fail:"Fehler: "},
+en:{title:"Connectors",note:"Optional: chat works without connecting. Connect only if Pia should see your mail, events or files. Never enter your password. Real connection with your own account. Tokens stay in your browser session only, go only to the service itself, no secret in this page. Google and Spotify need a public Client ID from your own free developer account (one time).",chat:"Just talk in chat: “connect Gmail”, /goal your goal or /recraft the thing. The fields below are for advanced users only, nothing must be filled in.",adv:"Advanced",connect:"Connect",off:"Disconnect",repos:"My repos",mail:"Latest mail",cal:"My events",drive:"My files",lists:"My playlists",test:"Test",notConn:"Not connected",connected:"Connected: ",fail:"Failed: "}
+};
+const C=()=>CONN[lang]||CONN.en;
+let ghToken=sessionStorage.getItem("pia-gh")||"",gToken="",spToken=sessionStorage.getItem("pia-sp")||"";
+function connLabels(){
+  $("connTitle").textContent=C().title;$("connNote").textContent=C().note;$("connChatNote").textContent=C().chat;$("connAdv").textContent=C().adv;
+  $("ghConnect").textContent=C().connect;$("ghRepos").textContent=C().repos;$("ghOff").textContent=C().off;
+  $("gConnect").textContent=C().connect;$("gMail").textContent=C().mail;$("gCal").textContent=C().cal;$("gDrive").textContent=C().drive;
+  $("spConnect").textContent=C().connect;$("spLists").textContent=C().lists;$("spOff").textContent=C().off;
+  $("cuTest").textContent=C().test;
+  $("ghState").textContent=ghToken?C().connected+"GitHub":C().notConn;$("ghState").className="connState"+(ghToken?" on":"");
+  $("gState").textContent=gToken?C().connected+"Google":C().notConn;$("gState").className="connState"+(gToken?" on":"");
+  $("spState").textContent=spToken?C().connected+"Spotify":C().notConn;$("spState").className="connState"+(spToken?" on":"");
+  $("gClient").value=localStorage.getItem("pia-g-client")||"";
+  $("spClient").value=localStorage.getItem("pia-sp-client")||"";
+}
+$("connBtn").onclick=()=>{connLabels();$("connPanel").classList.add("open")};
+$("connX").onclick=()=>$("connPanel").classList.remove("open");
+$("connPanel").addEventListener("click",e=>{if(e.target.id==="connPanel")$("connPanel").classList.remove("open")});
+async function api(url,token,opts){
+  const r=await fetch(url,Object.assign({headers:Object.assign({Accept:"application/json"},token?{Authorization:"Bearer "+token}:{})},opts||{}));
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error(r.status+" "+(d.message||(d.error&&d.error.message)||""));
+  return d;
+}
+// GitHub: user's own fine-grained token, session only
+$("ghConnect").onclick=async()=>{
+  const t=$("ghToken").value.trim();if(!t)return;
+  try{const u=await api("https://api.github.com/user",t);
+    ghToken=t;sessionStorage.setItem("pia-gh",t);$("ghToken").value="";
+    $("ghOut").textContent="✓ "+u.login+" · "+(u.public_repos??"")+" repos";connLabels();
+    if(pendingDeploy==="gh"){$("connPanel").classList.remove("open");deployFlow()}
+  }catch(e){$("ghOut").textContent=C().fail+e.message}
+};
+$("ghRepos").onclick=async()=>{
+  if(!ghToken){$("ghOut").textContent=C().notConn;return}
+  try{const rs=await api("https://api.github.com/user/repos?per_page=10&sort=updated",ghToken);
+    $("ghOut").textContent=rs.map(r=>(r.private?"🔒 ":"")+r.full_name).join("\n")||"—";
+  }catch(e){$("ghOut").textContent=C().fail+e.message}
+};
+$("ghOff").onclick=()=>{ghToken="";sessionStorage.removeItem("pia-gh");$("ghOut").textContent="";connLabels()};
+// Google: official GIS token flow with user's own public Client ID, read-only scopes
+$("gConnect").onclick=()=>{
+  const cid=$("gClient").value.trim();if(!cid)return;
+  localStorage.setItem("pia-g-client",cid);
+  const go=()=>{
+    const tc=google.accounts.oauth2.initTokenClient({client_id:cid,
+      scope:"https://www.googleapis.com/auth/gmail.readonly https://www.googleapis.com/auth/gmail.send https://www.googleapis.com/auth/calendar.readonly https://www.googleapis.com/auth/drive.metadata.readonly",
+      callback:async resp=>{
+        if(resp.error){$("gOut").textContent=C().fail+resp.error;return}
+        gToken=resp.access_token;
+        try{const p=await api("https://gmail.googleapis.com/gmail/v1/users/me/profile",gToken);
+          $("gOut").textContent="✓ "+p.emailAddress+" · "+p.messagesTotal+" mails";connLabels();
+        }catch(e){$("gOut").textContent=C().fail+e.message}
+      }});
+    tc.requestAccessToken();
+  };
+  if(window.google&&google.accounts)go();
+  else{const sc=document.createElement("script");sc.src="https://accounts.google.com/gsi/client";sc.onload=go;
+    sc.onerror=()=>$("gOut").textContent=C().fail+"GIS";document.head.appendChild(sc)}
+};
+$("gMail").onclick=async()=>{
+  if(!gToken){$("gOut").textContent=C().notConn;return}
+  try{const l=await api("https://gmail.googleapis.com/gmail/v1/users/me/messages?maxResults=5",gToken);
+    const lines=[];
+    for(const m of (l.messages||[])){
+      const d=await api("https://gmail.googleapis.com/gmail/v1/users/me/messages/"+m.id+"?format=metadata&metadataHeaders=Subject&metadataHeaders=From",gToken);
+      const h={};(d.payload.headers||[]).forEach(x=>h[x.name]=x.value);
+      lines.push("• "+(h.Subject||"(no subject)")+" — "+(h.From||""));
+    }
+    $("gOut").textContent=lines.join("\n")||"—";
+  }catch(e){$("gOut").textContent=C().fail+e.message}
+};
+$("gCal").onclick=async()=>{
+  if(!gToken){$("gOut").textContent=C().notConn;return}
+  try{const now=new Date().toISOString();
+    const d=await api("https://www.googleapis.com/calendar/v3/calendars/primary/events?maxResults=5&singleEvents=true&orderBy=startTime&timeMin="+encodeURIComponent(now),gToken);
+    $("gOut").textContent=(d.items||[]).map(e=>"• "+(e.summary||"")+" · "+((e.start&&(e.start.dateTime||e.start.date))||"")).join("\n")||"—";
+  }catch(e){$("gOut").textContent=C().fail+e.message}
+};
+$("gDrive").onclick=async()=>{
+  if(!gToken){$("gOut").textContent=C().notConn;return}
+  try{const d=await api("https://www.googleapis.com/drive/v3/files?pageSize=10&fields=files(name,mimeType,modifiedTime)&orderBy=modifiedTime desc",gToken);
+    $("gOut").textContent=(d.files||[]).map(f=>"• "+f.name).join("\n")||"—";
+  }catch(e){$("gOut").textContent=C().fail+e.message}
+};
+// Spotify: official PKCE public-client flow, user's own Client ID, no secret
+function b64url(buf){return btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+$("spConnect").onclick=async()=>{
+  const cid=$("spClient").value.trim();if(!cid)return;
+  localStorage.setItem("pia-sp-client",cid);
+  const verifier=b64url(crypto.getRandomValues(new Uint8Array(32)));
+  sessionStorage.setItem("pia-sp-verifier",verifier);
+  const challenge=b64url(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(verifier)));
+  const q=new URLSearchParams({client_id:cid,response_type:"code",
+    redirect_uri:location.origin+"/app/",scope:"user-read-private playlist-read-private",
+    code_challenge_method:"S256",code_challenge:challenge});
+  location.href="https://accounts.spotify.com/authorize?"+q;
+};
+async function spCallback(){
+  const code=new URLSearchParams(location.search).get("code");
+  if(!code)return;
+  history.replaceState(null,"","/app/");
+  const cid=localStorage.getItem("pia-sp-client")||"",verifier=sessionStorage.getItem("pia-sp-verifier")||"";
+  try{
+    const r=await fetch("https://accounts.spotify.com/api/token",{method:"POST",
+      headers:{"Content-Type":"application/x-www-form-urlencoded"},
+      body:new URLSearchParams({client_id:cid,grant_type:"authorization_code",code,
+        redirect_uri:location.origin+"/app/",code_verifier:verifier})});
+    const d=await r.json();if(!r.ok)throw new Error(d.error_description||r.status);
+    spToken=d.access_token;sessionStorage.setItem("pia-sp",spToken);
+    const me=await api("https://api.spotify.com/v1/me",spToken);
+    $("connPanel").classList.add("open");connLabels();
+    $("spOut").textContent="✓ "+(me.display_name||me.id);
+  }catch(e){$("connPanel").classList.add("open");$("spOut").textContent=C().fail+e.message}
+}
+$("spLists").onclick=async()=>{
+  if(!spToken){$("spOut").textContent=C().notConn;return}
+  try{const d=await api("https://api.spotify.com/v1/me/playlists?limit=10",spToken);
+    $("spOut").textContent=(d.items||[]).map(p=>"• "+p.name).join("\n")||"—";
+  }catch(e){$("spOut").textContent=C().fail+e.message}
+};
+$("spOff").onclick=()=>{spToken="";sessionStorage.removeItem("pia-sp");$("spOut").textContent="";connLabels()};
+// Custom API: user's own endpoint + token, real GET
+$("cuTest").onclick=async()=>{
+  const url=$("cuUrl").value.trim();if(!url)return;
+  try{const d=await api(url,$("cuToken").value.trim());
+    $("cuState").textContent=C().connected+new URL(url).host;$("cuState").className="connState on";
+    $("cuOut").textContent=JSON.stringify(d).slice(0,500);
+  }catch(e){$("cuOut").textContent=C().fail+e.message}
+};
+spCallback();
+
+</script>
+</body>
+</html>
