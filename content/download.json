@@ -1,0 +1,266 @@
+{
+  "de": {
+    "download": {
+      "title": "Pia herunterladen",
+      "description": "Ein Knopf, direkt die APK. Kein Umweg, kein Konto.",
+      "h1": "Pia für Android",
+      "lead": "Ein Knopf, direkt die APK. Kein Umweg, kein Konto.",
+      "cta": "Pia APK herunterladen",
+      "sections": [
+        {
+          "h": "Neu in 0.7.2",
+          "p": "Neu: 50 + 50 + 50 Fähigkeiten plus alle 10000 Vorschläge durchsuchbar, 8 Sprachen in der App, kein Anruf-Knopf an der Seite. Sag Pia im Chat, wen sie anrufen soll. Handy, Desktop und Terminal sind eine Pia: gleiches Gesicht, gleiche Farben, gleiche Karten, gleiche Worte."
+        },
+        {
+          "h": "Ehrlich zu Play Protect",
+          "p": "Android kann bei Apps außerhalb von Google Play warnen. Das ist normal und kein Fehler von Pia. Lade nur von dieser Seite, vergleiche die SHA-256 mit der Angabe hier und installiere nur, wenn sie übereinstimmt. Schalte keine Schutzfunktion ab, um Pia zu installieren."
+        },
+        {
+          "h": "Was Pia darf",
+          "p": "Nur Internet für Modell-Anfragen und Benachrichtigungen für Erinnerungen. Keine SMS, keine Kontakte, kein Standort."
+        },
+        {
+          "h": "Schutz vor Datenklau",
+          "p": "Bevor Pia etwas an ein Modell schickt, entfernt sie Schlüssel, Passwörter, IBAN und Kartennummern. Antwortet ein Anbieter mit Stücken ihres System-Prompts, verwirft Pia die Antwort. Dein Gedächtnis bleibt verschlüsselt auf deinem Gerät."
+        }
+      ],
+      "bullets": [],
+      "dl_button": "Pia APK herunterladen",
+      "dl_notyet": "Die APK ist noch nicht da. Sobald sie gebaut und geprüft ist, steht hier der Knopf mit Version, Größe und SHA-256.",
+      "dl_version": "Version",
+      "dl_size": "Größe",
+      "dl_sha": "SHA-256"
+    }
+  },
+  "en": {
+    "download": {
+      "title": "Download Pia",
+      "description": "One button, straight to the APK. No detour, no account.",
+      "h1": "Pia for Android",
+      "lead": "One button, straight to the APK. No detour, no account.",
+      "cta": "Download Pia APK",
+      "sections": [
+        {
+          "h": "New in 0.7.2",
+          "p": "New: 50 + 50 + 50 capabilities plus all 10000 suggestions searchable, 8 app languages, no side call button. Tell Pia in chat who to call. Phone, desktop and terminal are one Pia: same face, same colors, same cards, same words."
+        },
+        {
+          "h": "Honest about Play Protect",
+          "p": "Android may warn about apps from outside Google Play. That is normal and not a fault in Pia. Download only from this page, compare the SHA-256 with the value here and install only if it matches. Do not switch off any protection to install Pia."
+        },
+        {
+          "h": "What Pia may do",
+          "p": "Only internet for model requests and notifications for reminders. No SMS, no contacts, no location."
+        },
+        {
+          "h": "Protection from data theft",
+          "p": "Before Pia sends anything to a model, she removes keys, passwords, IBANs and card numbers. If a provider answers with pieces of her system prompt, Pia discards the reply. Your memory stays encrypted on your device."
+        }
+      ],
+      "bullets": [],
+      "dl_button": "Download Pia APK",
+      "dl_notyet": "The APK is not here yet. Once it is built and checked, the button appears here with version, size and SHA-256.",
+      "dl_version": "Version",
+      "dl_size": "Size",
+      "dl_sha": "SHA-256"
+    }
+  },
+  "tr": {
+    "download": {
+      "title": "Pia'yı indir",
+      "description": "Tek düğme, doğrudan APK. Dolambaç yok, hesap yok.",
+      "h1": "Android için Pia",
+      "lead": "Tek düğme, doğrudan APK. Dolambaç yok, hesap yok.",
+      "cta": "Pia APK indir",
+      "sections": [
+        {
+          "h": "0.7.2 yenilikleri",
+          "p": "Yeni: 50 + 50 + 50 yetenek ve aranabilir 10000 önerinin tamamı, uygulamada 8 dil, yanda arama düğmesi yok. Kimi arayacağını sohbette söyle. Telefon, masaüstü ve terminal tek Pia: aynı yüz, aynı renkler, aynı kartlar, aynı sözler."
+        },
+        {
+          "h": "Play Protect konusunda dürüst olalım",
+          "p": "Android, Google Play dışındaki uygulamalar için uyarabilir. Bu normaldir, Pia'nın hatası değildir. Sadece bu sayfadan indir, SHA-256 değerini buradakiyle karşılaştır ve sadece uyuşursa kur. Pia'yı kurmak için hiçbir korumayı kapatma."
+        },
+        {
+          "h": "Pia ne yapabilir",
+          "p": "Sadece model istekleri için internet ve hatırlatmalar için bildirimler. SMS yok, kişiler yok, konum yok."
+        },
+        {
+          "h": "Veri hırsızlığına karşı koruma",
+          "p": "Pia bir modele bir şey göndermeden önce anahtarları, şifreleri, IBAN ve kart numaralarını çıkarır. Bir sağlayıcı sistem promptunun parçalarıyla cevap verirse Pia cevabı atar. Hafızan cihazında şifreli kalır."
+        }
+      ],
+      "bullets": [],
+      "dl_button": "Pia APK indir",
+      "dl_notyet": "APK henüz burada değil. Yapılıp kontrol edilince düğme burada sürüm, boyut ve SHA-256 ile görünür.",
+      "dl_version": "Sürüm",
+      "dl_size": "Boyut",
+      "dl_sha": "SHA-256"
+    }
+  },
+  "ar": {
+    "download": {
+      "title": "نزّل Pia",
+      "description": "زر واحد، APK مباشرة. بلا لف ودوران وبلا حساب.",
+      "h1": "Pia للأندرويد",
+      "lead": "زر واحد، APK مباشرة. بلا لف ودوران وبلا حساب.",
+      "cta": "نزّل APK تبع Pia",
+      "sections": [
+        {
+          "h": "جديد 0.7.2",
+          "p": "جديد: 50 + 50 + 50 قدرة وكل الـ10000 اقتراح قابلين للبحث، 8 لغات بالتطبيق، وبلا زر اتصال على جنب. قل لـPia بالشات مين تتصل عليه. الجوال والديسكتوب والترمنال Pia وحدة: نفس الشكل ونفس الألوان ونفس الكروت ونفس الكلام."
+        },
+        {
+          "h": "بصراحة عن Play Protect",
+          "p": "أندرويد ممكن يحذر من تطبيقات خارج Google Play. ذا طبيعي ومو عيب بـPia. نزّل من ذي الصفحة بس، قارن بصمة SHA-256 مع المكتوب هنا ولا تثبت إلا إذا تطابقت. لا تطفي أي حماية عشان تثبت Pia."
+        },
+        {
+          "h": "وش تقدر Pia تسوي",
+          "p": "إنترنت لطلبات النموذج وإشعارات للتذكير بس. بلا SMS وبلا جهات اتصال وبلا موقع."
+        },
+        {
+          "h": "حماية من سرقة الداتا",
+          "p": "قبل ما Pia تبعث أي شي لموديل، تشيل المفاتيح وكلمات السر والآيبان وأرقام البطاقات. وإذا مزود رد بقطع من البرومبت حقها، Pia ترمي الرد. ذاكرتك تضل مشفرة على جهازك."
+        }
+      ],
+      "bullets": [],
+      "dl_button": "نزّل APK تبع Pia",
+      "dl_notyet": "الـAPK لسا مو موجود. بس تنبني وتنفحص يظهر الزر هنا مع الإصدار والحجم وبصمة SHA-256.",
+      "dl_version": "الإصدار",
+      "dl_size": "الحجم",
+      "dl_sha": "SHA-256"
+    }
+  },
+  "hi": {
+    "download": {
+      "title": "Pia डाउनलोड करें",
+      "description": "एक बटन, सीधे APK। कोई चक्कर नहीं, कोई खाता नहीं।",
+      "h1": "Android के लिए Pia",
+      "lead": "एक बटन, सीधे APK। कोई चक्कर नहीं, कोई खाता नहीं।",
+      "cta": "Pia APK डाउनलोड करें",
+      "sections": [
+        {
+          "h": "0.7.2 में नया",
+          "p": "नया: 50 + 50 + 50 क्षमताएँ और सभी 10000 सुझाव खोजने योग्य, ऐप में 8 भाषाएँ, किनारे कॉल बटन नहीं। चैट में बताओ किसे कॉल करे। फोन, डेस्कटॉप और टर्मिनल एक ही Pia हैं: एक चेहरा, एक रंग, एक कार्ड, एक शब्द।"
+        },
+        {
+          "h": "Play Protect के बारे में ईमानदारी से",
+          "p": "Android Google Play के बाहर के ऐप्स पर चेतावनी दे सकता है। यह सामान्य है, Pia की गलती नहीं। केवल इस पेज से डाउनलोड करें, SHA-256 यहाँ के मान से मिलाएँ और मेल खाने पर ही इंस्टॉल करें। Pia इंस्टॉल करने के लिए कोई सुरक्षा बंद न करें।"
+        },
+        {
+          "h": "Pia क्या कर सकती है",
+          "p": "केवल मॉडल अनुरोधों के लिए इंटरनेट और रिमाइंडर के लिए नोटिफिकेशन। कोई SMS नहीं, संपर्क नहीं, स्थान नहीं।"
+        },
+        {
+          "h": "डेटा चोरी से सुरक्षा",
+          "p": "Pia किसी मॉडल को कुछ भेजने से पहले कुंजियाँ, पासवर्ड, IBAN और कार्ड नंबर हटा देती है। अगर कोई प्रदाता उसके सिस्टम प्रॉम्प्ट के हिस्सों से जवाब दे, तो Pia जवाब फेंक देती है। आपकी याददाश्त आपके डिवाइस पर एन्क्रिप्टेड रहती है।"
+        }
+      ],
+      "bullets": [],
+      "dl_button": "Pia APK डाउनलोड करें",
+      "dl_notyet": "APK अभी यहाँ नहीं है। बनने और जाँच के बाद बटन यहाँ संस्करण, आकार और SHA-256 के साथ दिखेगा।",
+      "dl_version": "संस्करण",
+      "dl_size": "आकार",
+      "dl_sha": "SHA-256"
+    }
+  },
+  "cs": {
+    "download": {
+      "title": "Stáhnout Piu",
+      "description": "Jedno tlačítko, přímo APK. Žádné okliky, žádný účet.",
+      "h1": "Pia pro Android",
+      "lead": "Jedno tlačítko, přímo APK. Žádné okliky, žádný účet.",
+      "cta": "Stáhnout APK Piy",
+      "sections": [
+        {
+          "h": "Novinky v 0.7.2",
+          "p": "Nově: 50 + 50 + 50 schopností a všech 10000 návrhů k vyhledání, 8 jazyků v aplikaci, žádné tlačítko hovoru po straně. Řekni Pie v chatu, komu má zavolat. Telefon, počítač a terminál jsou jedna Pia: stejná tvář, stejné barvy, stejné karty, stejná slova."
+        },
+        {
+          "h": "Upřímně o Play Protect",
+          "p": "Android může varovat před aplikacemi mimo Google Play. To je normální, ne chyba Piy. Stahujte jen z této stránky, porovnejte SHA-256 s hodnotou tady a instalujte jen při shodě. Nevypínejte žádnou ochranu kvůli instalaci Piy."
+        },
+        {
+          "h": "Co Pia smí",
+          "p": "Jen internet pro požadavky modelu a oznámení pro připomínky. Žádné SMS, kontakty ani poloha."
+        },
+        {
+          "h": "Ochrana před krádeží dat",
+          "p": "Než Pia něco pošle modelu, odstraní klíče, hesla, IBAN a čísla karet. Pokud poskytovatel odpoví kousky jejího systémového promptu, Pia odpověď zahodí. Vaše paměť zůstává šifrovaná ve vašem zařízení."
+        }
+      ],
+      "bullets": [],
+      "dl_button": "Stáhnout APK Piy",
+      "dl_notyet": "APK tu ještě není. Až bude sestavená a zkontrolovaná, objeví se tu tlačítko s verzí, velikostí a SHA-256.",
+      "dl_version": "Verze",
+      "dl_size": "Velikost",
+      "dl_sha": "SHA-256"
+    }
+  },
+  "uk": {
+    "download": {
+      "title": "Завантажити Pia",
+      "description": "Одна кнопка, одразу APK. Без обходів, без облікового запису.",
+      "h1": "Pia для Android",
+      "lead": "Одна кнопка, одразу APK. Без обходів, без облікового запису.",
+      "cta": "Завантажити APK Pia",
+      "sections": [
+        {
+          "h": "Нове у 0.7.2",
+          "p": "Нове: 50 + 50 + 50 можливостей і всі 10000 пропозицій із пошуком, 8 мов у застосунку, без кнопки дзвінка збоку. Скажи Pia в чаті, кому телефонувати. Телефон, комп’ютер і термінал: одна Pia, одне обличчя, одні кольори, одні картки, одні слова."
+        },
+        {
+          "h": "Чесно про Play Protect",
+          "p": "Android може попереджати про застосунки поза Google Play. Це нормально, не вада Pia. Завантажуйте лише з цієї сторінки, звірте SHA-256 зі значенням тут і встановлюйте лише за збігу. Не вимикайте жодного захисту заради Pia."
+        },
+        {
+          "h": "Що Pia може",
+          "p": "Лише інтернет для запитів моделі та сповіщення для нагадувань. Без SMS, контактів і розташування."
+        },
+        {
+          "h": "Захист від крадіжки даних",
+          "p": "Перш ніж Pia щось надішле моделі, вона прибирає ключі, паролі, IBAN і номери карток. Якщо провайдер відповість шматками її системного промпту, Pia відкидає відповідь. Ваша памʼять лишається зашифрованою на вашому пристрої."
+        }
+      ],
+      "bullets": [],
+      "dl_button": "Завантажити APK Pia",
+      "dl_notyet": "APK ще немає. Коли її буде зібрано й перевірено, тут з’явиться кнопка з версією, розміром і SHA-256.",
+      "dl_version": "Версія",
+      "dl_size": "Розмір",
+      "dl_sha": "SHA-256"
+    }
+  },
+  "ru": {
+    "download": {
+      "title": "Скачать Pia",
+      "description": "Одна кнопка, сразу APK. Без обходов, без аккаунта.",
+      "h1": "Pia для Android",
+      "lead": "Одна кнопка, сразу APK. Без обходов, без аккаунта.",
+      "cta": "Скачать APK Pia",
+      "sections": [
+        {
+          "h": "Новое в 0.7.2",
+          "p": "Новое: 50 + 50 + 50 возможностей и все 10000 предложений с поиском, 8 языков в приложении, без кнопки звонка сбоку. Скажи Pia в чате, кому звонить. Телефон, компьютер и терминал: одна Pia, одно лицо, одни цвета, одни карточки, одни слова."
+        },
+        {
+          "h": "Честно о Play Protect",
+          "p": "Android может предупреждать о приложениях вне Google Play. Это нормально, не недостаток Pia. Скачивайте только с этой страницы, сверьте SHA-256 со значением здесь и устанавливайте только при совпадении. Не отключайте защиту ради Pia."
+        },
+        {
+          "h": "Что Pia может",
+          "p": "Только интернет для запросов модели и уведомления для напоминаний. Без SMS, контактов и местоположения."
+        },
+        {
+          "h": "Защита от кражи данных",
+          "p": "Прежде чем Pia что-то отправит модели, она убирает ключи, пароли, IBAN и номера карт. Если провайдер ответит кусками её системного промпта, Pia отбрасывает ответ. Ваша память остаётся зашифрованной на вашем устройстве."
+        }
+      ],
+      "bullets": [],
+      "dl_button": "Скачать APK Pia",
+      "dl_notyet": "APK ещё нет. Когда её соберут и проверят, здесь появится кнопка с версией, размером и SHA-256.",
+      "dl_version": "Версия",
+      "dl_size": "Размер",
+      "dl_sha": "SHA-256"
+    }
+  }
+}

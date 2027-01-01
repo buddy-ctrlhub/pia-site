@@ -4,33 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pia: Ein Assistent wartet auf Befehle. Pia ist jemand.</title>
-<meta name="description" content="Pia, deine digitale Person und Sekretärin auf dem Handy. Sie ruft mit deiner Nummer an.">
+<meta name="description" content="Pia, deine digitale Person und Sekretärin auf dem Handy. Der erste echte Anruf ist noch nicht bewiesen (v0).">
 <link rel="canonical" href="https://pia-digital-person.surge.sh/de/">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()">
 <meta name="referrer" content="no-referrer">
-<link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/app.js" defer></script>
+<link rel="stylesheet" href="/assets/style.css?v=34">
+<script src="/assets/app.js?v=33" defer></script>
 </head>
 <body data-page="root">
 <main class="wrap">
 <section class="hero">
 <div class="hero-text">
 <p class="hero-kicker"><span class="live-dot" aria-hidden="true"></span>Hallo, ich bin Pia</p>
-<h1>Ich mache alles. Und ich rufe an.</h1>
-<p class="lead">Deine digitale Sekretärin auf dem Handy: Ich spreche mit dir, erinnere mich an deine Leute, arbeite im Hintergrund und rufe mit deiner Nummer an.</p>
+<h1>Ich nehme dir Arbeit ab. Und ich lerne, selbst anzurufen.</h1>
+<p class="lead">Deine digitale Sekretärin auf dem Handy: Ich spreche mit dir, erinnere mich an deine Leute, arbeite im Hintergrund und soll mit deiner Nummer anrufen, sobald der erste echte Anruf bewiesen ist.</p>
 <div class="hero-actions">
-<a class="hero-btn hero-btn-main" href="/de/anrufe/">Anruf starten</a>
-<a class="hero-btn" href="/de/alles/">Alles ansehen</a>
-<a class="hero-btn" href="/de/plaene/">Pläne</a>
+<a class="hero-btn hero-btn-main" href="/app/">Gratis im Browser testen</a>
+<a class="hero-btn" href="/de/download/">Pia für Android herunterladen</a>
 </div>
+<div class="hero-links"><a href="/de/anrufe/">So ruft Pia an</a><a href="/de/alles/">Alles ansehen</a><a href="/de/plaene/">Pläne</a></div>
+<p class="download-meta">Vorabversion (v0): Chat geht schon gratis, ohne Konto. Der erste echte Anruf ist noch nicht bewiesen. Die App gibt es für Android, im Browser geht Pia auf jedem Handy.</p>
 <div class="hero-langs"><details class="lang-menu" data-lang-menu><summary aria-label="Sprache: Deutsch"><span aria-hidden="true">◎</span> DE<span class="lang-caret" aria-hidden="true">▾</span></summary><nav aria-label="Sprache"><a href="/de/" hreflang="de" lang="de" data-lang="de"><span>Deutsch</span><span aria-hidden="true">DE</span></a><a href="/en/" hreflang="en" lang="en" data-lang="en"><span>English</span><span aria-hidden="true">EN</span></a><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr"><span>Türkçe</span><span aria-hidden="true">TR</span></a><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar"><span>العربية</span><span aria-hidden="true">AR</span></a><a href="/hi/" hreflang="hi" lang="hi" data-lang="hi"><span>हिन्दी</span><span aria-hidden="true">HI</span></a><a href="/cs/" hreflang="cs" lang="cs" data-lang="cs"><span>Čeština</span><span aria-hidden="true">CS</span></a><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk"><span>Українська</span><span aria-hidden="true">UK</span></a><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru"><span>Русский</span><span aria-hidden="true">RU</span></a></nav></details></div>
 </div>
-<div class="hero-pia">
-<span class="pia-avatar pia-hero" data-pia data-pia-state="waving" aria-hidden="true">
-<img src="/assets/pia/orig-waving.svg?v=4" alt="" width="384" height="384" decoding="async">
-<span class="pia-badge" aria-hidden="true"></span></span>
+<div class="hero-pia showcase">
+<div class="showcase-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<button class="pia-avatar pia-hero" type="button" data-pia data-pia-state="waving" aria-label="Pia">
+<img src="/assets/pia/frame-waving.webp?v=22" alt="" width="384" height="384" decoding="async">
+<span class="pia-badge" aria-hidden="true"></span></button>
+<p class="hero-status"><span data-call-status-text>Beispiel-Gespräch, kein echter Anruf</span> <span class="call-timer" data-call-timer aria-hidden="true">00:00</span></p>
+<div class="voice-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="showcase-chat"><p class="bubble bubble-you">Ruf die Praxis an und buch mir einen Termin.</p><p class="bubble bubble-pia">Beispiel, noch kein echter Anruf: Dienstag, 14:00 Uhr wäre der Termin. Ich erinnere dich vorher.</p></div>
 </div>
 </section>
 </main>

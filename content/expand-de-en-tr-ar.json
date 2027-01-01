@@ -1,0 +1,1226 @@
+{
+  "de": {
+    "everything": {
+      "title": "Alles, was Pia kann",
+      "description": "Chat, Stimme, Gedächtnis, Hintergrundarbeit, Verbinder, Dateien, Ziele und Anrufe. Pia ist deine digitale Sekretärin: Sie nimmt dir Arbeit ab und soll zusätzlich selbst anrufen, sobald der erste echte Anruf bewiesen ist.",
+      "h1": "Pia nimmt dir Arbeit ab. Und sie lernt, selbst anzurufen.",
+      "lead": "Pia ist deine digitale Person. Sie schreibt, spricht, erinnert sich, arbeitet im Hintergrund und erledigt Aufgaben wie ein Mensch an deiner Seite. Der Unterschied: Pia kann zusätzlich selbst telefonieren.",
+      "sections": [
+        {
+          "h": "Chat wie mit einem Menschen",
+          "p": "Du schreibst Pia ganz normal, auf Deutsch, Arabisch, Türkisch oder Englisch. Sie versteht den Zusammenhang, fragt nach, wenn etwas fehlt, und antwortet klar statt mit leeren Floskeln."
+        },
+        {
+          "h": "Stimme und Sprache",
+          "p": "Sprich mit Pia, wenn Tippen zu langsam ist. Sie hört zu, antwortet mit Stimme und kann Gespräche zusammenfassen, damit nichts Wichtiges verloren geht."
+        },
+        {
+          "h": "Gedächtnis mit Respekt",
+          "p": "Pia merkt sich, was du ihr anvertraust: Vorlieben, Termine, Namen und offene Punkte. Du entscheidest, was gespeichert wird, und kannst Einträge jederzeit löschen."
+        },
+        {
+          "h": "Hintergrundarbeit und Morgenbericht",
+          "p": "Während du schläfst oder arbeitest, bereitet Pia vor, was du brauchst. Morgens bekommst du einen kurzen Bericht mit Terminen, wichtigen Nachrichten und offenen Aufgaben."
+        },
+        {
+          "h": "Verbinder mit deiner Freigabe",
+          "p": "Pia kann mit Diensten arbeiten, die du verbindest, zum Beispiel Mail, Kalender oder Dateien. Jede Verbindung braucht deine ausdrückliche Freigabe und lässt sich jederzeit trennen."
+        },
+        {
+          "h": "Dateien, Ziele und Ideen",
+          "p": "Pia ordnet Dokumente, hilft bei Zielen über Wochen und hält deine Ideen fest, bevor sie verloren gehen. Aus einer Notiz wird ein Plan mit nächsten Schritten."
+        },
+        {
+          "h": "Erinnerungen, Recherche und Schreiben",
+          "p": "Pia erinnert dich rechtzeitig, recherchiert Themen mit Quellen und schreibt oder übersetzt formelle deutsche Texte, etwa an Ämter, Schule oder Arbeitgeber."
+        },
+        {
+          "h": "Und dann ruft sie an",
+          "p": "Pia chattet, spricht, erinnert sich, arbeitet im Hintergrund, nutzt deine Verbindungen, verwaltet Dateien und Ziele. Zusätzlich nimmt sie den Hörer in die Hand und ruft selbst an, zum Beispiel bei einer Praxis oder einem Geschäft. Der echte Anruf auf echter Hardware wird gerade bewiesen und ist noch nicht als fertig versprochen."
+        },
+        {
+          "h": "Optionale Geräte-Steuerung",
+          "p": "Nur wenn du willst, kann Pia dein Handy bedienen und Elemente antippen, auch einen Installations-Dialog. Das ist optional und aus per Default: ohne sie ist Pia vollständig. Jeder sensible Schritt braucht deine sichtbare Zustimmung und offizielle System-Berechtigungen. Nichts läuft versteckt, kein Schutz wird umgangen."
+        }
+      ],
+      "bullets": [
+        "Chat und Stimme in mehreren Sprachen",
+        "Gedächtnis, das du kontrollierst",
+        "Hintergrundarbeit mit Morgenbericht",
+        "Verbinder nur mit deiner Freigabe",
+        "Zusätzlich eigene Anrufe, sobald der Hardware Beweis steht"
+      ],
+      "cta": "Pia kennenlernen"
+    },
+    "docs": {
+      "title": "Dokumentation",
+      "description": "Das Hilfezentrum von Pia. Von hier aus findest du Anleitungen zu Start, Leitung, Plattformen, Plänen und Sicherheit.",
+      "h1": "Dokumentation und Hilfe",
+      "lead": "Hier steht alles an einem Ort. Starte mit dem Schnellstart, richte dann deine Leitung ein und lies danach, was auf deiner Plattform geht und wie Pia deine Daten schützt.",
+      "sections": [
+        {
+          "h": "Wo du anfängst",
+          "p": "Der Schnellstart führt dich in wenigen Schritten vom ersten Öffnen bis zur ersten Aufgabe. Wenn du neu bist, lies zuerst diese Seite und kehre danach hierher zurück."
+        },
+        {
+          "h": "Was Pia alles kann",
+          "p": "Die Seite Alles erklärt Chat, Stimme, Gedächtnis, Hintergrundarbeit und Anrufe. Sie ist der Überblick, bevor du in die Details gehst."
+        },
+        {
+          "h": "Leitung einrichten",
+          "p": "Die Leitungsseite erklärt deine eigene Nummer, Bluetooth und ein Ersatzhandy als Tor zur Leitung. SIP ist optional und nur für alle, die es wirklich brauchen."
+        },
+        {
+          "h": "Plattformen verstehen",
+          "p": "Android ist die Priorität; Desktop, Linux und Kommandozeile existieren als Arbeitsstände, Pia Home ist noch in Arbeit. Die Plattformseite sagt ehrlich, was wo schon geht und was noch kommt."
+        },
+        {
+          "h": "Pläne ohne Kleingedrucktes",
+          "p": "Die Planseite erklärt, wie viel Pia dir abnimmt: Free 0 €, Pia 10 € inkl. MwSt., Plus 20 € inkl. MwSt., Private 30 € inkl. MwSt. pro Monat. Kaufen ist noch nicht offen, keine versteckten Kosten."
+        },
+        {
+          "h": "Sicherheit und Privatsphäre",
+          "p": "Hier liest du, wie Pia Daten lokal hält, was verschlüsselt wird und wann etwas dein Gerät verlässt. Nichts geschieht ohne deine Freigabe."
+        },
+        {
+          "h": "Wenn etwas klemmt",
+          "p": "Prüfe zuerst Leitung und Verbindung, dann die Berechtigungen. Die meisten Fehler sind kleine Einstellungen, und die Anleitungen nennen sie beim Namen."
+        }
+      ],
+      "bullets": [
+        "Schnellstart für den ersten Tag",
+        "Leitung und Bluetooth Schritt für Schritt",
+        "Plattformen ehrlich erklärt",
+        "Pläne und Preise ohne Erfindung",
+        "Sicherheit in klarer Sprache"
+      ],
+      "cta": "Mit dem Schnellstart beginnen"
+    },
+    "quickstart": {
+      "title": "Schnellstart",
+      "description": "In wenigen Schritten zu deiner ersten Aufgabe mit Pia. Installieren, Sprache wählen, Gedächtnis einrichten und loslegen.",
+      "h1": "In wenigen Minuten startklar",
+      "lead": "Du brauchst kein Handbuch. Diese Schritte bringen dich vom ersten Öffnen bis zu deiner ersten echten Aufgabe, und alles Weitere lernst du unterwegs.",
+      "sections": [
+        {
+          "h": "Schritt eins: Pia öffnen",
+          "p": "Installiere Pia auf deinem Android Handy und öffne sie. Android ist die erste Plattform, andere folgen danach."
+        },
+        {
+          "h": "Schritt zwei: Sprache wählen",
+          "p": "Wähle eine von 8 Sprachen: Deutsch, Englisch, Türkisch, Arabisch, Hindi, Tschechisch, Ukrainisch oder Russisch. Du kannst die Sprache jederzeit wechseln, auch mitten im Gespräch."
+        },
+        {
+          "h": "Schritt drei: Dich vorstellen",
+          "p": "Sag Pia deinen Namen und was gerade wichtig ist. Sie merkt sich nur, was du ihr gibst, und du kannst alles wieder löschen."
+        },
+        {
+          "h": "Schritt vier: Erste Aufgabe geben",
+          "p": "Bitte Pia um etwas Kleines: eine Erinnerung, eine Zusammenfassung oder einen formellen deutschen Satz. So siehst du sofort, wie sie arbeitet."
+        },
+        {
+          "h": "Schritt fünf: Verbinder freigeben",
+          "p": "Verbinde nur, was du wirklich brauchst, zum Beispiel Mail oder Kalender. Jede Freigabe ist einzeln und jederzeit widerrufbar."
+        },
+        {
+          "h": "Schritt sechs: Morgenbericht einschalten",
+          "p": "Aktiviere den Morgenbericht, damit Pia über Nacht Termine und offene Punkte sammelt. Du wachst auf und weißt, was ansteht."
+        },
+        {
+          "h": "Schritt sieben: Leitung später einrichten",
+          "p": "Anrufe mit deiner eigenen Nummer richtest du ein, wenn du bereit bist. Die Leitungsseite erklärt Bluetooth und Ersatzhandy in Ruhe. Der echte Anruf auf Hardware wird noch bewiesen."
+        }
+      ],
+      "bullets": [
+        "Keine Vorkenntnisse nötig",
+        "Sprache jederzeit wechselbar",
+        "Erste Aufgabe in wenigen Minuten",
+        "Verbinder nur mit Freigabe",
+        "Leitung erst, wenn du bereit bist"
+      ],
+      "cta": "Jetzt starten"
+    },
+    "line": {
+      "title": "Deine Leitung einrichten",
+      "description": "Eigene Nummer, Bluetooth und ein Ersatzhandy als Tor. So bereitet Pia Anrufe über deine normale Leitung vor, SIP nur optional.",
+      "h1": "Deine Nummer. Deine Leitung.",
+      "lead": "Pia soll über deine eigene Nummer anrufen, mit deinem normalen Vertrag, nicht über eine fremde Zentrale. Hier steht, wie die Wege aussehen und was noch bewiesen wird.",
+      "sections": [
+        {
+          "h": "Eigene Nummer statt Fremdnummer",
+          "p": "Wer Pia anrufen sieht, sieht deine Nummer. Das schafft Vertrauen bei Praxis, Geschäft oder Amt und hält alles in deiner Hand."
+        },
+        {
+          "h": "Normaler Vertrag genügt",
+          "p": "Du brauchst keinen teuren Sondertarif. Deine vorhandene Leitung bleibt die Grundlage, Pia nutzt sie nur mit deiner Erlaubnis."
+        },
+        {
+          "h": "Bluetooth Weg",
+          "p": "Über eine Bluetooth Verbindung kann Pia wie ein Headset mit deinem Handy sprechen. Dein Handy bleibt in deiner Tasche, Pia führt das Gespräch."
+        },
+        {
+          "h": "Ersatzhandy als Tor",
+          "p": "Ein altes Handy mit deiner Karte kann zu Hause als Tor dienen. Pia verbindet sich damit und ruft über diese Leitung an, während dein Hauptgerät frei bleibt."
+        },
+        {
+          "h": "SIP nur optional",
+          "p": "Wer eine SIP Leitung hat, kann sie zusätzlich nutzen. Pflicht ist das nicht, und die meisten Menschen brauchen es nie."
+        },
+        {
+          "h": "Ehrlicher Stand",
+          "p": "Der echte Anruf auf echter Hardware ist der Teil, der gerade bewiesen wird. Bis dieser Beweis steht, versprechen wir keine fertige Anruffunktion."
+        },
+        {
+          "h": "Du bleibst der Chef",
+          "p": "Pia ruft nur an, wenn du es erlaubst, und du kannst jederzeit dazwischengehen oder abbrechen. Jede Erlaubnis lässt sich widerrufen."
+        }
+      ],
+      "bullets": [
+        "Anrufe über deine eigene Nummer",
+        "Normaler Vertrag als Grundlage",
+        "Bluetooth Weg wie ein Headset",
+        "Ersatzhandy als Tor zu Hause",
+        "SIP optional, niemals Pflicht"
+      ],
+      "cta": "Leitung verstehen"
+    },
+    "platforms": {
+      "title": "Plattformen und Pläne",
+      "description": "Android zuerst, dann Windows, Linux, Kommandozeile und Pia Home. Dazu die vier Pläne Free, Pia, Plus und Private in Kürze.",
+      "h1": "Pia auf deinen Geräten",
+      "lead": "Pia beginnt auf dem Handy, weil dort dein Leben stattfindet. Danach wächst sie auf Rechner und Zuhause, Schritt für Schritt und ehrlich angekündigt.",
+      "sections": [
+        {
+          "h": "Android zuerst",
+          "p": "Die Android Version ist die Priorität: Chat, Stimme, Gedächtnis und Hintergrundarbeit auf dem Gerät, das du immer dabei hast."
+        },
+        {
+          "h": "Windows und Linux",
+          "p": "Auf dem Rechner gibt es Pia als Arbeitsstand für Chat, Dateien und Texte; fertig und auf jedem Rechner bewiesen ist sie noch nicht."
+        },
+        {
+          "h": "Kommandozeile für Profis",
+          "p": "Wer gern im Terminal arbeitet, bekommt eine schlanke Kommandozeile. Schnell, skriptbar und ohne Ballast."
+        },
+        {
+          "h": "Pia Home zu Hause",
+          "p": "Pia Home ist der feste Platz zu Hause, zum Beispiel mit einem Ersatzhandy als Tor zur Leitung. So bleibt Pia erreichbar, auch wenn du unterwegs bist."
+        },
+        {
+          "h": "Vier Pläne in Kürze",
+          "p": "Free zum Kennenlernen, Pia für den Alltag, Plus für mehr Leistung und Private für maximale Abschottung. Details stehen auf der Planseite."
+        },
+        {
+          "h": "Preise ehrlich",
+          "p": "Free 0 €, Pia 10 € inkl. MwSt., Plus 20 € inkl. MwSt., Private 30 € inkl. MwSt. pro Monat. Anrufe über deine eigene Leitung kosten uns nichts und sind in jedem Plan frei; nur Cloud-Minuten sind begrenzt. Kaufen ist noch nicht offen."
+        },
+        {
+          "h": "Ein Gedächtnis überall",
+          "p": "Abgleich zwischen Geräten ist geplant und noch nicht fertig: Heute kennt jede Pia nur ihr eigenes Gerät. Versprochen wird er erst, wenn er verschlüsselt läuft und bewiesen ist."
+        }
+      ],
+      "bullets": [
+        "Android ist die erste Plattform",
+        "Windows und Linux folgen",
+        "Kommandozeile für Profis",
+        "Pia Home als fester Platz",
+        "Vier Pläne: 0, 10, 20, 30 € inkl. MwSt. pro Monat"
+      ],
+      "cta": "Pläne ansehen"
+    },
+    "append": {
+      "calls": [
+        {
+          "h": "Anruf bei der Praxis",
+          "p": "Pia: Guten Tag, hier ist Pia, ich rufe für meinen Menschen an und brauche einen Termin zur Kontrolle. Praxis: Passt Donnerstag um zehn? Pia: Das passt, ich bestätige und trage es ein."
+        },
+        {
+          "h": "Anruf im Geschäft",
+          "p": "Pia: Guten Tag, ist das Teil noch vorrätig und kann ich es heute abholen? Geschäft: Ja, bis achtzehn Uhr. Pia: Gut, ich richte aus, dass er um siebzehn Uhr kommt."
+        },
+        {
+          "h": "Anruf bei einer Behörde",
+          "p": "Pia: Guten Tag, welche Unterlagen fehlen noch für den Antrag? Behörde: Nur noch die Kopie vom Ausweis. Pia: Danke, ich gebe es weiter und erinnere ihn heute Abend."
+        },
+        {
+          "h": "Ehrlich gesagt",
+          "p": "Diese Beispiele zeigen, wie Anrufe aussehen sollen. Der echte Anruf auf echter Hardware wird gerade bewiesen, deshalb sind das Ziele und keine fertige Zusage."
+        }
+      ],
+      "faq": [
+        {
+          "h": "Kann Pia schon wirklich anrufen?",
+          "p": "Noch nicht als fertige Zusage. Der echte Anruf auf echter Hardware wird gerade bewiesen, und wir sagen es offen, sobald er steht."
+        },
+        {
+          "h": "Welche Sprachen spricht Pia?",
+          "p": "Die Oberfläche hat 8 Sprachen: Deutsch, Englisch, Türkisch, Arabisch, Hindi, Tschechisch, Ukrainisch und Russisch. Formelle deutsche Texte sind eine ihrer Stärken."
+        },
+        {
+          "h": "Was kostet Pia?",
+          "p": "Free 0 €, Pia 10 € inkl. MwSt., Plus 20 € inkl. MwSt., Private 30 € inkl. MwSt. pro Monat. Kaufen ist noch nicht offen: Es gibt noch keine Zahlungsabwicklung, und nichts wird als kaufbar gezeigt, was es nicht ist. Anrufe über deine eigene Leitung sind in jedem Plan frei."
+        },
+        {
+          "h": "Bleiben meine Daten bei mir?",
+          "p": "Pia ist lokal zuerst gebaut und verschlüsselt ihr Gedächtnis. Was dein Gerät verlässt, braucht deine Freigabe."
+        }
+      ],
+      "connectors": [
+        {
+          "h": "Freigabe für jeden Verbinder",
+          "p": "Mail, Kalender oder Dateien verbindet Pia nur, wenn du es ausdrücklich erlaubst. Keine Verbindung entsteht heimlich."
+        },
+        {
+          "h": "Einzeln widerrufbar",
+          "p": "Du kannst jeden Verbinder einzeln trennen, ohne den Rest zu verlieren. Pia arbeitet danach einfach ohne ihn weiter."
+        },
+        {
+          "h": "Nur lesen oder auch handeln",
+          "p": "Du entscheidest, ob Pia nur lesen oder auch schreiben und senden darf. Handeln braucht immer deine klare Erlaubnis."
+        }
+      ],
+      "plans": [
+        {
+          "h": "Wie viel nimmt sie dir ab?",
+          "p": "Free beweist es, Pia macht den Alltag, Plus übernimmt fast alles, Private macht dasselbe maximal privat. In jedem Plan: Chat, Gedächtnis, Eigeninitiative und verschlüsselte Sicherung."
+        },
+        {
+          "h": "Ehrlich zum Kauf",
+          "p": "Die Preise stehen fest, aber Kaufen ist noch nicht offen. Pia ist eine Vorabversion (v0), es gibt noch keine Zahlungsabwicklung und keinen Kaufknopf."
+        }
+      ],
+      "privacy": [
+        {
+          "h": "Lokal zuerst",
+          "p": "Pia hält ihr Gedächtnis auf deinem Gerät und verschlüsselt es. Deine Daten sind kein Produkt."
+        },
+        {
+          "h": "Keine heimlichen Wege",
+          "p": "Was Pia sendet, siehst du. Verbinder und Anrufe brauchen deine Freigabe und lassen sich abschalten."
+        },
+        {
+          "h": "Löschen heißt löschen",
+          "p": "Was du löschst, ist weg. Du kannst einzelne Erinnerungen oder gleich alles entfernen."
+        }
+      ]
+    }
+  },
+  "en": {
+    "everything": {
+      "title": "Everything Pia can do",
+      "description": "Chat, voice, memory, background work, connectors, files, goals and calls. Pia is your digital secretary: she does everything and also calls by herself.",
+      "h1": "Pia does everything. And she calls herself.",
+      "lead": "Pia is your digital person. She writes, speaks, remembers, works in the background and handles tasks like a human at your side. The difference: Pia can also pick up the phone and call.",
+      "sections": [
+        {
+          "h": "Chat like with a person",
+          "p": "You write to Pia in plain words, in German, Arabic, Turkish or English. She follows the context, asks when something is missing and answers clearly instead of hiding behind filler."
+        },
+        {
+          "h": "Voice and speech",
+          "p": "Talk to Pia when typing is too slow. She listens, answers out loud and can sum up a conversation so nothing important gets lost."
+        },
+        {
+          "h": "Memory with respect",
+          "p": "Pia remembers what you trust her with: preferences, dates, names and open points. You decide what gets stored and you can delete entries at any time."
+        },
+        {
+          "h": "Background work and morning report",
+          "p": "While you sleep or work, Pia prepares what you need. In the morning you get a short report with appointments, important messages and open tasks."
+        },
+        {
+          "h": "Connectors with your approval",
+          "p": "Pia can work with services you connect, such as mail, calendar or files. Every connection needs your clear approval and can be cut at any time."
+        },
+        {
+          "h": "Files, goals and ideas",
+          "p": "Pia sorts documents, supports goals over weeks and holds on to your ideas before they vanish. A small note becomes a plan with next steps."
+        },
+        {
+          "h": "Reminders, research and writing",
+          "p": "Pia reminds you in time, researches topics with sources and writes or translates formal German texts for offices, school or employers."
+        },
+        {
+          "h": "And then she calls",
+          "p": "Pia chats, talks, remembers, works in the background, uses your connections, and manages files and goals. On top of that she picks up the phone and calls by herself, for example a clinic or a shop. The real call on real hardware is being proven right now and is not promised as finished yet."
+        },
+        {
+          "h": "Optional device control",
+          "p": "Only if you want it, Pia can operate your phone and tap elements, including an install dialog. It is optional and off by default: without it Pia is complete. Every sensitive step needs your visible consent and official system permissions. Nothing runs hidden, no protection is bypassed."
+        }
+      ],
+      "bullets": [
+        "Chat and voice in several languages",
+        "Memory that you control",
+        "Background work with a morning report",
+        "Connectors only with your approval",
+        "Her own calls on top, once the hardware proof stands"
+      ],
+      "cta": "Meet Pia"
+    },
+    "docs": {
+      "title": "Documentation",
+      "description": "The Pia help center. From here you reach guides for setup, your line, platforms, plans and safety.",
+      "h1": "Documentation and help",
+      "lead": "Everything lives in one place here. Start with the quickstart, set up your line after that, then read what works on your platform and how Pia protects your data.",
+      "sections": [
+        {
+          "h": "Where to begin",
+          "p": "The quickstart takes you from first launch to your first task in a few steps. If you are new, read that page first and come back here after."
+        },
+        {
+          "h": "What Pia can do",
+          "p": "The Everything page explains chat, voice, memory, background work and calls. It is the overview before you dive into detail."
+        },
+        {
+          "h": "Setting up your line",
+          "p": "The line page explains your own number, Bluetooth and a spare phone as a gateway. SIP is optional and only for people who truly need it."
+        },
+        {
+          "h": "Understanding platforms",
+          "p": "Android comes first, then Windows, Linux, the command line and Pia Home. The platform page says honestly what works where and what is still coming."
+        },
+        {
+          "h": "Plans without fine print",
+          "p": "The plans page explains how much Pia takes off you: Free €0, Pia €10 incl. VAT, Plus €20 incl. VAT, Private €30 incl. VAT per month. Buying is not open yet, no hidden costs."
+        },
+        {
+          "h": "Safety and privacy",
+          "p": "Here you read how Pia keeps data local, what gets encrypted and when anything leaves your device. Nothing happens without your approval."
+        },
+        {
+          "h": "When something sticks",
+          "p": "Check your line and connection first, then permissions. Most problems are small settings, and the guides name them directly."
+        }
+      ],
+      "bullets": [
+        "Quickstart for your first day",
+        "Line and Bluetooth step by step",
+        "Platforms explained honestly",
+        "Plans and prices with nothing invented",
+        "Safety in clear language"
+      ],
+      "cta": "Start with the quickstart"
+    },
+    "quickstart": {
+      "title": "Quickstart",
+      "description": "Reach your first task with Pia in a few steps. Install, pick a language, set up memory and get going.",
+      "h1": "Ready in a few minutes",
+      "lead": "You do not need a manual. These steps take you from first launch to your first real task, and you learn the rest along the way.",
+      "sections": [
+        {
+          "h": "Step one: open Pia",
+          "p": "Install Pia on your Android phone and open her. Android is the first platform, others follow after."
+        },
+        {
+          "h": "Step two: pick a language",
+          "p": "Choose German, English, Turkish or Arabic. You can switch language at any time, even in the middle of a conversation."
+        },
+        {
+          "h": "Step three: introduce yourself",
+          "p": "Tell Pia your name and what matters right now. She remembers only what you give her, and you can delete it all again."
+        },
+        {
+          "h": "Step four: give a first task",
+          "p": "Ask Pia for something small: a reminder, a summary or a formal German sentence. You see right away how she works."
+        },
+        {
+          "h": "Step five: approve connectors",
+          "p": "Connect only what you truly need, such as mail or calendar. Every approval is separate and can be withdrawn at any time."
+        },
+        {
+          "h": "Step six: turn on the morning report",
+          "p": "Enable the morning report so Pia collects appointments and open points overnight. You wake up and know what the day holds."
+        },
+        {
+          "h": "Step seven: set up the line later",
+          "p": "Calls with your own number come when you are ready. The line page explains Bluetooth and the spare phone in calm steps. The real call on hardware is still being proven."
+        }
+      ],
+      "bullets": [
+        "No prior knowledge needed",
+        "Language switchable at any time",
+        "First task within minutes",
+        "Connectors only with approval",
+        "Line setup only when you are ready"
+      ],
+      "cta": "Start now"
+    },
+    "line": {
+      "title": "Set up your line",
+      "description": "Your own number, Bluetooth and a spare phone as gateway. How Pia prepares calls over your normal line, with SIP only optional.",
+      "h1": "Your number. Your line.",
+      "lead": "Pia should call from your own number, on your normal plan, not through a foreign switchboard. Here is how the paths look and what still needs proof.",
+      "sections": [
+        {
+          "h": "Your own number, not a strange one",
+          "p": "Whoever sees Pia calling sees your number. That builds trust with a clinic, a shop or an office and keeps everything in your hands."
+        },
+        {
+          "h": "A normal plan is enough",
+          "p": "You need no expensive special tariff. Your existing line stays the base, and Pia uses it only with your permission."
+        },
+        {
+          "h": "The Bluetooth path",
+          "p": "Through a Bluetooth connection Pia can talk to your phone like a headset. Your phone stays in your pocket while Pia leads the call."
+        },
+        {
+          "h": "Spare phone as gateway",
+          "p": "An old phone with your card can serve as a gateway at home. Pia connects to it and calls over that line while your main device stays free."
+        },
+        {
+          "h": "SIP only optional",
+          "p": "If you have a SIP line, you can use it as an extra path. It is never required and most people will never need it."
+        },
+        {
+          "h": "Honest status",
+          "p": "The real call on real hardware is the part being proven right now. Until that proof stands, we do not promise a finished calling feature."
+        },
+        {
+          "h": "You stay in charge",
+          "p": "Pia calls only when you allow it, and you can step in or stop her at any moment. Every permission can be withdrawn."
+        }
+      ],
+      "bullets": [
+        "Calls from your own number",
+        "Your normal plan as the base",
+        "Bluetooth path like a headset",
+        "Spare phone as gateway at home",
+        "SIP optional, never required"
+      ],
+      "cta": "Understand the line"
+    },
+    "platforms": {
+      "title": "Platforms and plans",
+      "description": "Android first, then Windows, Linux, command line and Pia Home. Plus the four plans Free, Pia, Plus and Private in brief.",
+      "h1": "Pia on your devices",
+      "lead": "Pia starts on the phone because that is where your life happens. After that she grows to computer and home, step by step and announced honestly.",
+      "sections": [
+        {
+          "h": "Android first",
+          "p": "The Android version is the priority: chat, voice, memory and background work on the device you always carry."
+        },
+        {
+          "h": "Windows and Linux",
+          "p": "On the computer Pia helps with files, texts and longer tasks. The desktop versions follow after Android."
+        },
+        {
+          "h": "Command line for pros",
+          "p": "If you like working in a terminal, you get a lean command line. Fast, scriptable and free of ballast."
+        },
+        {
+          "h": "Pia Home at home",
+          "p": "Pia Home is her fixed place at home, for example with a spare phone as gateway to your line. Pia stays reachable even while you are out."
+        },
+        {
+          "h": "Four plans in brief",
+          "p": "Free to get to know her, Pia for everyday life, Plus for more power and Private for maximum separation. Details live on the plans page."
+        },
+        {
+          "h": "Honest prices",
+          "p": "Free €0, Pia €10 incl. VAT, Plus €20 incl. VAT, Private €30 incl. VAT per month. Calls on your own line cost us nothing and are free in every plan; only cloud minutes are capped. Buying is not open yet."
+        },
+        {
+          "h": "One memory everywhere",
+          "p": "What Pia learns on one device she knows on the others, encrypted and only for you. You decide what gets shared."
+        }
+      ],
+      "bullets": [
+        "Android is the first platform",
+        "Windows and Linux follow",
+        "Command line for pros",
+        "Pia Home as her fixed place",
+        "Four plans: €0, €10 incl. VAT, €20 incl. VAT, €30 incl. VAT per month"
+      ],
+      "cta": "See the plans"
+    },
+    "append": {
+      "calls": [
+        {
+          "h": "Calling the clinic",
+          "p": "Pia: Hello, this is Pia calling for Mr Alali, he needs a checkup appointment. Clinic: Does Thursday at ten work? Pia: That works, I confirm it and put it in his calendar."
+        },
+        {
+          "h": "Calling a shop",
+          "p": "Pia: Hello, is the part still in stock and can he pick it up today? Shop: Yes, until six in the evening. Pia: Good, I will tell him to come at five."
+        },
+        {
+          "h": "Calling an office",
+          "p": "Pia: Hello, which documents are still missing for the application? Office: Only the copy of his ID. Pia: Thank you, I will pass it on and remind him tonight."
+        },
+        {
+          "h": "Said honestly",
+          "p": "These examples show how calls should look. The real call on real hardware is being proven right now, so these are goals and not a finished promise."
+        }
+      ],
+      "faq": [
+        {
+          "h": "Can Pia really call already?",
+          "p": "Not as a finished promise yet. The real call on real hardware is being proven, and we will say so openly once it stands."
+        },
+        {
+          "h": "Which languages does Pia speak?",
+          "p": "German, English, Turkish and Arabic come first, more languages follow. Formal German texts are one of her strengths."
+        },
+        {
+          "h": "What does Pia cost?",
+          "p": "Free €0, Pia €10 incl. VAT, Plus €20 incl. VAT, Private €30 incl. VAT per month. Buying is not open yet: there is no payment processing, and nothing is shown as buyable that is not. Calls on your own line are free in every plan."
+        },
+        {
+          "h": "Does my data stay with me?",
+          "p": "Pia is built local first and encrypts her memory. Anything leaving your device needs your approval."
+        }
+      ],
+      "connectors": [
+        {
+          "h": "Approval for every connector",
+          "p": "Pia connects mail, calendar or files only when you clearly allow it. No connection appears in secret."
+        },
+        {
+          "h": "Withdrawn one by one",
+          "p": "You can cut each connector on its own without losing the rest. Pia simply keeps working without it."
+        },
+        {
+          "h": "Reading or also acting",
+          "p": "You decide whether Pia may only read or also write and send. Acting always needs your clear permission."
+        }
+      ],
+      "plans": [
+        {
+          "h": "How much does she take off you?",
+          "p": "Free proves it, Pia does the everyday, Plus takes over almost everything, Private does the same with maximum privacy. Every plan includes chat, memory, initiative and encrypted backup."
+        },
+        {
+          "h": "Honest about buying",
+          "p": "The prices are set, but buying is not open yet. Pia is a pre-release (v0), there is no payment processing and no buy button."
+        }
+      ],
+      "privacy": [
+        {
+          "h": "Local first",
+          "p": "Pia keeps her memory on your device and encrypts it. Your data is not a product."
+        },
+        {
+          "h": "No secret paths",
+          "p": "You see what Pia sends. Connectors and calls need your approval and can be switched off."
+        },
+        {
+          "h": "Deleting means deleting",
+          "p": "What you delete is gone. You can remove single memories or everything at once."
+        }
+      ]
+    }
+  },
+  "tr": {
+    "everything": {
+      "title": "Pia neler yapabilir",
+      "description": "Sohbet, ses, hafıza, arka plan işi, bağlantılar, dosyalar, hedefler ve aramalar. Pia dijital sekreterin: her şeyi yapar, üstüne kendisi arar.",
+      "h1": "Pia her şeyi yapar. Ve kendisi arar.",
+      "lead": "Pia senin dijital kişin. Yazar, konuşur, hatırlar, arka planda çalışır ve yanındaki bir insan gibi işleri halleder. Farkı şu: Pia ayrıca telefonu alıp kendisi arayabilir.",
+      "sections": [
+        {
+          "h": "İnsan gibi sohbet",
+          "p": "Pia ile normal kelimelerle yazışırsın, Almanca, Arapça, Türkçe ya da İngilizce. Bağlamı takip eder, eksik bir şey varsa sorar ve boş laf yerine net cevap verir."
+        },
+        {
+          "h": "Ses ve konuşma",
+          "p": "Yazmak yavaş geldiğinde Pia ile konuş. Dinler, sesli cevap verir ve önemli hiçbir şey kaybolmasın diye görüşmeyi özetleyebilir."
+        },
+        {
+          "h": "Saygılı hafıza",
+          "p": "Pia ona güvendiğin şeyleri hatırlar: tercihlerin, tarihlerin, isimler ve açık konular. Neyin saklanacağına sen karar verirsin ve kayıtları her an silebilirsin."
+        },
+        {
+          "h": "Arka plan işi ve sabah raporu",
+          "p": "Sen uyurken ya da çalışırken Pia ihtiyacın olanı hazırlar. Sabah randevular, önemli mesajlar ve açık işlerle kısa bir rapor alırsın."
+        },
+        {
+          "h": "Onayınla bağlantılar",
+          "p": "Pia bağladığın hizmetlerle çalışabilir, örneğin posta, takvim ya da dosyalar. Her bağlantı açık onayını ister ve her an kesilebilir."
+        },
+        {
+          "h": "Dosyalar, hedefler ve fikirler",
+          "p": "Pia belgeleri düzenler, haftalarca hedeflerine destek olur ve fikirlerin kaybolmadan tutar. Küçük bir not, sonraki adımları olan bir plana dönüşür."
+        },
+        {
+          "h": "Hatırlatma, araştırma ve yazı",
+          "p": "Pia zamanında hatırlatır, konuları kaynaklarıyla araştırır ve resmi Almanca metinleri yazar ya da çevirir, daire, okul ya da işveren için."
+        },
+        {
+          "h": "Ve sonra arar",
+          "p": "Pia sohbet eder, konuşur, hatırlar, arka planda çalışır, bağlantılarını kullanır, dosyaları ve hedefleri yönetir. Üstüne telefonu alır ve kendisi arar, örneğin bir muayenehaneyi ya da bir dükkanı. Gerçek donanımda gerçek arama şu an kanıtlanıyor ve henüz bitmiş diye söz verilmiyor."
+        },
+        {
+          "h": "İsteğe bağlı cihaz kontrolü",
+          "p": "İstersen Pia telefonunu kullanıp öğelere, kurulum penceresine de dokunabilir. Bu isteğe bağlıdır ve varsayılan olarak kapalıdır: onsuz da Pia tamdır. Her hassas adım görünür onayın ve resmi sistem izinleri gerekir. Hiçbir şey gizli çalışmaz, hiçbir koruma aşılmaz."
+        }
+      ],
+      "bullets": [
+        "Birkaç dilde sohbet ve ses",
+        "Kontrolü sende olan hafıza",
+        "Sabah raporuyla arka plan işi",
+        "Bağlantılar sadece onayınla",
+        "Üstüne kendi aramaları, donanım kanıtı tamamlanınca"
+      ],
+      "cta": "Pia ile tanış"
+    },
+    "docs": {
+      "title": "Belgeler",
+      "description": "Pia yardım merkezi. Buradan kurulum, hat, platformlar, planlar ve güvenlik rehberlerine ulaşırsın.",
+      "h1": "Belgeler ve yardım",
+      "lead": "Her şey burada tek yerde. Hızlı başlangıçla başla, sonra hattını kur, ardından platformunda neyin çalıştığını ve Pia nın verini nasıl koruduğunu oku.",
+      "sections": [
+        {
+          "h": "Nereden başlamalı",
+          "p": "Hızlı başlangıç seni ilk açılıştan ilk görevine birkaç adımda götürür. Yeniysen önce o sayfayı oku, sonra buraya dön."
+        },
+        {
+          "h": "Pia neler yapabilir",
+          "p": "Her Şey sayfası sohbeti, sesi, hafızayı, arka plan işini ve aramaları açıklar. Detaya girmeden önceki genel bakış odur."
+        },
+        {
+          "h": "Hattı kurmak",
+          "p": "Hat sayfası kendi numaranı, Bluetooth bağlantısını ve yedek telefonu kapı olarak açıklar. SIP isteğe bağlıdır ve sadece gerçekten ihtiyacı olanlar içindir."
+        },
+        {
+          "h": "Platformları anlamak",
+          "p": "Önce Android gelir, sonra Windows, Linux, komut satırı ve Pia Home. Platform sayfası nerede neyin çalıştığını ve neyin yolda olduğunu dürüstçe söyler."
+        },
+        {
+          "h": "Küçük yazısız planlar",
+          "p": "Plan sayfası Pia'nın üstünden ne kadar aldığını açıklar: Free 0 €, Pia 10 € KDV dahil, Plus 20 € KDV dahil, Private 30 € KDV dahil aylık. Satın alma henüz açık değil, gizli masraf yok."
+        },
+        {
+          "h": "Güvenlik ve gizlilik",
+          "p": "Burada Pia nın veriyi nasıl yerelde tuttuğunu, neyin şifrelendiğini ve cihazından ne zaman bir şey çıktığını okursun. Onayın olmadan hiçbir şey olmaz."
+        },
+        {
+          "h": "Bir şey takılırsa",
+          "p": "Önce hattını ve bağlantını, sonra izinleri kontrol et. Çoğu sorun küçük ayarlardır ve rehberler bunları adıyla söyler."
+        }
+      ],
+      "bullets": [
+        "İlk günün için hızlı başlangıç",
+        "Hat ve Bluetooth adım adım",
+        "Platformlar dürüstçe açıklandı",
+        "Planlar ve fiyatlar uydurmasız",
+        "Güvenlik açık dille"
+      ],
+      "cta": "Hızlı başlangıçla başla"
+    },
+    "quickstart": {
+      "title": "Hızlı başlangıç",
+      "description": "Birkaç adımda Pia ile ilk görevine ulaş. Kur, dil seç, hafızayı ayarla ve başla.",
+      "h1": "Birkaç dakikada hazır",
+      "lead": "Kılavuza ihtiyacın yok. Bu adımlar seni ilk açılıştan ilk gerçek görevine götürür, gerisini yolda öğrenirsin.",
+      "sections": [
+        {
+          "h": "Birinci adım: Pia yı aç",
+          "p": "Pia yı Android telefonuna kur ve aç. Android ilk platformdur, diğerleri sonra gelir."
+        },
+        {
+          "h": "İkinci adım: dil seç",
+          "p": "Almanca, İngilizce, Türkçe ya da Arapça seç. Dili her an değiştirebilirsin, konuşmanın ortasında bile."
+        },
+        {
+          "h": "Üçüncü adım: kendini tanıt",
+          "p": "Pia ya adını ve şu an neyin önemli olduğunu söyle. Sadece verdiğini hatırlar ve hepsini yine silebilirsin."
+        },
+        {
+          "h": "Dördüncü adım: ilk görevi ver",
+          "p": "Pia dan küçük bir şey iste: bir hatırlatma, bir özet ya da resmi bir Almanca cümle. Nasıl çalıştığını hemen görürsün."
+        },
+        {
+          "h": "Beşinci adım: bağlantıları onayla",
+          "p": "Sadece gerçekten ihtiyacın olanı bağla, örneğin posta ya da takvim. Her onay ayrıdır ve her an geri alınabilir."
+        },
+        {
+          "h": "Altıncı adım: sabah raporunu aç",
+          "p": "Sabah raporunu etkinleştir ki Pia gece randevuları ve açık konuları toplasın. Uyanırsın ve günün ne getireceğini bilirsin."
+        },
+        {
+          "h": "Yedinci adım: hattı sonra kur",
+          "p": "Kendi numaranla aramalar hazır olduğunda gelir. Hat sayfası Bluetooth ve yedek telefonu sakin adımlarla açıklar. Donanımda gerçek arama hâlâ kanıtlanıyor."
+        }
+      ],
+      "bullets": [
+        "Ön bilgi gerekmez",
+        "Dil her an değişebilir",
+        "İlk görev dakikalar içinde",
+        "Bağlantılar sadece onayla",
+        "Hat kurulumu sadece hazırsan"
+      ],
+      "cta": "Şimdi başla"
+    },
+    "line": {
+      "title": "Hattını kur",
+      "description": "Kendi numaran, Bluetooth ve kapı olarak yedek telefon. Pia normal hattın üzerinden aramaları nasıl hazırlar, SIP sadece isteğe bağlı.",
+      "h1": "Senin numaran. Senin hattın.",
+      "lead": "Pia kendi numaranla, normal tarifenden aramalı, yabancı bir santralden değil. Burada yolların nasıl göründüğü ve neyin hâlâ kanıt istediği yazıyor.",
+      "sections": [
+        {
+          "h": "Yabancı numara değil, kendi numaran",
+          "p": "Pia nın aradığını gören senin numaranı görür. Bu muayenehane, dükkan ya da dairede güven yaratır ve her şeyi senin elinde tutar."
+        },
+        {
+          "h": "Normal tarife yeter",
+          "p": "Pahalı özel tarifeye gerek yok. Var olan hattın temel kalır, Pia onu sadece izninle kullanır."
+        },
+        {
+          "h": "Bluetooth yolu",
+          "p": "Bluetooth bağlantısıyla Pia telefonunla kulaklık gibi konuşabilir. Telefonun cebinde kalır, görüşmeyi Pia yürütür."
+        },
+        {
+          "h": "Kapı olarak yedek telefon",
+          "p": "Kartın takılı eski bir telefon evde kapı görevi görebilir. Pia ona bağlanır ve o hattan arar, ana cihazın serbest kalır."
+        },
+        {
+          "h": "SIP sadece isteğe bağlı",
+          "p": "SIP hattın varsa ek yol olarak kullanabilirsin. Zorunlu değildir ve çoğu insanın hiç ihtiyacı olmaz."
+        },
+        {
+          "h": "Dürüst durum",
+          "p": "Gerçek donanımda gerçek arama şu an kanıtlanan parçadır. Bu kanıt tamamlanmadan bitmiş bir arama özelliği sözü vermiyoruz."
+        },
+        {
+          "h": "Patron sensin",
+          "p": "Pia sadece izin verdiğinde arar ve her an araya girebilir ya da durdurabilirsin. Her izin geri alınabilir."
+        }
+      ],
+      "bullets": [
+        "Kendi numaranla aramalar",
+        "Normal tarifen temel olarak",
+        "Kulaklık gibi Bluetooth yolu",
+        "Evde kapı olarak yedek telefon",
+        "SIP isteğe bağlı, asla zorunlu değil"
+      ],
+      "cta": "Hattı anla"
+    },
+    "platforms": {
+      "title": "Platformlar ve planlar",
+      "description": "Önce Android, sonra Windows, Linux, komut satırı ve Pia Home. Artı Free, Pia, Plus ve Private planları kısaca.",
+      "h1": "Cihazlarında Pia",
+      "lead": "Pia telefonda başlar çünkü hayatın orada geçiyor. Sonra bilgisayara ve eve büyür, adım adım ve dürüstçe duyurularak.",
+      "sections": [
+        {
+          "h": "Önce Android",
+          "p": "Android sürümü önceliktir: her zaman yanında taşıdığın cihazda sohbet, ses, hafıza ve arka plan işi."
+        },
+        {
+          "h": "Windows ve Linux",
+          "p": "Bilgisayarda Pia dosyalar, metinler ve uzun işlerde yardım eder. Masaüstü sürümleri Android den sonra gelir."
+        },
+        {
+          "h": "Profesyoneller için komut satırı",
+          "p": "Terminalde çalışmayı seviyorsan yalın bir komut satırı alırsın. Hızlı, betiklenebilir ve yükten arınmış."
+        },
+        {
+          "h": "Evde Pia Home",
+          "p": "Pia Home evdeki sabit yeridir, örneğin hattına kapı olan yedek telefonla. Sen dışarıdayken bile Pia ulaşılabilir kalır."
+        },
+        {
+          "h": "Dört plan kısaca",
+          "p": "Tanışmak için Free, günlük hayat için Pia, daha fazla güç için Plus ve en yüksek ayrım için Private. Detaylar plan sayfasında."
+        },
+        {
+          "h": "Dürüst fiyatlar",
+          "p": "Free 0 €, Pia 10 € KDV dahil, Plus 20 € KDV dahil, Private 30 € KDV dahil aylık. Kendi hattınla aramalar bize bir şeye mal olmaz ve her planda ücretsizdir; sadece bulut dakikaları sınırlıdır. Satın alma henüz açık değil."
+        },
+        {
+          "h": "Her yerde tek hafıza",
+          "p": "Pia bir cihazda ne öğrenirse diğerlerinde de bilir, şifreli ve sadece senin için. Neyin paylaşılacağına sen karar verirsin."
+        }
+      ],
+      "bullets": [
+        "Android ilk platformdur",
+        "Windows ve Linux sonra gelir",
+        "Profesyoneller için komut satırı",
+        "Sabit yer olarak Pia Home",
+        "Dört plan: aylık 0, 10, 20, 30 € KDV dahil"
+      ],
+      "cta": "Planları gör"
+    },
+    "append": {
+      "calls": [
+        {
+          "h": "Muayenehaneyi arama",
+          "p": "Pia: Merhaba, ben Pia, Bay Alali için arıyorum, kontrol randevusu lazım. Muayenehane: Perşembe saat on uygun mu? Pia: Uygun, onaylıyorum ve takvimine işliyorum."
+        },
+        {
+          "h": "Dükkanı arama",
+          "p": "Pia: Merhaba, parça hâlâ stokta mı, bugün alabilir mi? Dükkan: Evet, akşam altıya kadar. Pia: Güzel, saat beşte geleceğini iletirim."
+        },
+        {
+          "h": "Daireyi arama",
+          "p": "Pia: Merhaba, başvuru için hangi belgeler hâlâ eksik? Daire: Sadece kimlik kopyası. Pia: Teşekkürler, iletirim ve bu akşam hatırlatırım."
+        },
+        {
+          "h": "Dürüstçe söylersek",
+          "p": "Bu örnekler aramaların nasıl görünmesi gerektiğini gösterir. Gerçek donanımda gerçek arama şu an kanıtlanıyor, o yüzden bunlar hedefdir, bitmiş söz değil."
+        }
+      ],
+      "faq": [
+        {
+          "h": "Pia gerçekten arayabiliyor mu?",
+          "p": "Henüz bitmiş söz olarak değil. Gerçek donanımda gerçek arama kanıtlanıyor ve tamamlanınca açıkça söyleyeceğiz."
+        },
+        {
+          "h": "Pia hangi dilleri konuşur?",
+          "p": "Almanca, İngilizce, Türkçe ve Arapça önce gelir, başka diller sonra. Resmi Almanca metinler güçlü yanlarından biridir."
+        },
+        {
+          "h": "Pia ne kadar?",
+          "p": "Free 0 €, Pia 10 € KDV dahil, Plus 20 € KDV dahil, Private 30 € KDV dahil aylık. Satın alma henüz açık değil: ödeme sistemi yok ve satın alınabilir olmayan hiçbir şey öyle gösterilmez. Kendi hattınla aramalar her planda ücretsizdir."
+        },
+        {
+          "h": "Verim bende kalır mı?",
+          "p": "Pia önce yerel kuruludur ve hafızasını şifreler. Cihazından çıkan her şey onayını ister."
+        }
+      ],
+      "connectors": [
+        {
+          "h": "Her bağlantıya onay",
+          "p": "Pia postayı, takvimi ya da dosyaları sadece açıkça izin verirsen bağlar. Hiçbir bağlantı gizlice oluşmaz."
+        },
+        {
+          "h": "Tek tek geri alınır",
+          "p": "Her bağlantıyı gerisini kaybetmeden tek başına kesebilirsin. Pia onsuz çalışmaya devam eder."
+        },
+        {
+          "h": "Sadece okuma ya da eylem de",
+          "p": "Pia nın sadece okuyup okuyamayacağına ya da yazıp gönderip gönderemeyeceğine sen karar verirsin. Eylem her zaman açık iznini ister."
+        }
+      ],
+      "plans": [
+        {
+          "h": "Ne kadarını üstünden alır?",
+          "p": "Free kanıtlar, Pia günlük işi yapar, Plus neredeyse her şeyi üstlenir, Private aynısını en yüksek gizlilikle yapar. Her planda sohbet, hafıza, kendi girişimi ve şifreli yedek var."
+        },
+        {
+          "h": "Satın alma konusunda dürüst",
+          "p": "Fiyatlar belli, ama satın alma henüz açık değil. Pia bir ön sürüm (v0), ödeme sistemi ve satın alma düğmesi yok."
+        }
+      ],
+      "privacy": [
+        {
+          "h": "Önce yerel",
+          "p": "Pia hafızasını cihazında tutar ve şifreler. Verin bir ürün değildir."
+        },
+        {
+          "h": "Gizli yol yok",
+          "p": "Pia nın ne gönderdiğini görürsün. Bağlantılar ve aramalar onayını ister ve kapatılabilir."
+        },
+        {
+          "h": "Silmek silmektir",
+          "p": "Sildiğin gider. Tek tek anıları ya da her şeyi birden kaldırabilirsin."
+        }
+      ]
+    }
+  },
+  "ar": {
+    "everything": {
+      "title": "كل شي تسويه Pia",
+      "description": "شات وصوت وذاكرة وشغل بالخلفية وموصلات وملفات وأهداف ومكالمات. Pia سكرتيرتك الرقمية: تسوي كل شي، وزايد تتصل بنفسها.",
+      "h1": "Pia تسوي كل شي. وتتصل بنفسها.",
+      "lead": "Pia شخصك الرقمي. تكتب وتحكي وتتذكر وتشتغل بالخلفية وتخلص شغلك مثل إنسان جنبك. الفرق: Pia كمان تقدر تتصل بنفسها.",
+      "sections": [
+        {
+          "h": "شات مثل البشر",
+          "p": "تكتب لPia عادي، ألماني أو عربي أو تركي أو إنجليزي. تفهم السياق، تسأل إذا ناقص شي، وتجاوب بوضوح بدون لف ودوران."
+        },
+        {
+          "h": "صوت وحكي",
+          "p": "احكي مع Pia إذا الكتابة بطيئة. تسمع وترد بصوتها وتقدر تلخص المكالمة عشان ما يضيع شي مهم."
+        },
+        {
+          "h": "ذاكرة باحترام",
+          "p": "Pia تتذكر اللي تأتمنها عليه: ذوقك ومواعيدك وأسماء ونقاط مفتوحة. أنت تقرر شو ينحفظ وتقدر تمسح أي شي بأي وقت."
+        },
+        {
+          "h": "شغل خلفي وتقرير صباحي",
+          "p": "وأنت نايم أو بالشغل، Pia تجهز اللي تحتاجه. الصبح يوصلك تقرير قصير فيه مواعيدك ورسايل مهمة وشغل مفتوح."
+        },
+        {
+          "h": "موصلات بموافقتك",
+          "p": "Pia تقدر تشتغل مع خدمات توصلها أنت، مثل الإيميل والتقويم والملفات. كل وصلة بدها موافقتك الصريحة وتقدر تقطعها بأي وقت."
+        },
+        {
+          "h": "ملفات وأهداف وأفكار",
+          "p": "Pia ترتب ملفاتك وتساعدك بأهدافك لأسابيع وتمسك أفكارك قبل ما تضيع. ملاحظة صغيرة تصير خطة بخطوات واضحة."
+        },
+        {
+          "h": "تذكير وبحث وكتابة",
+          "p": "Pia تذكرك بالوقت، تبحث بمصادر، وتكتب أو تترجم ألماني رسمي للدائرة أو المدرسة أو الشغل."
+        },
+        {
+          "h": "وبعدين تتصل",
+          "p": "Pia تحكي وتتكلم وتتذكر وتشتغل بالخلفية وتستعمل موصلاتك وتدير ملفاتك وأهدافك. وزايد تمسك السماعة وتتصل بنفسها، مثل عيادة أو محل. المكالمة الحقيقية على هاردوير حقيقي قيد الإثبات الحين ولسا مو وعد جاهز."
+        },
+        {
+          "h": "تحكم اختياري بالجهاز",
+          "p": "بس إذا بدك، Pia تقدر تتحكم بجوالك وتضغط العناصر وحتى حوار التثبيت. ذا اختياري ومطفي افتراضياً: وبدونه Pia كاملة. كل خطوة حساسة تحتاج موافقتك الظاهرة وصلاحيات نظام رسمية. ما في شي مخفي ولا تجاوز حماية."
+        }
+      ],
+      "bullets": [
+        "شات وصوت بعدة لغات",
+        "ذاكرة تحت سيطرتك",
+        "شغل خلفي مع تقرير صباحي",
+        "موصلات بس بموافقتك",
+        "وزايد مكالماتها بنفسها لما يثبت الهاردوير"
+      ],
+      "cta": "تعرف على Pia"
+    },
+    "docs": {
+      "title": "الدوكمنتيشن",
+      "description": "مركز مساعدة Pia. من هون توصل لأدلة البدء والخط والمنصات والخطط والأمان.",
+      "h1": "دوكمنتيشن ومساعدة",
+      "lead": "كل شي هون بمكان واحد. ابدأ بالبدء السريع، بعدين جهز خطك، وبعدها اقرأ شو يشتغل على منصتك وكيف Pia تحمي بياناتك.",
+      "sections": [
+        {
+          "h": "من وين تبدأ",
+          "p": "البدء السريع ياخذك بخطوات قليلة من أول فتح لأول مهمة. إذا جديد اقرأ هذي الصفحة أول وارجع هون بعدها."
+        },
+        {
+          "h": "شو تقدر Pia تسوي",
+          "p": "صفحة كل شي تشرح الشات والصوت والذاكرة والشغل الخلفي والمكالمات. هي النظرة العامة قبل ما تدخل بالتفاصيل."
+        },
+        {
+          "h": "تجهيز الخط",
+          "p": "صفحة الخط تشرح رقمك الخاص والبلوتوث والجوال الاحتياطي كبوابة. SIP اختياري وبس للي يحتاجه فعلاً."
+        },
+        {
+          "h": "فهم المنصات",
+          "p": "أندرويد أولاً، بعدين ويندوز ولينكس وسطر الأوامر وPia Home. صفحة المنصات تقول بصدق شو يشتغل وين وشو لسا جاي."
+        },
+        {
+          "h": "خطط بدون حروف صغيرة",
+          "p": "صفحة الخطط بتشرح قديش Pia بتشيل عنك: Free بـ0 يورو، Pia بـ10 يورو شامل ضريبة القيمة المضافة، Plus بـ20 يورو شامل ضريبة القيمة المضافة، Private بـ30 يورو شامل ضريبة القيمة المضافة بالشهر. الشراء لسا مو مفتوح، وبدون تكاليف مخفية."
+        },
+        {
+          "h": "أمان وخصوصية",
+          "p": "هون تقرأ كيف Pia تخلي البيانات محلية وشو يتشفر ومتى شي يطلع من جهازك. ما يصير شي بدون موافقتك."
+        },
+        {
+          "h": "إذا علق شي",
+          "p": "شيك خطك واتصالك أول، بعدين الصلاحيات. أغلب المشاكل إعدادات صغيرة والأدلة تسميها باسمها."
+        }
+      ],
+      "bullets": [
+        "بدء سريع لأول يوم",
+        "خط وبلوتوث خطوة خطوة",
+        "منصات مشروحة بصدق",
+        "خطط وأسعار بدون اختراع",
+        "أمان بكلام واضح"
+      ],
+      "cta": "ابدأ بالبدء السريع"
+    },
+    "quickstart": {
+      "title": "بدء سريع",
+      "description": "بخطوات قليلة لأول مهمة مع Pia. ثبت واختار لغة وجهز الذاكرة وانطلق.",
+      "h1": "جاهز بدقايق قليلة",
+      "lead": "ما تحتاج دليل. هذي الخطوات تاخذك من أول فتح لأول مهمة حقيقية، والباقي تتعلمه بالطريق.",
+      "sections": [
+        {
+          "h": "خطوة واحد: افتح Pia",
+          "p": "ثبت Pia على جوالك الأندرويد وافتحها. أندرويد هي المنصة الأولى والباقي يجي بعدها."
+        },
+        {
+          "h": "خطوة اثنين: اختار لغة",
+          "p": "اختار ألماني أو إنجليزي أو تركي أو عربي. تقدر تبدل اللغة بأي وقت، حتى بنص الحكي."
+        },
+        {
+          "h": "خطوة ثلاثة: عرف بنفسك",
+          "p": "قول لPia اسمك وشو المهم الحين. تتذكر بس اللي تعطيها إياه وتقدر تمسح كله بعدين."
+        },
+        {
+          "h": "خطوة أربعة: أعط أول مهمة",
+          "p": "اطلب من Pia شي صغير: تذكير أو تلخيص أو جملة ألماني رسمي. تشوف على طول كيف تشتغل."
+        },
+        {
+          "h": "خطوة خمسة: وافق على الموصلات",
+          "p": "وصل بس اللي تحتاجه فعلاً، مثل الإيميل أو التقويم. كل موافقة لوحدها وتقدر تسحبها بأي وقت."
+        },
+        {
+          "h": "خطوة ستة: شغل التقرير الصباحي",
+          "p": "فعل التقرير الصباحي عشان Pia تجمع بالليل مواعيدك ونقاطك المفتوحة. تصحى وتعرف شو عندك باليوم."
+        },
+        {
+          "h": "خطوة سبعة: الخط بعدين",
+          "p": "المكالمات برقمك الخاص تجي لما تكون جاهز. صفحة الخط تشرح البلوتوث والجوال الاحتياطي على مهل. المكالمة الحقيقية على الهاردوير لسا قيد الإثبات."
+        }
+      ],
+      "bullets": [
+        "ما تحتاج خبرة سابقة",
+        "اللغة تتبدل بأي وقت",
+        "أول مهمة بدقايق",
+        "موصلات بس بموافقة",
+        "الخط بس لما تكون جاهز"
+      ],
+      "cta": "ابدأ الحين"
+    },
+    "line": {
+      "title": "جهز خطك",
+      "description": "رقمك الخاص وبلوتوث وجوال احتياطي كبوابة. كيف Pia تجهز مكالمات على خطك العادي، وSIP اختياري بس.",
+      "h1": "رقمك. خطك.",
+      "lead": "Pia لازم تتصل برقمك الخاص، على اشتراكك العادي، مو من مركز غريب. هون كيف الطرق شكلها وشو لسا يحتاج إثبات.",
+      "sections": [
+        {
+          "h": "رقمك الخاص مو رقم غريب",
+          "p": "اللي يشوف Pia تتصل يشوف رقمك. هذا يبني ثقة عند العيادة أو المحل أو الدائرة ويخلي كل شي بيدك."
+        },
+        {
+          "h": "اشتراك عادي يكفي",
+          "p": "ما تحتاج تعرفة خاصة غالية. خطك الموجود يبقى الأساس وPia تستخدمه بس بإذنك."
+        },
+        {
+          "h": "طريق البلوتوث",
+          "p": "عن طريق البلوتوث تقدر Pia تحكي مع جوالك مثل سماعة. جوالك يبقى بجيبك وPia تدير المكالمة."
+        },
+        {
+          "h": "جوال احتياطي كبوابة",
+          "p": "جوال قديم فيه شريحتك يقدر يكون بوابة بالبيت. Pia تتوصل فيه وتتصل من هالخط وجهازك الأساسي يبقى فاضي."
+        },
+        {
+          "h": "SIP اختياري بس",
+          "p": "إذا عندك خط SIP تقدر تستخدمه كطريق زيادة. مو إجباري وأغلب الناس ما يحتاجوه أبداً."
+        },
+        {
+          "h": "الوضع بصدق",
+          "p": "المكالمة الحقيقية على هاردوير حقيقي هي الجزء اللي قيد الإثبات الحين. لين ما يثبت ما نوعد بمكالمات جاهزة."
+        },
+        {
+          "h": "أنت المدير",
+          "p": "Pia تتصل بس لما تسمح لها وتقدر تدخل أو توقفها بأي لحظة. كل إذن يقدر ينسحب."
+        }
+      ],
+      "bullets": [
+        "مكالمات برقمك الخاص",
+        "اشتراكك العادي هو الأساس",
+        "طريق بلوتوث مثل سماعة",
+        "جوال احتياطي كبوابة بالبيت",
+        "SIP اختياري ومو إجباري أبداً"
+      ],
+      "cta": "افهم الخط"
+    },
+    "platforms": {
+      "title": "المنصات والخطط",
+      "description": "أندرويد أولاً، بعدين ويندوز ولينكس وسطر أوامر وPia Home. ومعها الخطط الأربع Free وPia وPlus وPrivate باختصار.",
+      "h1": "Pia على أجهزتك",
+      "lead": "Pia تبدأ على الجوال لأن حياتك هناك. بعدين تكبر للكمبيوتر والبيت، خطوة خطوة وبإعلان صادق.",
+      "sections": [
+        {
+          "h": "أندرويد أولاً",
+          "p": "نسخة أندرويد هي الأولوية: شات وصوت وذاكرة وشغل خلفي على الجهاز اللي دايماً معك."
+        },
+        {
+          "h": "ويندوز ولينكس",
+          "p": "على الكمبيوتر Pia تساعدك بالملفات والنصوص والشغل الطويل. نسخ سطح المكتب تجي بعد أندرويد."
+        },
+        {
+          "h": "سطر أوامر للمحترفين",
+          "p": "إذا تحب تشتغل بالطرفية تاخذ سطر أوامر خفيف. سريع ويتأتمت وبدون حمل زايد."
+        },
+        {
+          "h": "Pia Home بالبيت",
+          "p": "Pia Home مكانها الثابت بالبيت، مثلاً مع جوال احتياطي كبوابة لخطك. Pia تبقى تنوصل حتى وأنت برا."
+        },
+        {
+          "h": "أربع خطط باختصار",
+          "p": "Free للتعارف وPia لليوم بيوم وPlus لقوة أكثر وPrivate لأقصى عزل. التفاصيل بصفحة الخطط."
+        },
+        {
+          "h": "أسعار بصدق",
+          "p": "Free بـ0 يورو، Pia بـ10 يورو شامل ضريبة القيمة المضافة، Plus بـ20 يورو شامل ضريبة القيمة المضافة، Private بـ30 يورو شامل ضريبة القيمة المضافة بالشهر. المكالمات بخطك الخاص ما بتكلّفنا شي ومجانية بكل خطة؛ بس دقايق السحابة محدودة. الشراء لسا مو مفتوح."
+        },
+        {
+          "h": "ذاكرة واحدة بكل مكان",
+          "p": "اللي تتعلمه Pia بجهاز تعرفه بالباقي، مشفر وبس إلك. أنت تقرر شو يتشارك."
+        }
+      ],
+      "bullets": [
+        "أندرويد هي المنصة الأولى",
+        "ويندوز ولينكس بعدها",
+        "سطر أوامر للمحترفين",
+        "Pia Home مكان ثابت",
+        "أربع خطط: 0 و10 و20 و30 يورو شامل ضريبة القيمة المضافة بالشهر"
+      ],
+      "cta": "شوف الخطط"
+    },
+    "append": {
+      "calls": [
+        {
+          "h": "مكالمة عيادة",
+          "p": "Pia: مرحبا، أنا Pia أتصل عن السيد العلالي ويحتاج موعد فحص. العيادة: يناسب الخميس الساعة عشرة؟ Pia: يناسب، أأكد وأسجله بتقويمه."
+        },
+        {
+          "h": "مكالمة محل",
+          "p": "Pia: مرحبا، القطعة لسا موجودة ويقدر ياخذها اليوم؟ المحل: إيه، لين الساعة ستة المسا. Pia: تمام، أبلغه يجي الساعة خمسة."
+        },
+        {
+          "h": "مكالمة دائرة",
+          "p": "Pia: مرحبا، شو الأوراق الناقصة لسا للطلب؟ الدائرة: بس نسخة الهوية. Pia: شكراً، أوصلها وأذكره الليلة."
+        },
+        {
+          "h": "بصدق",
+          "p": "هذي الأمثلة تبين كيف المكالمات لازم تكون. المكالمة الحقيقية على هاردوير حقيقي قيد الإثبات الحين، فهذي أهداف مو وعد جاهز."
+        }
+      ],
+      "faq": [
+        {
+          "h": "Pia تقدر تتصل فعلاً الحين؟",
+          "p": "لسا مو كوعد جاهز. المكالمة الحقيقية على هاردوير حقيقي قيد الإثبات ونقولها بصوت عالي لما تثبت."
+        },
+        {
+          "h": "شو لغات Pia؟",
+          "p": "ألماني وإنجليزي وتركي وعربي أولاً ولغات ثانية بعدين. الألماني الرسمي من نقاط قوتها."
+        },
+        {
+          "h": "كم سعر Pia؟",
+          "p": "Free بـ0 يورو، Pia بـ10 يورو شامل ضريبة القيمة المضافة، Plus بـ20 يورو شامل ضريبة القيمة المضافة، Private بـ30 يورو شامل ضريبة القيمة المضافة بالشهر. الشراء لسا مو مفتوح: ما في دفع بعد، وما بينعرض شي للشراء وهو مو قابل للشراء. المكالمات بخطك الخاص مجانية بكل خطة."
+        },
+        {
+          "h": "بياناتي تبقى عندي؟",
+          "p": "Pia مبنية محلي أولاً وتشفر ذاكرتها. أي شي يطلع من جهازك يحتاج موافقتك."
+        }
+      ],
+      "connectors": [
+        {
+          "h": "موافقة لكل موصل",
+          "p": "Pia توصل الإيميل أو التقويم أو الملفات بس لما تسمح بوضوح. ما في وصلة تصير بالسر."
+        },
+        {
+          "h": "تنسحب وحدة وحدة",
+          "p": "تقدر تقطع كل موصل لوحده بدون ما تخسر الباقي. Pia تكمل شغلها بدونه عادي."
+        },
+        {
+          "h": "قراءة بس أو فعل كمان",
+          "p": "أنت تقرر إذا Pia تقرأ بس أو تكتب وترسل كمان. الفعل دايماً يحتاج إذنك الواضح."
+        }
+      ],
+      "plans": [
+        {
+          "h": "قديش بتشيل عنك؟",
+          "p": "Free بتثبت، Pia بتعمل اليومي، Plus بتاخد تقريباً كل شي، وPrivate بتعمل نفس الشي بأقصى خصوصية. بكل خطة: شات وذاكرة ومبادرة ونسخة مشفرة."
+        },
+        {
+          "h": "بصدق عن الشراء",
+          "p": "الأسعار ثابتة بس الشراء لسا مو مفتوح. Pia نسخة تجريبية (v0)، ما في دفع وما في زر شراء."
+        }
+      ],
+      "privacy": [
+        {
+          "h": "محلي أولاً",
+          "p": "Pia تخلي ذاكرتها على جهازك وتشفرها. بياناتك مو منتج."
+        },
+        {
+          "h": "ما في طرق سرية",
+          "p": "تشوف شو ترسل Pia. الموصلات والمكالمات تحتاج موافقتك وتقدر تطفيها."
+        },
+        {
+          "h": "المسح يعني مسح",
+          "p": "اللي تمسحه راح. تقدر تمسح ذكريات مفردة أو كل شي مرة وحدة."
+        }
+      ]
+    }
+  }
+}

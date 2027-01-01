@@ -1,0 +1,1146 @@
+{
+  "hi": {
+    "home": {
+      "title": "Pia: आपकी डिजिटल सेक्रेटरी",
+      "description": "Pia एक जर्मन डिजिटल सेक्रेटरी है, व्यक्ति की तरह। वह आपके नंबर से कॉल करती है और यादें स्थानीय रूप से एन्क्रिप्ट रखती है।",
+      "h1": "Pia से मिलिए, आपकी डिजिटल सेक्रेटरी",
+      "lead": "Pia कोई साधारण सहायक नहीं है। वह एक डिजिटल व्यक्ति है: वह आपके लिए कॉल करती है, आपके काम संभालती है और आपको याद रखती है, जैसे एक असली सेक्रेटरी, बस डिजिटल रूप में।",
+      "sections": [
+        {
+          "h": "वह आपके लिए कॉल करती है",
+          "p": "Pia का मुख्य काम टेलीफ़ोनी है। वह आपके अपने नंबर और आपके सामान्य मोबाइल सब्सक्रिप्शन से कॉल करती है, Bluetooth हेडसेट के ज़रिए, ठीक वैसे, जैसे आप खुद कॉल करते।"
+        },
+        {
+          "h": "वह आपको याद रखती है",
+          "p": "Pia की याददाश्त आपके डिवाइस पर एन्क्रिप्ट होकर रहती है। कोई टेलीमेट्री नहीं, कोई छिपा ट्रैकिंग नहीं, आपकी जानकारी आपकी ही रहती है।"
+        },
+        {
+          "h": "ईमानदारी से: अभी विकास में है",
+          "p": "Pia अभी बन रही है। हम कुछ भी तैयार होने का दावा नहीं करते जो तैयार नहीं है, जो काम करता है वही बताते हैं, और जो अभी बन रहा है, वह साफ़ कहते हैं।"
+        }
+      ],
+      "bullets": [
+        "आपके नंबर से कॉल, आपके सामान्य सब्सक्रिप्शन पर",
+        "स्थानीय, एन्क्रिप्टेड याददाश्त, शून्य टेलीमेट्री",
+        "Pia Home और आपकी सहमति से जुड़ने वाले कनेक्टर",
+        "Free, Pia, Plus और Private प्लान"
+      ],
+      "cta": "Pia को जानें"
+    },
+    "calls": {
+      "title": "कॉल: Pia आपके नंबर से कॉल करती है",
+      "description": "Pia आपके अपने नंबर और सामान्य सब्सक्रिप्शन से Bluetooth हेडसेट के ज़रिए कॉल करती है। कॉल कोई पेवॉल नहीं है।",
+      "h1": "Pia आपके नंबर से कॉल करती है",
+      "lead": "किसी अजनबी नंबर से नहीं, किसी कॉल सेंटर से नहीं। Pia आपके नंबर से, आपके सामान्य मोबाइल सब्सक्रिप्शन पर कॉल करती है, सामने वाले को वही नंबर दिखता है जो वह जानता है।",
+      "sections": [
+        {
+          "h": "Bluetooth हेडसेट वाला तरीका",
+          "p": "आपका फ़ोन आपके पास रहता है और Pia Bluetooth हेडसेट की तरह जुड़ती है। कॉल आपके सब्सक्रिप्शन से जाती है, जैसे आप खुद बात कर रहे हों। इसके लिए किसी बाहरी कॉल सेवा पर निर्भर रहने की ज़रूरत नहीं।"
+        },
+        {
+          "h": "कॉल पेवॉल नहीं है",
+          "p": "अपने नंबर से कॉल करना किसी महंगे प्लान के पीछे बंद नहीं है। यह Pia का मूल काम है, इसलिए यह हर प्लान का हिस्सा है। सिर्फ़ क्लाउड कॉल के मिनट प्लान के हिसाब से सीमित हो सकते हैं।"
+        },
+        {
+          "h": "अभी विकास में",
+          "p": "असली कॉल का परीक्षण अभी बाकी है और इसके लिए एक सत्यापित नंबर चाहिए। हम तब तक कोई वादा नहीं करते, जब तक यह सच में काम न करे।"
+        }
+      ],
+      "bullets": [
+        "आपका अपना नंबर, आपका सामान्य सब्सक्रिप्शन",
+        "Bluetooth हेडसेट के ज़रिए जुड़ाव",
+        "स्पेयर फ़ोन को गेटवे की तरह इस्तेमाल करने का विकल्प",
+        "कॉल किसी पेवॉल के पीछे नहीं"
+      ],
+      "cta": "प्लान देखें"
+    },
+    "home-device": {
+      "title": "Pia Home: घर पर आपकी सेक्रेटरी",
+      "description": "Pia Home घर के लिए है: एक डिवाइस जो घर पर रहता है ताकि Pia आपके नंबर से कॉल कर सके और घर से आपके काम संभाल सके।",
+      "h1": "Pia Home, घर पर Pia",
+      "lead": "Pia Home घर पर रहती है। एक स्पेयर फ़ोन गेटवे की तरह काम करता है, ताकि Pia घर से आपके नंबर पर कॉल कर सके, भले ही आप बाहर हों।",
+      "sections": [
+        {
+          "h": "स्पेयर फ़ोन ही गेटवे है",
+          "p": "बहुत से लोगों के पास पुराना फ़ोन पड़ा होता है। Pia Home उसी को काम में लाती है: वह घर पर रहता है, आपकी लाइन से जुड़ा रहता है, और Pia उसी के ज़रिए कॉल करती है।"
+        },
+        {
+          "h": "घर से, आपके लिए",
+          "p": "अपॉइंटमेंट के लिए कॉल, किसी दफ़्तर से जानकारी, या कोई काम जो फ़ोन पर ही होता है, Pia Home घर से यह सब संभालती है और आपको बता देती है कि क्या हुआ।"
+        },
+        {
+          "h": "अभी विकास में",
+          "p": "Pia Home अभी बन रही है। असली डिवाइस और असली लाइन पर परीक्षण अभी बाकी है, इसलिए हम अभी कोई तैयार उत्पाद होने का दावा नहीं करते।"
+        }
+      ],
+      "bullets": [
+        "स्पेयर फ़ोन गेटवे के रूप में",
+        "आपके नंबर और सामान्य सब्सक्रिप्शन से कॉल",
+        "आप बाहर हों तब भी घर से काम",
+        "अभी विकास में, ईमानदारी से बताया गया"
+      ],
+      "cta": "कॉल कैसे काम करती हैं, देखें"
+    },
+    "connectors": {
+      "title": "कनेक्टर: सिर्फ़ आपकी सहमति से",
+      "description": "Pia आपकी सेवाओं से तभी जुड़ती है जब आप सहमति दें। हर कनेक्टर आपकी मर्ज़ी से चालू होता है और कभी भी बंद किया जा सकता है।",
+      "h1": "कनेक्टर, सिर्फ़ आपकी सहमति से",
+      "lead": "Pia आपकी ईमेल, कैलेंडर या अन्य सेवाओं से अपने आप नहीं जुड़ती। हर कनेक्शन के लिए पहले आपकी साफ़ सहमति चाहिए, और आप उसे कभी भी वापस ले सकते हैं।",
+      "sections": [
+        {
+          "h": "पहले पूछना, फिर करना",
+          "p": "बाहर की दुनिया में कुछ भेजने या बदलने से पहले Pia आपसे पूछती है। वह आपके नाम पर चुपचाप कुछ नहीं करती।"
+        },
+        {
+          "h": "आप तय करते हैं कि क्या जुड़े",
+          "p": "हर कनेक्टर अलग से चालू होता है। जो आप नहीं जोड़ना चाहते, वह जुड़ता ही नहीं, और जो जुड़ा है, उसे आप कभी भी अलग कर सकते हैं।"
+        },
+        {
+          "h": "अभी विकास में",
+          "p": "कनेक्टर अभी बनाए जा रहे हैं। कौन-सी सेवाएँ पहले आएँगी, यह विकास के साथ तय होगा, हम पहले से कोई सूची का वादा नहीं करते।"
+        }
+      ],
+      "bullets": [
+        "हर कनेक्शन के लिए आपकी सहमति ज़रूरी",
+        "कभी भी अलग किया जा सकता है",
+        "बाहर कुछ करने से पहले Pia पूछती है",
+        "कोई छिपा एक्सेस नहीं"
+      ],
+      "cta": "गोपनीयता के बारे में पढ़ें"
+    },
+    "plans": {
+      "title": "प्लान: Free, Pia, Plus, Private",
+      "description": "Pia कॉल करती है और काम पूरा करती है, आपको कुछ कहना नहीं पड़ता। Free 0 €, Pia 10 € VAT सहित, Plus 20 € VAT सहित, Private 30 € VAT सहित प्रति महीना। आपकी अपनी लाइन से कॉल हर प्लान में मुफ़्त है।",
+      "h1": "चार प्लान, साफ़ बात",
+      "lead": "Pia कॉल करती है और काम पूरा करती है, आपको कुछ कहना नहीं पड़ता। प्लान सिर्फ़ यह बताते हैं कि वह आपसे कितना लेती है: Free 0 €, Pia 10 € VAT सहित, Plus 20 € VAT सहित, Private 30 € VAT सहित प्रति महीना।",
+      "sections": [
+        {
+          "h": "Free: 0 € प्रति महीना, सबूत",
+          "p": "वह आपके नंबर से कॉल करती है और काम पूरा करती है, आप कुछ नहीं कहते। चैट, याददाश्त, पहल, एन्क्रिप्टेड बैकअप और बुनियादी कनेक्शन शामिल, बिना खाते और बिना कुंजी के मज़बूत मुफ़्त मॉडल। तंग दैनिक सीमाएँ, धीमी कतार, कोई क्लाउड नंबर नहीं, कोई ऑटोमेशन नहीं, कोई स्वार्म नहीं। धीमी, कभी बेवकूफ़ नहीं।"
+        },
+        {
+          "h": "Pia: 10 € VAT सहित प्रति महीना, हर दिन के लिए",
+          "p": "वह रोज़ की कॉल और छोटे काम आपसे ले लेती है। अधिक संदेश, आवाज़, अधिक कनेक्शन, रिमाइंडर और बुनियादी ऑटोमेशन, कतार की जगह प्राथमिकता और महीने में 30 क्लाउड मिनट।"
+        },
+        {
+          "h": "Plus: 20 € VAT सहित प्रति महीना, लगभग सब कुछ",
+          "p": "वह लगभग आपका पूरा दिन संभालती है: ऊँची सीमाएँ, पूरा स्वार्म, सभी कनेक्शन, रूटीन, फोन और डेस्कटॉप सिंक, पूरा मीडिया, सबसे तेज़ रास्ता और महीने में 200 क्लाउड मिनट।"
+        },
+        {
+          "h": "Private: 30 € VAT सहित प्रति महीना, निजी या कंपनी",
+          "p": "Plus का सब कुछ, लेकिन पहले स्थानीय: आपका अपना डिवाइस, आपका अपना ब्राउज़र, अधिकतम गोपनीयता, स्थानीय मॉडल, एन्क्रिप्टेड सिंक। कोई प्लान सीमा नहीं, सिर्फ़ असली प्रदाता लागत, ईमानदारी से आगे बढ़ाई गई।"
+        },
+        {
+          "h": "आपकी अपनी लाइन हमेशा मुफ़्त",
+          "p": "आपके नंबर से कॉल हमें कुछ नहीं लगती, इसलिए Free समेत हर प्लान में मुफ़्त है। सिर्फ़ क्लाउड नंबर पर असली पैसा लगता है, इसलिए क्लाउड मिनट सीमित हैं: 0, 30, 200, और Private में कोई प्लान सीमा नहीं।"
+        }
+      ],
+      "bullets": [
+        "Free 0 €, Pia 10 € VAT सहित, Plus 20 € VAT सहित, Private 30 € VAT सहित प्रति महीना",
+        "Pia कॉल करती है और काम पूरा करती है, आप कुछ नहीं कहते",
+        "आपकी अपनी लाइन हर प्लान में मुफ़्त, सिर्फ़ क्लाउड मिनट सीमित",
+        "खरीद अभी खुली नहीं है, कोई भुगतान प्रणाली नहीं"
+      ],
+      "cta": "प्लान पर सवाल"
+    },
+    "privacy": {
+      "title": "गोपनीयता: एन्क्रिप्टेड, स्थानीय, शून्य टेलीमेट्री",
+      "description": "Pia की याददाश्त आपके डिवाइस पर एन्क्रिप्ट होकर रहती है। शून्य टेलीमेट्री, कोई छिपा ट्रैकिंग नहीं, आपकी जानकारी आपकी है।",
+      "h1": "आपकी जानकारी, आपकी ही",
+      "lead": "Pia इस तरह बनाई गई है कि आपकी यादें आपके पास रहें: स्थानीय रूप से, एन्क्रिप्ट होकर, और बिना किसी टेलीमेट्री के।",
+      "sections": [
+        {
+          "h": "स्थानीय और एन्क्रिप्टेड याददाश्त",
+          "p": "जो Pia आपके बारे में याद रखती है, वह आपके डिवाइस पर एन्क्रिप्ट होकर रहता है, किसी दूर के सर्वर पर खुला नहीं पड़ा रहता।"
+        },
+        {
+          "h": "शून्य टेलीमेट्री",
+          "p": "Pia आपके इस्तेमाल की रिपोर्ट कहीं नहीं भेजती। कोई छिपा ट्रैकिंग नहीं, कोई आँकड़े इकट्ठा करना नहीं।"
+        },
+        {
+          "h": "सहमति के बिना कुछ नहीं",
+          "p": "सेवाएँ तभी जुड़ती हैं जब आप सहमति दें, और बाहर कुछ करने से पहले Pia आपसे पूछती है। नियंत्रण आपके हाथ में रहता है।"
+        }
+      ],
+      "bullets": [
+        "एन्क्रिप्टेड स्थानीय याददाश्त",
+        "शून्य टेलीमेट्री",
+        "कनेक्टर सिर्फ़ सहमति से",
+        "स्थानीय-प्रथम डिज़ाइन"
+      ],
+      "cta": "डेटा सुरक्षा विवरण पढ़ें"
+    },
+    "faq": {
+      "title": "अक्सर पूछे जाने वाले सवाल: Pia",
+      "description": "Pia के बारे में आम सवाल: क्या वह सहायक है, वह कैसे कॉल करती है, कीमत क्या है और वह कब तैयार होगी।",
+      "h1": "अक्सर पूछे जाने वाले सवाल",
+      "lead": "Pia के बारे में सबसे आम सवालों के सीधे जवाब, बिना बढ़ा-चढ़ाकर।",
+      "sections": [
+        {
+          "h": "क्या Pia एक सहायक है?",
+          "p": "नहीं। Pia एक डिजिटल सेक्रेटरी है, एक व्यक्ति की तरह। वह सिर्फ़ सवालों के जवाब नहीं देती, वह आपके लिए कॉल करती है, काम संभालती है और आपको याद रखती है।"
+        },
+        {
+          "h": "वह किस नंबर से कॉल करती है?",
+          "p": "आपके अपने नंबर से, आपके सामान्य मोबाइल सब्सक्रिप्शन पर, Bluetooth हेडसेट के ज़रिए। स्पेयर फ़ोन को गेटवे की तरह इस्तेमाल करना भी योजना में है।"
+        },
+        {
+          "h": "क्या कॉल के लिए महंगा प्लान चाहिए?",
+          "p": "नहीं। अपने नंबर से कॉल करना पेवॉल नहीं है। सिर्फ़ क्लाउड कॉल के मिनट प्लान के हिसाब से सीमित हो सकते हैं।"
+        },
+        {
+          "h": "मेरी जानकारी कहाँ रहती है?",
+          "p": "आपके डिवाइस पर, एन्क्रिप्ट होकर। Pia में शून्य टेलीमेट्री है और सेवाएँ सिर्फ़ आपकी सहमति से जुड़ती हैं।"
+        },
+        {
+          "h": "Pia कब तैयार होगी?",
+          "p": "वह अभी विकास में है। असली कॉल का परीक्षण अभी बाकी है, इसलिए हम कोई तारीख़ का वादा नहीं करते।"
+        },
+        {
+          "h": "कीमत क्या है?",
+          "p": "Free 0 €, Pia 10 € VAT सहित, Plus 20 € VAT सहित, Private 30 € VAT सहित प्रति महीना। खरीद अभी खुली नहीं है: कोई भुगतान प्रणाली नहीं है, और जो खरीदा नहीं जा सकता वह वैसा दिखाया नहीं जाता। आपकी अपनी लाइन से कॉल हर प्लान में मुफ़्त है।"
+        }
+      ],
+      "bullets": [
+        "Pia एक सेक्रेटरी है, सहायक नहीं",
+        "आपके नंबर से कॉल, पेवॉल नहीं",
+        "स्थानीय एन्क्रिप्टेड याददाश्त, शून्य टेलीमेट्री",
+        "अभी विकास में"
+      ],
+      "cta": "प्लान देखें"
+    },
+    "impressum": {
+      "title": "इम्प्रेसम: Pia",
+      "description": "इस वेबसाइट के लिए ज़िम्मेदार: Alaa Alali, Cham, Deutschland। संपर्क पूछने पर।",
+      "h1": "इम्प्रेसम",
+      "lead": "इस वेबसाइट के लिए ज़िम्मेदार व्यक्ति की जानकारी।",
+      "sections": [
+        {
+          "h": "ज़िम्मेदार",
+          "p": "Alaa Alali, Cham, Deutschland।"
+        },
+        {
+          "h": "संपर्क",
+          "p": "Kontakt auf Anfrage, संपर्क पूछने पर उपलब्ध है। हम यहाँ कोई पता नहीं गढ़ते।"
+        }
+      ],
+      "bullets": [
+        "Alaa Alali",
+        "Cham, Deutschland",
+        "Kontakt auf Anfrage"
+      ],
+      "cta": "होम पर वापस जाएँ"
+    },
+    "datenschutz": {
+      "title": "डेटा सुरक्षा: Pia वेबसाइट",
+      "description": "यह वेबसाइट स्थिर है: कोई कुकी नहीं, localStorage में सिर्फ़ आपकी भाषा की पसंद, होस्टिंग surge.sh पर।",
+      "h1": "डेटा सुरक्षा",
+      "lead": "यह वेबसाइट जानबूझकर सरल रखी गई है: स्थिर पेज, कोई कुकी नहीं, कोई ट्रैकिंग नहीं।",
+      "sections": [
+        {
+          "h": "कोई कुकी नहीं",
+          "p": "यह वेबसाइट कोई कुकी नहीं रखती और आपका पीछा नहीं करती। कोई विश्लेषण, कोई विज्ञापन ट्रैकिंग नहीं।"
+        },
+        {
+          "h": "localStorage में सिर्फ़ भाषा",
+          "p": "आपके ब्राउज़र के localStorage में सिर्फ़ आपकी चुनी हुई भाषा रखी जाती है, ताकि साइट आपकी भाषा में खुले। इससे ज़्यादा कुछ नहीं।"
+        },
+        {
+          "h": "होस्टिंग",
+          "p": "यह वेबसाइट surge.sh पर होस्ट की गई है। पेज स्थिर फ़ाइलों के रूप में दिए जाते हैं।"
+        }
+      ],
+      "bullets": [
+        "स्थिर वेबसाइट",
+        "कोई कुकी नहीं",
+        "localStorage: सिर्फ़ भाषा की पसंद",
+        "होस्ट: surge.sh"
+      ],
+      "cta": "होम पर वापस जाएँ"
+    },
+    "game": {
+      "title": "खेल: Pia के साथ जोड़े खोजें",
+      "description": "Pia के साथ छोटा याददाश्त खेल: कार्ड पलटें और एक जैसे अक्षर खोजें। बिना खाते के।",
+      "h1": "Pia के साथ एक खेल खेलें",
+      "lead": "कार्ड पलटें और जोड़े खोजें। Pia आपकी चालें गिनती है।",
+      "sections": [
+        {
+          "h": "कैसे खेलें",
+          "p": "16 कार्ड, 8 जोड़े। दो कार्ड पलटें: एक जैसे अक्षर खुले रहते हैं, अलग वाले फिर बंद हो जाते हैं।"
+        },
+        {
+          "h": "अक्षर क्यों",
+          "p": "यहाँ हर पेज की अपनी अरबी लिपि है। खेल में वह कार्डों पर दिखती है।"
+        },
+        {
+          "h": "बस शुरू करें",
+          "p": "कोई खाता नहीं, कोई ट्रैकिंग नहीं। कार्ड मिलाएँ और शुरू करें।"
+        }
+      ],
+      "bullets": [
+        "याददाश्त: जोड़े खोजें",
+        "प्रतीक नहीं, अक्षर",
+        "कोई खाता नहीं चाहिए"
+      ],
+      "cta": "खेल शुरू करें"
+    }
+  },
+  "cs": {
+    "home": {
+      "title": "Pia: vaše digitální sekretářka",
+      "description": "Pia je německá digitální sekretářka, osoba, ne pouhý asistent. Volá z vašeho čísla, organizuje vaše záležitosti a pamatuje si vás v šifrované místní paměti.",
+      "h1": "Seznamte se s Piou, vaší digitální sekretářkou",
+      "lead": "Pia není obyčejný asistent. Je to digitální osoba: volá za vás, vyřizuje vaše záležitosti a pamatuje si vás, jako skutečná sekretářka, jen v digitální podobě.",
+      "sections": [
+        {
+          "h": "Volá za vás",
+          "p": "Hlavní prací Pii je telefonování. Volá z vašeho vlastního čísla a vašeho běžného mobilního tarifu přes Bluetooth headset, přesně tak, jako byste volali vy sami."
+        },
+        {
+          "h": "Pamatuje si vás",
+          "p": "Paměť Pii zůstává zašifrovaná ve vašem zařízení. Žádná telemetrie, žádné skryté sledování, vaše údaje zůstávají vaše."
+        },
+        {
+          "h": "Poctivě: stále ve vývoji",
+          "p": "Pia se teprve vytváří. Netvrdíme, že je hotové něco, co hotové není, co funguje, to řekneme, a co se ještě vyvíjí, to řekneme také."
+        }
+      ],
+      "bullets": [
+        "Volání z vašeho čísla na váš běžný tarif",
+        "Místní šifrovaná paměť, nulová telemetrie",
+        "Pia Home a konektory jen s vaším souhlasem",
+        "Plány Free, Pia, Plus a Private"
+      ],
+      "cta": "Poznat Piu"
+    },
+    "calls": {
+      "title": "Volání: Pia volá z vašeho čísla",
+      "description": "Pia volá z vašeho vlastního čísla a běžného tarifu přes Bluetooth headset. Volání není za paywallem.",
+      "h1": "Pia volá z vašeho čísla",
+      "lead": "Ne z cizího čísla, ne z call centra. Pia volá z vašeho čísla na váš běžný mobilní tarif, protistrana vidí číslo, které zná.",
+      "sections": [
+        {
+          "h": "Cesta přes Bluetooth headset",
+          "p": "Váš telefon zůstává u vás a Pia se připojí jako Bluetooth headset. Hovor jde přes váš tarif, jako byste mluvili vy sami. Není potřeba záviset na externí volací službě."
+        },
+        {
+          "h": "Volání není paywall",
+          "p": "Volání z vlastního čísla není zamčené za drahým plánem. Je to hlavní práce Pii, a proto patří do každého plánu. Omezené podle plánu mohou být jen minuty cloudových hovorů."
+        },
+        {
+          "h": "Stále ve vývoji",
+          "p": "Test skutečného hovoru ještě zbývá a bude k němu potřeba ověřené číslo. Neslibujeme nic, dokud to opravdu nefunguje."
+        }
+      ],
+      "bullets": [
+        "Vaše vlastní číslo, váš běžný tarif",
+        "Připojení přes Bluetooth headset",
+        "Možnost použít náhradní telefon jako bránu",
+        "Volání není za paywallem"
+      ],
+      "cta": "Zobrazit plány"
+    },
+    "home-device": {
+      "title": "Pia Home: sekretářka u vás doma",
+      "description": "Pia Home je pro domov: zařízení, které zůstává doma, aby Pia mohla volat z vašeho čísla a vyřizovat záležitosti z domova.",
+      "h1": "Pia Home, Pia u vás doma",
+      "lead": "Pia Home zůstává doma. Náhradní telefon funguje jako brána, takže Pia může volat z vašeho čísla z domova, i když jste právě venku.",
+      "sections": [
+        {
+          "h": "Náhradní telefon jako brána",
+          "p": "Spousta lidí má doma starý telefon. Pia Home ho využije: zůstává doma, připojený k vaší lince, a Pia přes něj volá."
+        },
+        {
+          "h": "Z domova, pro vás",
+          "p": "Zavolat kvůli termínu, zeptat se na úřadě, nebo vyřídit cokoli, co jde jen po telefonu, Pia Home to zvládne z domova a řekne vám, jak to dopadlo."
+        },
+        {
+          "h": "Stále ve vývoji",
+          "p": "Pia Home se teprve vytváří. Test na skutečném zařízení a skutečné lince ještě zbývá, takže zatím netvrdíme, že jde o hotový produkt."
+        }
+      ],
+      "bullets": [
+        "Náhradní telefon jako brána",
+        "Volání z vašeho čísla a běžného tarifu",
+        "Vyřizuje záležitosti z domova, i když jste venku",
+        "Stále ve vývoji, řečeno poctivě"
+      ],
+      "cta": "Jak funguje volání"
+    },
+    "connectors": {
+      "title": "Konektory: jen s vaším souhlasem",
+      "description": "Pia se k vašim službám připojí, jen když k tomu dáte souhlas. Každý konektor zapínáte vy a můžete ho kdykoli odpojit.",
+      "h1": "Konektory jen s vaším souhlasem",
+      "lead": "Pia se sama od sebe nepřipojí k vašemu e-mailu, kalendáři ani jiným službám. Každé propojení potřebuje nejdřív váš jasný souhlas, a ten můžete kdykoli vzít zpět.",
+      "sections": [
+        {
+          "h": "Nejdřív se zeptat, pak jednat",
+          "p": "Než Pia něco odešle nebo změní navenek, zeptá se vás. Nic nedělá vaším jménem potichu."
+        },
+        {
+          "h": "Vy rozhodujete, co se propojí",
+          "p": "Každý konektor se zapíná zvlášť. Co propojit nechcete, to se nepropojí, a co propojené je, můžete kdykoli odpojit."
+        },
+        {
+          "h": "Stále ve vývoji",
+          "p": "Konektory se teprve vytvářejí. Které služby přijdou jako první, se ukáže během vývoje, předem žádný seznam neslibujeme."
+        }
+      ],
+      "bullets": [
+        "Každé propojení vyžaduje váš souhlas",
+        "Kdykoli lze odpojit",
+        "Pia se ptá, než jedná navenek",
+        "Žádný skrytý přístup"
+      ],
+      "cta": "Číst o soukromí"
+    },
+    "plans": {
+      "title": "Plány: Free, Pia, Plus, Private",
+      "description": "Pia zavolá a vyřídí to, vy nemusíte říct ani slovo. Free 0 €, Pia 10 € vč. DPH, Plus 20 € vč. DPH, Private 30 € vč. DPH měsíčně. Hovory z vaší vlastní linky jsou v každém plánu zdarma.",
+      "h1": "Čtyři plány, řečeno na rovinu",
+      "lead": "Pia zavolá a vyřídí to, vy nemusíte říct ani slovo. Plány říkají jen to, kolik toho z vás sejme: Free 0 €, Pia 10 € vč. DPH, Plus 20 € vč. DPH, Private 30 € vč. DPH měsíčně.",
+      "sections": [
+        {
+          "h": "Free: 0 € měsíčně, důkaz",
+          "p": "Zavolá z vašeho čísla a vyřídí to, vy neřeknete nic. Chat, paměť, iniciativa, šifrovaná záloha a základní propojení v ceně, silné bezplatné modely bez účtu a bez klíče. Těsné denní limity, pomalejší fronta, žádné cloudové číslo, žádné automatizace, žádný swarm. Pomalejší, nikdy hloupá."
+        },
+        {
+          "h": "Pia: 10 € vč. DPH měsíčně, na každý den",
+          "p": "Sejme z vás denní hovory a drobnosti. Více zpráv, hlas, více propojení, připomínky a základní automatizace, přednost místo fronty a 30 cloudových minut měsíčně."
+        },
+        {
+          "h": "Plus: 20 € vč. DPH měsíčně, skoro všechno",
+          "p": "Převezme skoro celý váš den: vysoké limity, plný swarm, všechna propojení, rutiny, synchronizace telefonu a počítače, plná média, nejrychlejší cesta a 200 cloudových minut měsíčně."
+        },
+        {
+          "h": "Private: 30 € vč. DPH měsíčně, soukromě nebo firma",
+          "p": "Všechno z Plus, ale nejdřív místně: vaše zařízení, váš prohlížeč, maximální soukromí, lokální modely, šifrovaná synchronizace. Žádné limity plánu, jen skutečné náklady poskytovatelů, poctivě předané dál."
+        },
+        {
+          "h": "Vaše vlastní linka je vždy zdarma",
+          "p": "Hovory z vašeho čísla nás nic nestojí, proto jsou zdarma v každém plánu, i ve Free. Skutečné peníze stojí jen cloudové číslo, proto jsou cloudové minuty omezené: 0, 30, 200 a u Private bez limitu plánu."
+        }
+      ],
+      "bullets": [
+        "Free 0 €, Pia 10 € vč. DPH, Plus 20 € vč. DPH, Private 30 € vč. DPH měsíčně",
+        "Pia zavolá a vyřídí to, vy neřeknete nic",
+        "Vaše vlastní linka zdarma v každém plánu, omezené jsou jen cloudové minuty",
+        "Nákup ještě není otevřený, žádné zpracování plateb"
+      ],
+      "cta": "Otázky k plánům"
+    },
+    "privacy": {
+      "title": "Soukromí: šifrované, místní, nulová telemetrie",
+      "description": "Paměť Pii zůstává zašifrovaná ve vašem zařízení. Nulová telemetrie, žádné skryté sledování, vaše údaje jsou vaše.",
+      "h1": "Vaše údaje zůstávají vaše",
+      "lead": "Pia je navržená tak, aby vaše vzpomínky zůstávaly u vás: místně, zašifrované a bez jakékoli telemetrie.",
+      "sections": [
+        {
+          "h": "Místní a šifrovaná paměť",
+          "p": "To, co si o vás Pia pamatuje, zůstává zašifrované ve vašem zařízení, neleží otevřeně na vzdáleném serveru."
+        },
+        {
+          "h": "Nulová telemetrie",
+          "p": "Pia nikam neposílá zprávy o tom, jak ji používáte. Žádné skryté sledování, žádné sbírání statistik."
+        },
+        {
+          "h": "Nic bez souhlasu",
+          "p": "Služby se propojí, jen když dáte souhlas, a než Pia jedná navenek, zeptá se vás. Kontrola zůstává ve vašich rukou."
+        }
+      ],
+      "bullets": [
+        "Šifrovaná místní paměť",
+        "Nulová telemetrie",
+        "Konektory jen se souhlasem",
+        "Návrh místně na prvním místě"
+      ],
+      "cta": "Číst zásady ochrany údajů"
+    },
+    "faq": {
+      "title": "Časté dotazy: Pia",
+      "description": "Časté dotazy o Pie: je to asistent, jak volá, kolik stojí a kdy bude hotová.",
+      "h1": "Časté dotazy",
+      "lead": "Přímé odpovědi na nejčastější dotazy o Pie, bez přehánění.",
+      "sections": [
+        {
+          "h": "Je Pia asistent?",
+          "p": "Ne. Pia je digitální sekretářka, osoba. Nejen odpovídá na otázky, ale volá za vás, vyřizuje záležitosti a pamatuje si vás."
+        },
+        {
+          "h": "Z jakého čísla volá?",
+          "p": "Z vašeho vlastního čísla, na váš běžný mobilní tarif, přes Bluetooth headset. V plánu je i použití náhradního telefonu jako brány."
+        },
+        {
+          "h": "Potřebuji na volání drahý plán?",
+          "p": "Ne. Volání z vlastního čísla není paywall. Podle plánu mohou být omezené jen minuty cloudových hovorů."
+        },
+        {
+          "h": "Kde zůstávají moje údaje?",
+          "p": "Ve vašem zařízení, zašifrované. Pia má nulovou telemetrii a služby se propojují jen s vaším souhlasem."
+        },
+        {
+          "h": "Kdy bude Pia hotová?",
+          "p": "Stále je ve vývoji. Test skutečného hovoru ještě zbývá, takže neslibujeme žádné datum."
+        },
+        {
+          "h": "Kolik to stojí?",
+          "p": "Free 0 €, Pia 10 € vč. DPH, Plus 20 € vč. DPH, Private 30 € vč. DPH měsíčně. Nákup ještě není otevřený: není žádné zpracování plateb a nic se neukazuje jako koupitelné, co koupitelné není. Hovory z vaší vlastní linky jsou v každém plánu zdarma."
+        }
+      ],
+      "bullets": [
+        "Pia je sekretářka, ne asistent",
+        "Volání z vašeho čísla, žádný paywall",
+        "Místní šifrovaná paměť, nulová telemetrie",
+        "Stále ve vývoji"
+      ],
+      "cta": "Zobrazit plány"
+    },
+    "impressum": {
+      "title": "Impressum: Pia",
+      "description": "Za tento web odpovídá: Alaa Alali, Cham, Deutschland. Kontakt na dotaz.",
+      "h1": "Impressum",
+      "lead": "Údaje o osobě odpovědné za tento web.",
+      "sections": [
+        {
+          "h": "Odpovědná osoba",
+          "p": "Alaa Alali, Cham, Deutschland."
+        },
+        {
+          "h": "Kontakt",
+          "p": "Kontakt auf Anfrage, kontakt je k dispozici na dotaz. Žádnou adresu si zde nevymýšlíme."
+        }
+      ],
+      "bullets": [
+        "Alaa Alali",
+        "Cham, Deutschland",
+        "Kontakt auf Anfrage"
+      ],
+      "cta": "Zpět na úvod"
+    },
+    "datenschutz": {
+      "title": "Ochrana údajů: web Pii",
+      "description": "Tento web je statický: žádné cookies, v localStorage jen vaše volba jazyka, hosting na surge.sh.",
+      "h1": "Ochrana údajů",
+      "lead": "Tento web je záměrně jednoduchý: statické stránky, žádné cookies, žádné sledování.",
+      "sections": [
+        {
+          "h": "Žádné cookies",
+          "p": "Tento web neukládá žádné cookies a nesleduje vás. Žádná analytika, žádné reklamní sledování."
+        },
+        {
+          "h": "V localStorage jen jazyk",
+          "p": "V localStorage vašeho prohlížeče se ukládá jen jazyk, který jste si zvolili, aby se web otevřel ve vašem jazyce. Nic víc."
+        },
+        {
+          "h": "Hosting",
+          "p": "Tento web je hostovaný na surge.sh. Stránky se poskytují jako statické soubory."
+        }
+      ],
+      "bullets": [
+        "Statický web",
+        "Žádné cookies",
+        "localStorage: jen volba jazyka",
+        "Hostitel: surge.sh"
+      ],
+      "cta": "Zpět na úvod"
+    },
+    "game": {
+      "title": "Hra: najděte páry s Piou",
+      "description": "Malá paměťová hra s Piou: otáčejte karty a najděte stejná písmena. Bez účtu.",
+      "h1": "Zahrajte si kolo s Piou",
+      "lead": "Otáčejte karty a najděte páry. Pia počítá vaše tahy.",
+      "sections": [
+        {
+          "h": "Jak se hraje",
+          "p": "16 karet, 8 párů. Otočte dvě: stejná písmena zůstanou otevřená, různá se otočí zpět."
+        },
+        {
+          "h": "Proč písmena",
+          "p": "Každá stránka tady má vlastní arabské písmo. Ve hře ho vidíte na kartách."
+        },
+        {
+          "h": "Prostě začněte",
+          "p": "Bez účtu, bez sledování. Zamíchejte a hrajte."
+        }
+      ],
+      "bullets": [
+        "Paměť: najděte páry",
+        "Písmena, ne symboly",
+        "Není potřeba účet"
+      ],
+      "cta": "Spustit hru"
+    }
+  },
+  "uk": {
+    "home": {
+      "title": "Pia: ваша цифрова секретарка",
+      "description": "Pia, німецька цифрова секретарка, особистість, а не просто помічник. Вона телефонує з вашого номера, організовує справи й пам’ятає вас у зашифрованій локальній пам’яті.",
+      "h1": "Знайомтеся: Pia, ваша цифрова секретарка",
+      "lead": "Pia не звичайний помічник. Вона цифрова особистість: телефонує за вас, вирішує ваші справи й пам’ятає вас, як справжня секретарка, тільки в цифровому вигляді.",
+      "sections": [
+        {
+          "h": "Вона телефонує за вас",
+          "p": "Головна робота Pia, телефонія. Вона дзвонить з вашого власного номера та вашого звичайного мобільного тарифу через Bluetooth-гарнітуру, саме так, ніби дзвоните ви самі."
+        },
+        {
+          "h": "Вона вас пам’ятає",
+          "p": "Пам’ять Pia залишається зашифрованою на вашому пристрої. Жодної телеметрії, жодного прихованого стеження, ваші дані залишаються вашими."
+        },
+        {
+          "h": "Чесно: ще в розробці",
+          "p": "Pia ще створюється. Ми не стверджуємо, що готове те, що не готове: що працює, кажемо, а що ще розробляється, кажемо теж."
+        }
+      ],
+      "bullets": [
+        "Дзвінки з вашого номера на ваш звичайний тариф",
+        "Локальна зашифрована пам’ять, нульова телеметрія",
+        "Pia Home і конектори лише за вашої згоди",
+        "Плани Free, Pia, Plus і Private"
+      ],
+      "cta": "Познайомитися з Pia"
+    },
+    "calls": {
+      "title": "Дзвінки: Pia телефонує з вашого номера",
+      "description": "Pia дзвонить з вашого власного номера та звичайного тарифу через Bluetooth-гарнітуру. Дзвінки не за пейволом.",
+      "h1": "Pia телефонує з вашого номера",
+      "lead": "Не з чужого номера й не з кол-центру. Pia дзвонить з вашого номера на ваш звичайний мобільний тариф, співрозмовник бачить номер, який знає.",
+      "sections": [
+        {
+          "h": "Спосіб із Bluetooth-гарнітурою",
+          "p": "Ваш телефон залишається з вами, а Pia підключається як Bluetooth-гарнітура. Дзвінок іде через ваш тариф, ніби розмовляєте ви самі. Залежати від зовнішнього сервісу дзвінків не потрібно."
+        },
+        {
+          "h": "Дзвінки: не пейвол",
+          "p": "Дзвінки з власного номера не замкнені за дорогим планом. Це головна робота Pia, тому вони входять до кожного плану. Обмежені за планом можуть бути лише хвилини хмарних дзвінків."
+        },
+        {
+          "h": "Ще в розробці",
+          "p": "Тест справжнього дзвінка ще попереду, і для нього потрібен підтверджений номер. Ми нічого не обіцяємо, доки це справді не запрацює."
+        }
+      ],
+      "bullets": [
+        "Ваш власний номер, ваш звичайний тариф",
+        "Підключення через Bluetooth-гарнітуру",
+        "Можливість використати запасний телефон як шлюз",
+        "Дзвінки не за пейволом"
+      ],
+      "cta": "Переглянути плани"
+    },
+    "home-device": {
+      "title": "Pia Home: секретарка у вас удома",
+      "description": "Pia Home, для дому: пристрій, який залишається вдома, щоб Pia могла телефонувати з вашого номера й вирішувати справи з дому.",
+      "h1": "Pia Home, Pia у вас удома",
+      "lead": "Pia Home залишається вдома. Запасний телефон працює як шлюз, тож Pia може дзвонити з вашого номера з дому, навіть коли ви не вдома.",
+      "sections": [
+        {
+          "h": "Запасний телефон як шлюз",
+          "p": "У багатьох удома лежить старий телефон. Pia Home використовує саме його: він залишається вдома, підключений до вашої лінії, а Pia телефонує через нього."
+        },
+        {
+          "h": "З дому, для вас",
+          "p": "Подзвонити щодо зустрічі, запитати в установі чи вирішити щось, що робиться лише телефоном, Pia Home впорається з дому й розповість вам, чим усе закінчилося."
+        },
+        {
+          "h": "Ще в розробці",
+          "p": "Pia Home ще створюється. Тест на справжньому пристрої та справжній лінії ще попереду, тож ми поки не стверджуємо, що це готовий продукт."
+        }
+      ],
+      "bullets": [
+        "Запасний телефон як шлюз",
+        "Дзвінки з вашого номера та звичайного тарифу",
+        "Вирішує справи з дому, навіть коли ви не вдома",
+        "Ще в розробці, сказано чесно"
+      ],
+      "cta": "Як працюють дзвінки"
+    },
+    "connectors": {
+      "title": "Конектори: лише за вашої згоди",
+      "description": "Pia підключається до ваших сервісів, лише коли ви даєте згоду. Кожен конектор вмикаєте ви, і його можна будь-коли відключити.",
+      "h1": "Конектори лише за вашої згоди",
+      "lead": "Pia сама не підключиться до вашої пошти, календаря чи інших сервісів. Кожне підключення потребує спочатку вашої чіткої згоди, і ви можете будь-коли її відкликати.",
+      "sections": [
+        {
+          "h": "Спочатку запитати, потім діяти",
+          "p": "Перш ніж щось надіслати або змінити назовні, Pia запитає вас. Вона нічого не робить від вашого імені потайки."
+        },
+        {
+          "h": "Ви вирішуєте, що підключати",
+          "p": "Кожен конектор вмикається окремо. Що ви не хочете підключати, те не підключиться, а що підключене, можна будь-коли відключити."
+        },
+        {
+          "h": "Ще в розробці",
+          "p": "Конектори ще створюються. Які сервіси з’являться першими, стане відомо під час розробки, жодного списку наперед ми не обіцяємо."
+        }
+      ],
+      "bullets": [
+        "Кожне підключення потребує вашої згоди",
+        "Можна відключити будь-коли",
+        "Pia питає, перш ніж діяти назовні",
+        "Жодного прихованого доступу"
+      ],
+      "cta": "Читати про приватність"
+    },
+    "plans": {
+      "title": "Плани: Free, Pia, Plus, Private",
+      "description": "Pia телефонує і все влагоджує, вам не треба казати жодного слова. Free 0 €, Pia 10 € з ПДВ, Plus 20 € з ПДВ, Private 30 € з ПДВ на місяць. Дзвінки з вашої власної лінії безкоштовні в кожному плані.",
+      "h1": "Чотири плани, чесно й прямо",
+      "lead": "Pia телефонує і все влагоджує, вам не треба казати жодного слова. Плани кажуть лише, скільки вона з вас знімає: Free 0 €, Pia 10 € з ПДВ, Plus 20 € з ПДВ, Private 30 € з ПДВ на місяць.",
+      "sections": [
+        {
+          "h": "Free: 0 € на місяць, доказ",
+          "p": "Вона телефонує з вашого номера і все влагоджує, ви нічого не кажете. Чат, пам’ять, ініціатива, зашифрована копія і базові підключення включені, сильні безкоштовні моделі без акаунта і без ключа. Тісні денні ліміти, повільніша черга, жодного хмарного номера, жодних автоматизацій, жодного рою. Повільніше, ніколи не дурніше."
+        },
+        {
+          "h": "Pia: 10 € з ПДВ на місяць, на щодень",
+          "p": "Вона знімає з вас щоденні дзвінки і дрібниці. Більше повідомлень, голос, більше підключень, нагадування і базові автоматизації, пріоритет замість черги і 30 хмарних хвилин на місяць."
+        },
+        {
+          "h": "Plus: 20 € з ПДВ на місяць, майже все",
+          "p": "Вона бере на себе майже весь ваш день: високі ліміти, повний рій, усі підключення, рутини, синхронізація телефона й комп’ютера, повні медіа, найшвидший шлях і 200 хмарних хвилин на місяць."
+        },
+        {
+          "h": "Private: 30 € з ПДВ на місяць, приватно або компанія",
+          "p": "Усе з Plus, але спочатку локально: ваш пристрій, ваш браузер, максимальна приватність, локальні моделі, зашифрована синхронізація. Жодних лімітів плану, лише реальні витрати провайдерів, чесно передані далі."
+        },
+        {
+          "h": "Ваша власна лінія завжди безкоштовна",
+          "p": "Дзвінки з вашого номера нічого нам не коштують, тому вони безкоштовні в кожному плані, і у Free теж. Реальні гроші коштує лише хмарний номер, тому хмарні хвилини обмежені: 0, 30, 200, а у Private без ліміту плану."
+        }
+      ],
+      "bullets": [
+        "Free 0 €, Pia 10 € з ПДВ, Plus 20 € з ПДВ, Private 30 € з ПДВ на місяць",
+        "Pia телефонує і все влагоджує, ви нічого не кажете",
+        "Ваша власна лінія безкоштовна в кожному плані, обмежені лише хмарні хвилини",
+        "Купівля ще не відкрита, обробки платежів немає"
+      ],
+      "cta": "Питання про плани"
+    },
+    "privacy": {
+      "title": "Приватність: зашифровано, локально, нульова телеметрія",
+      "description": "Пам’ять Pia залишається зашифрованою на вашому пристрої. Нульова телеметрія, жодного прихованого стеження, ваші дані ваші.",
+      "h1": "Ваші дані залишаються вашими",
+      "lead": "Pia створена так, щоб ваші спогади залишалися у вас: локально, зашифровані й без жодної телеметрії.",
+      "sections": [
+        {
+          "h": "Локальна й зашифрована пам’ять",
+          "p": "Те, що Pia про вас пам’ятає, залишається зашифрованим на вашому пристрої, а не лежить відкрито на далекому сервері."
+        },
+        {
+          "h": "Нульова телеметрія",
+          "p": "Pia нікуди не надсилає звітів про те, як ви нею користуєтеся. Жодного прихованого стеження, жодного збирання статистики."
+        },
+        {
+          "h": "Нічого без згоди",
+          "p": "Сервіси підключаються, лише коли ви даєте згоду, а перш ніж діяти назовні, Pia запитає вас. Контроль залишається у ваших руках."
+        }
+      ],
+      "bullets": [
+        "Зашифрована локальна пам’ять",
+        "Нульова телеметрія",
+        "Конектори лише за згодою",
+        "Дизайн із пріоритетом локальності"
+      ],
+      "cta": "Читати про захист даних"
+    },
+    "faq": {
+      "title": "Часті запитання: Pia",
+      "description": "Часті запитання про Pia: чи вона помічник, як телефонує, скільки коштує й коли буде готова.",
+      "h1": "Часті запитання",
+      "lead": "Прямі відповіді на найчастіші запитання про Pia, без перебільшень.",
+      "sections": [
+        {
+          "h": "Pia: це помічник?",
+          "p": "Ні. Pia, цифрова секретарка, особистість. Вона не лише відповідає на запитання, а й телефонує за вас, вирішує справи й пам’ятає вас."
+        },
+        {
+          "h": "З якого номера вона телефонує?",
+          "p": "З вашого власного номера, на ваш звичайний мобільний тариф, через Bluetooth-гарнітуру. У планах також використання запасного телефона як шлюзу."
+        },
+        {
+          "h": "Для дзвінків потрібен дорогий план?",
+          "p": "Ні. Дзвінки з власного номера, не пейвол. За планом можуть бути обмежені лише хвилини хмарних дзвінків."
+        },
+        {
+          "h": "Де залишаються мої дані?",
+          "p": "На вашому пристрої, у зашифрованому вигляді. У Pia нульова телеметрія, а сервіси підключаються лише за вашої згоди."
+        },
+        {
+          "h": "Коли Pia буде готова?",
+          "p": "Вона ще в розробці. Тест справжнього дзвінка ще попереду, тож жодної дати ми не обіцяємо."
+        },
+        {
+          "h": "Скільки це коштує?",
+          "p": "Free 0 €, Pia 10 € з ПДВ, Plus 20 € з ПДВ, Private 30 € з ПДВ на місяць. Купівля ще не відкрита: обробки платежів немає, і нічого не показується як доступне до купівлі, якщо це не так. Дзвінки з вашої власної лінії безкоштовні в кожному плані."
+        }
+      ],
+      "bullets": [
+        "Pia, секретарка, а не помічник",
+        "Дзвінки з вашого номера, без пейволу",
+        "Локальна зашифрована пам’ять, нульова телеметрія",
+        "Ще в розробці"
+      ],
+      "cta": "Переглянути плани"
+    },
+    "impressum": {
+      "title": "Імпресум: Pia",
+      "description": "За цей сайт відповідає: Alaa Alali, Cham, Deutschland. Контакт, за запитом.",
+      "h1": "Імпресум",
+      "lead": "Дані особи, відповідальної за цей сайт.",
+      "sections": [
+        {
+          "h": "Відповідальна особа",
+          "p": "Alaa Alali, Cham, Deutschland."
+        },
+        {
+          "h": "Контакт",
+          "p": "Kontakt auf Anfrage, контакт доступний за запитом. Жодної адреси ми тут не вигадуємо."
+        }
+      ],
+      "bullets": [
+        "Alaa Alali",
+        "Cham, Deutschland",
+        "Kontakt auf Anfrage"
+      ],
+      "cta": "Повернутися на головну"
+    },
+    "datenschutz": {
+      "title": "Захист даних: сайт Pia",
+      "description": "Цей сайт статичний: жодних файлів cookie, у localStorage лише ваш вибір мови, хостинг на surge.sh.",
+      "h1": "Захист даних",
+      "lead": "Цей сайт навмисно простий: статичні сторінки, жодних файлів cookie, жодного стеження.",
+      "sections": [
+        {
+          "h": "Жодних файлів cookie",
+          "p": "Цей сайт не зберігає файлів cookie й не стежить за вами. Жодної аналітики, жодного рекламного стеження."
+        },
+        {
+          "h": "У localStorage лише мова",
+          "p": "У localStorage вашого браузера зберігається лише обрана вами мова, щоб сайт відкривався вашою мовою. Нічого більше."
+        },
+        {
+          "h": "Хостинг",
+          "p": "Цей сайт розміщено на surge.sh. Сторінки надаються як статичні файли."
+        }
+      ],
+      "bullets": [
+        "Статичний сайт",
+        "Жодних файлів cookie",
+        "localStorage: лише вибір мови",
+        "Хост: surge.sh"
+      ],
+      "cta": "Повернутися на головну"
+    },
+    "game": {
+      "title": "Гра: знайдіть пари з Pia",
+      "description": "Маленька гра на пам'ять із Pia: перевертайте картки й знаходьте однакові літери. Без облікового запису.",
+      "h1": "Зіграйте партію з Pia",
+      "lead": "Перевертайте картки й знаходьте пари. Pia рахує ваші ходи.",
+      "sections": [
+        {
+          "h": "Як грати",
+          "p": "16 карток, 8 пар. Переверніть дві: однакові літери лишаються відкритими, різні перевертаються назад."
+        },
+        {
+          "h": "Чому літери",
+          "p": "Кожна сторінка тут має власний арабський шрифт. У грі ви бачите його на картках."
+        },
+        {
+          "h": "Просто почніть",
+          "p": "Без облікового запису, без стеження. Перемішайте й грайте."
+        }
+      ],
+      "bullets": [
+        "Пам'ять: знайдіть пари",
+        "Літери, не символи",
+        "Обліковий запис не потрібен"
+      ],
+      "cta": "Почати гру"
+    }
+  },
+  "ru": {
+    "home": {
+      "title": "Pia: ваш цифровой секретарь",
+      "description": "Pia, немецкий цифровой секретарь, личность, а не просто ассистент. Она звонит с вашего номера, организует дела и помнит вас в зашифрованной локальной памяти.",
+      "h1": "Знакомьтесь: Pia, ваш цифровой секретарь",
+      "lead": "Pia, не обычный ассистент. Она цифровая личность: звонит за вас, решает ваши дела и помнит вас, как настоящий секретарь, только в цифровом виде.",
+      "sections": [
+        {
+          "h": "Она звонит за вас",
+          "p": "Главная работа Pia, телефония. Она звонит с вашего собственного номера и вашего обычного мобильного тарифа через Bluetooth-гарнитуру, именно так, как будто звоните вы сами."
+        },
+        {
+          "h": "Она вас помнит",
+          "p": "Память Pia остаётся зашифрованной на вашем устройстве. Никакой телеметрии, никакой скрытой слежки, ваши данные остаются вашими."
+        },
+        {
+          "h": "Честно: ещё в разработке",
+          "p": "Pia ещё создаётся. Мы не утверждаем, что готово то, что не готово: что работает, говорим, а что ещё разрабатывается, говорим тоже."
+        }
+      ],
+      "bullets": [
+        "Звонки с вашего номера на ваш обычный тариф",
+        "Локальная зашифрованная память, нулевая телеметрия",
+        "Pia Home и коннекторы только с вашего согласия",
+        "Планы Free, Pia, Plus и Private"
+      ],
+      "cta": "Познакомиться с Pia"
+    },
+    "calls": {
+      "title": "Звонки: Pia звонит с вашего номера",
+      "description": "Pia звонит с вашего собственного номера и обычного тарифа через Bluetooth-гарнитуру. Звонки не за пейволом.",
+      "h1": "Pia звонит с вашего номера",
+      "lead": "Не с чужого номера и не из кол-центра. Pia звонит с вашего номера на ваш обычный мобильный тариф, собеседник видит номер, который знает.",
+      "sections": [
+        {
+          "h": "Способ с Bluetooth-гарнитурой",
+          "p": "Ваш телефон остаётся с вами, а Pia подключается как Bluetooth-гарнитура. Звонок идёт через ваш тариф, как будто разговариваете вы сами. Зависеть от внешнего сервиса звонков не нужно."
+        },
+        {
+          "h": "Звонки: не пейвол",
+          "p": "Звонки с собственного номера не заперты за дорогим планом. Это главная работа Pia, поэтому они входят в каждый план. Ограничены по плану могут быть только минуты облачных звонков."
+        },
+        {
+          "h": "Ещё в разработке",
+          "p": "Тест настоящего звонка ещё впереди, и для него нужен подтверждённый номер. Мы ничего не обещаем, пока это по-настоящему не заработает."
+        }
+      ],
+      "bullets": [
+        "Ваш собственный номер, ваш обычный тариф",
+        "Подключение через Bluetooth-гарнитуру",
+        "Возможность использовать запасной телефон как шлюз",
+        "Звонки не за пейволом"
+      ],
+      "cta": "Посмотреть планы"
+    },
+    "home-device": {
+      "title": "Pia Home: секретарь у вас дома",
+      "description": "Pia Home, для дома: устройство, которое остаётся дома, чтобы Pia могла звонить с вашего номера и решать дела из дома.",
+      "h1": "Pia Home, Pia у вас дома",
+      "lead": "Pia Home остаётся дома. Запасной телефон работает как шлюз, так что Pia может звонить с вашего номера из дома, даже когда вас нет дома.",
+      "sections": [
+        {
+          "h": "Запасной телефон как шлюз",
+          "p": "У многих дома лежит старый телефон. Pia Home использует именно его: он остаётся дома, подключённый к вашей линии, а Pia звонит через него."
+        },
+        {
+          "h": "Из дома, для вас",
+          "p": "Позвонить по поводу встречи, спросить в учреждении или решить что-то, что делается только по телефону, Pia Home справится из дома и расскажет вам, чем всё закончилось."
+        },
+        {
+          "h": "Ещё в разработке",
+          "p": "Pia Home ещё создаётся. Тест на настоящем устройстве и настоящей линии ещё впереди, так что мы пока не утверждаем, что это готовый продукт."
+        }
+      ],
+      "bullets": [
+        "Запасной телефон как шлюз",
+        "Звонки с вашего номера и обычного тарифа",
+        "Решает дела из дома, даже когда вас нет дома",
+        "Ещё в разработке, сказано честно"
+      ],
+      "cta": "Как работают звонки"
+    },
+    "connectors": {
+      "title": "Коннекторы: только с вашего согласия",
+      "description": "Pia подключается к вашим сервисам, только когда вы даёте согласие. Каждый коннектор включаете вы, и его можно в любой момент отключить.",
+      "h1": "Коннекторы только с вашего согласия",
+      "lead": "Pia сама не подключится к вашей почте, календарю или другим сервисам. Каждое подключение требует сначала вашего явного согласия, и вы можете в любой момент его отозвать.",
+      "sections": [
+        {
+          "h": "Сначала спросить, потом действовать",
+          "p": "Прежде чем что-то отправить или изменить вовне, Pia спросит вас. Она ничего не делает от вашего имени тайком."
+        },
+        {
+          "h": "Вы решаете, что подключать",
+          "p": "Каждый коннектор включается отдельно. Что вы не хотите подключать, то не подключится, а что подключено, можно в любой момент отключить."
+        },
+        {
+          "h": "Ещё в разработке",
+          "p": "Коннекторы ещё создаются. Какие сервисы появятся первыми, станет известно по ходу разработки, никакого списка заранее мы не обещаем."
+        }
+      ],
+      "bullets": [
+        "Каждое подключение требует вашего согласия",
+        "Можно отключить в любой момент",
+        "Pia спрашивает, прежде чем действовать вовне",
+        "Никакого скрытого доступа"
+      ],
+      "cta": "Читать о приватности"
+    },
+    "plans": {
+      "title": "Планы: Free, Pia, Plus, Private",
+      "description": "Pia звонит и всё решает, вам не нужно говорить ни слова. Free 0 €, Pia 10 € с НДС, Plus 20 € с НДС, Private 30 € с НДС в месяц. Звонки с вашей собственной линии бесплатны в каждом плане.",
+      "h1": "Четыре плана, честно и прямо",
+      "lead": "Pia звонит и всё решает, вам не нужно говорить ни слова. Планы говорят только, сколько она с вас снимает: Free 0 €, Pia 10 € с НДС, Plus 20 € с НДС, Private 30 € с НДС в месяц.",
+      "sections": [
+        {
+          "h": "Free: 0 € в месяц, доказательство",
+          "p": "Она звонит с вашего номера и всё решает, вы ничего не говорите. Чат, память, инициатива, зашифрованная копия и базовые подключения включены, сильные бесплатные модели без аккаунта и без ключа. Тесные дневные лимиты, более медленная очередь, никакого облачного номера, никаких автоматизаций, никакого роя. Медленнее, никогда не глупее."
+        },
+        {
+          "h": "Pia: 10 € с НДС в месяц, на каждый день",
+          "p": "Она снимает с вас ежедневные звонки и мелочи. Больше сообщений, голос, больше подключений, напоминания и базовые автоматизации, приоритет вместо очереди и 30 облачных минут в месяц."
+        },
+        {
+          "h": "Plus: 20 € с НДС в месяц, почти всё",
+          "p": "Она берёт на себя почти весь ваш день: высокие лимиты, полный рой, все подключения, рутины, синхронизация телефона и компьютера, полные медиа, самый быстрый путь и 200 облачных минут в месяц."
+        },
+        {
+          "h": "Private: 30 € с НДС в месяц, частно или компания",
+          "p": "Всё из Plus, но сначала локально: ваше устройство, ваш браузер, максимальная приватность, локальные модели, зашифрованная синхронизация. Никаких лимитов плана, только реальные расходы провайдеров, честно переданные дальше."
+        },
+        {
+          "h": "Ваша собственная линия всегда бесплатна",
+          "p": "Звонки с вашего номера ничего нам не стоят, поэтому они бесплатны в каждом плане, и во Free тоже. Реальные деньги стоит только облачный номер, поэтому облачные минуты ограничены: 0, 30, 200, а у Private без лимита плана."
+        }
+      ],
+      "bullets": [
+        "Free 0 €, Pia 10 € с НДС, Plus 20 € с НДС, Private 30 € с НДС в месяц",
+        "Pia звонит и всё решает, вы ничего не говорите",
+        "Ваша собственная линия бесплатна в каждом плане, ограничены только облачные минуты",
+        "Покупка ещё не открыта, обработки платежей нет"
+      ],
+      "cta": "Вопросы о планах"
+    },
+    "privacy": {
+      "title": "Приватность: зашифровано, локально, нулевая телеметрия",
+      "description": "Память Pia остаётся зашифрованной на вашем устройстве. Нулевая телеметрия, никакой скрытой слежки, ваши данные ваши.",
+      "h1": "Ваши данные остаются вашими",
+      "lead": "Pia создана так, чтобы ваши воспоминания оставались у вас: локально, зашифрованные и без какой-либо телеметрии.",
+      "sections": [
+        {
+          "h": "Локальная и зашифрованная память",
+          "p": "То, что Pia о вас помнит, остаётся зашифрованным на вашем устройстве, а не лежит открыто на далёком сервере."
+        },
+        {
+          "h": "Нулевая телеметрия",
+          "p": "Pia никуда не отправляет отчётов о том, как вы ею пользуетесь. Никакой скрытой слежки, никакого сбора статистики."
+        },
+        {
+          "h": "Ничего без согласия",
+          "p": "Сервисы подключаются, только когда вы даёте согласие, а прежде чем действовать вовне, Pia спросит вас. Контроль остаётся в ваших руках."
+        }
+      ],
+      "bullets": [
+        "Зашифрованная локальная память",
+        "Нулевая телеметрия",
+        "Коннекторы только по согласию",
+        "Дизайн с приоритетом локальности"
+      ],
+      "cta": "Читать о защите данных"
+    },
+    "faq": {
+      "title": "Частые вопросы: Pia",
+      "description": "Частые вопросы о Pia: ассистент ли она, как звонит, сколько стоит и когда будет готова.",
+      "h1": "Частые вопросы",
+      "lead": "Прямые ответы на самые частые вопросы о Pia, без преувеличений.",
+      "sections": [
+        {
+          "h": "Pia: это ассистент?",
+          "p": "Нет. Pia, цифровой секретарь, личность. Она не только отвечает на вопросы, но и звонит за вас, решает дела и помнит вас."
+        },
+        {
+          "h": "С какого номера она звонит?",
+          "p": "С вашего собственного номера, на ваш обычный мобильный тариф, через Bluetooth-гарнитуру. В планах также использование запасного телефона как шлюза."
+        },
+        {
+          "h": "Для звонков нужен дорогой план?",
+          "p": "Нет. Звонки с собственного номера, не пейвол. По плану могут быть ограничены только минуты облачных звонков."
+        },
+        {
+          "h": "Где остаются мои данные?",
+          "p": "На вашем устройстве, в зашифрованном виде. У Pia нулевая телеметрия, а сервисы подключаются только с вашего согласия."
+        },
+        {
+          "h": "Когда Pia будет готова?",
+          "p": "Она ещё в разработке. Тест настоящего звонка ещё впереди, так что никакой даты мы не обещаем."
+        },
+        {
+          "h": "Сколько это стоит?",
+          "p": "Free 0 €, Pia 10 € с НДС, Plus 20 € с НДС, Private 30 € с НДС в месяц. Покупка ещё не открыта: обработки платежей нет, и ничего не показывается как доступное к покупке, если это не так. Звонки с вашей собственной линии бесплатны в каждом плане."
+        }
+      ],
+      "bullets": [
+        "Pia, секретарь, а не ассистент",
+        "Звонки с вашего номера, без пейвола",
+        "Локальная зашифрованная память, нулевая телеметрия",
+        "Ещё в разработке"
+      ],
+      "cta": "Посмотреть планы"
+    },
+    "impressum": {
+      "title": "Импрессум: Pia",
+      "description": "За этот сайт отвечает: Alaa Alali, Cham, Deutschland. Контакт, по запросу.",
+      "h1": "Импрессум",
+      "lead": "Данные лица, ответственного за этот сайт.",
+      "sections": [
+        {
+          "h": "Ответственное лицо",
+          "p": "Alaa Alali, Cham, Deutschland."
+        },
+        {
+          "h": "Контакт",
+          "p": "Kontakt auf Anfrage, контакт доступен по запросу. Никакого адреса мы здесь не выдумываем."
+        }
+      ],
+      "bullets": [
+        "Alaa Alali",
+        "Cham, Deutschland",
+        "Kontakt auf Anfrage"
+      ],
+      "cta": "Вернуться на главную"
+    },
+    "datenschutz": {
+      "title": "Защита данных: сайт Pia",
+      "description": "Этот сайт статический: никаких файлов cookie, в localStorage только ваш выбор языка, хостинг на surge.sh.",
+      "h1": "Защита данных",
+      "lead": "Этот сайт намеренно прост: статические страницы, никаких файлов cookie, никакой слежки.",
+      "sections": [
+        {
+          "h": "Никаких файлов cookie",
+          "p": "Этот сайт не хранит файлов cookie и не следит за вами. Никакой аналитики, никакой рекламной слежки."
+        },
+        {
+          "h": "В localStorage только язык",
+          "p": "В localStorage вашего браузера хранится только выбранный вами язык, чтобы сайт открывался на вашем языке. Ничего больше."
+        },
+        {
+          "h": "Хостинг",
+          "p": "Этот сайт размещён на surge.sh. Страницы предоставляются как статические файлы."
+        }
+      ],
+      "bullets": [
+        "Статический сайт",
+        "Никаких файлов cookie",
+        "localStorage: только выбор языка",
+        "Хост: surge.sh"
+      ],
+      "cta": "Вернуться на главную"
+    },
+    "game": {
+      "title": "Игра: найдите пары с Pia",
+      "description": "Маленькая игра на память с Pia: переворачивайте карточки и находите одинаковые буквы. Без аккаунта.",
+      "h1": "Сыграйте партию с Pia",
+      "lead": "Переворачивайте карточки и находите пары. Pia считает ваши ходы.",
+      "sections": [
+        {
+          "h": "Как играть",
+          "p": "16 карточек, 8 пар. Переверните две: одинаковые буквы остаются открытыми, разные переворачиваются обратно."
+        },
+        {
+          "h": "Почему буквы",
+          "p": "У каждой страницы здесь свой арабский шрифт. В игре вы видите его на карточках."
+        },
+        {
+          "h": "Просто начните",
+          "p": "Без аккаунта, без отслеживания. Перемешайте и играйте."
+        }
+      ],
+      "bullets": [
+        "Память: найдите пары",
+        "Буквы, не символы",
+        "Аккаунт не нужен"
+      ],
+      "cta": "Начать игру"
+    }
+  }
+}

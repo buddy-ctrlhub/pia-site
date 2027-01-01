@@ -322,21 +322,37 @@
     if (!el) return;
     var img = el.querySelector("img");
     var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    Object.keys(PIA_FRAME).forEach(function (k) {
-      var pre = new Image(); pre.src = "/assets/pia/orig-" + PIA_FRAME[k] + ".svg?v=4";
-    });
+    /* Adaptive quality, washing-machine rule: 8 original poses
+       only, no in-between frames. Weak hardware, data saver or
+       reduced motion get a light or still Pia. Frames are
+       12-16KB WebP, loaded on demand only. */
+    var conn = navigator.connection || {};
+    var weak = !!conn.saveData ||
+      (navigator.deviceMemory && navigator.deviceMemory <= 2) ||
+      (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2);
+    var tier = reduced ? 0 : (weak ? 1 : 2);
+    function frameUrl(name) {
+      return "/assets/pia/frame-" + name + ".webp?v=16";
+    }
+    var loaded = {};
+    function preload(name) {
+      if (!name || loaded[name]) return;
+      loaded[name] = true;
+      var pre = new Image(); pre.src = frameUrl(name);
+    }
+    preload("idle"); preload("waving");
     var holdUntil = 0, baseTimer = null, idleTimer = null, sleepTimer = null, clicks = 0;
     /* Real frame animation: each state flips between sprite frames at
        its own pace, so the eye sees her move, not a still picture. */
     var PIA_SEQ = {
-      talking: [["talk", "idle", "talk", "blink"], 170],
+      talking: [["talk", "idle"], 290],
       typing: [["talk", "idle"], 150],
       calling: [["talk", "idle", "ringing", "idle"], 220],
-      ringing: [["ringing", "idle"], 190],
+      ringing: [["ringing", "idle"], 340],
       connecting: [["ringing", "idle", "blink"], 240],
       error: [["ringing", "idle"], 160],
-      waving: [["waving", "idle", "waving", "blink"], 300],
-      morning: [["waving", "idle", "waving", "blink"], 320],
+      waving: [["waving", "idle"], 510],
+      morning: [["waving", "idle"], 510],
       reminder: [["waving", "idle"], 280],
       waking: [["blink", "idle", "waving"], 300],
       thinking: [["thinking", "idle", "thinking", "blink"], 520],
@@ -353,7 +369,7 @@
       "on-hold": [["sleeping", "idle"], 800],
       sleepy: [["blink", "idle", "blink", "sleeping"], 650],
       listening: [["idle", "idle", "blink", "idle"], 700],
-      idle: [["idle", "idle", "blink", "idle", "idle", "talk"], 750],
+      idle: [["idle", "idle", "blink", "idle"], 824],
       blink: [["blink", "idle"], 220],
       hungry: [["blink", "idle", "talk"], 620],
       coffee: [["idle", "blink", "talk"], 700],
@@ -412,44 +428,73 @@
     motion.appendChild(img);
     motion.appendChild(layerB);
     var front = img, back = layerB, currentFrame = null;
+    var fadeAnim = null;
     function showFrame(frame, fadeMs) {
       if (!frame || frame === currentFrame) return;
       currentFrame = frame;
-      back.src = "/assets/pia/orig-" + frame + ".svg?v=4";
-      back.style.transitionDuration = (reduced ? 0 : fadeMs) + "ms";
-      front.style.transitionDuration = (reduced ? 0 : fadeMs) + "ms";
-      back.style.opacity = "1";
-      front.style.opacity = "0";
+      preload(frame);
+      back.src = frameUrl(frame);
+      back.style.transition = "none"; front.style.transition = "none";
+      if (tier === 0 || !fadeMs) {
+        back.style.opacity = "1"; front.style.opacity = "0"; fadeAnim = null;
+      } else {
+        /* Opacity is driven per animation frame (60fps on tier 2,
+           30fps on tier 1) with a smoothstep curve, so the melt
+           itself has frames, not just the poses. */
+        fadeAnim = { start: performance.now(), dur: fadeMs };
+        back.style.opacity = "0"; front.style.opacity = "1";
+      }
       var t = front; front = back; back = t;
     }
     /* Per-state body physics: bob px, sway deg, tempo Hz, squash. */
     var PIA_MOTION = {
       idle:[3,1.2,0.22,0.008], listening:[2.5,1.6,0.3,0.008],
-      talking:[3.5,1.8,0.9,0.02], calling:[3.5,1.8,0.9,0.02],
-      ringing:[1.5,4.5,2.2,0.01], connecting:[1.5,3.5,1.8,0.01],
-      error:[1,3,2.6,0.01], waving:[4,4,0.7,0.015], morning:[4,4,0.65,0.015],
+      talking:[2.5,1.2,0.45,0.012], calling:[2.5,1.2,0.45,0.012],
+      ringing:[1.2,2.5,1.1,0.008], connecting:[1.2,2,0.9,0.008],
+      error:[1,2,1.3,0.008], waving:[3,2.5,0.4,0.01], morning:[3,2.5,0.38,0.01],
       reminder:[4,3.5,0.8,0.015], waking:[3,2.5,0.6,0.012],
       thinking:[2,2.6,0.35,0.008], searching:[2,2.6,0.4,0.008],
       working:[2.5,2,0.8,0.015], waiting:[2,2,0.3,0.008],
       approval:[2,2.4,0.35,0.008], making:[5,3,0.9,0.025],
-      celebrating:[9,3,1.1,0.04], milestone:[9,3,1.2,0.04],
-      success:[7,2.5,1,0.035], dance:[8,5,1.3,0.04],
+      celebrating:[6,2,0.6,0.025], milestone:[6,2,0.65,0.025],
+      success:[5,2,0.55,0.02], dance:[5,3,0.7,0.025],
       sleeping:[1.5,0.6,0.14,0.02], sleepy:[1.8,0.8,0.18,0.018],
       "on-hold":[1.8,0.8,0.2,0.015], blink:[3,1.2,0.22,0.008]
     };
     var motionTarget = PIA_MOTION.idle, motionNow = PIA_MOTION.idle.slice();
-    var phase = 0, lastT = 0, rafId = null;
+    var phase = 0, lastT = 0, rafId = null, frameCount = 0, dtSum = 0, swayNow = 0;
     function tickMotion(t) {
       rafId = window.requestAnimationFrame(tickMotion);
       if (document.hidden) { lastT = t; return; }
-      var dt = Math.min(0.05, (t - lastT) / 1000 || 0.016);
+      var rawDt = (t - lastT) / 1000;
+      var dt = Math.min(0.05, rawDt || 0.016);
       lastT = t;
+      /* FPS watchdog: a struggling device steps itself down. */
+      if (rawDt > 0 && rawDt < 0.25) { dtSum += rawDt; frameCount += 1; }
+      if (frameCount >= 90) {
+        var avg = dtSum / frameCount; dtSum = 0; frameCount = 0;
+        if (avg > 0.026 && tier === 2) { tier = 1; playSeq(el.getAttribute("data-pia-state") || "idle"); }
+        else if (avg > 0.04 && tier === 1) { tier = 0; fadeAnim = null; front.style.opacity = "1"; back.style.opacity = "0"; }
+      }
+      if (!fadeAnim && t - (tickMotion._paint||0) < (tier === 1 ? 50 : 33)) return;
+      tickMotion._paint = t;
+      if (fadeAnim) {
+        var p = Math.min(1, (t - fadeAnim.start) / fadeAnim.dur);
+        var e = p * p * p * (p * (p * 6 - 15) + 10); /* smootherstep */
+        front.style.opacity = String(e);
+        back.style.opacity = String(1 - e);
+        if (p >= 1) fadeAnim = null;
+      }
+      if (tier === 0) return;
       /* Blend physics toward the state target: no jumps on change. */
-      var k = 1 - Math.exp(-dt * 3.2);
+      var k = 1 - Math.exp(-dt * 2.1);
       for (var i = 0; i < 4; i++) motionNow[i] += (motionTarget[i] - motionNow[i]) * k;
       phase += dt * motionNow[2] * Math.PI * 2;
       var bob = Math.sin(phase) * motionNow[0];
-      var sway = Math.sin(phase * 0.5 + 0.6) * motionNow[1];
+      /* Secondary motion: sway lags the body like a scarf would. */
+      var swayTarget = Math.sin(phase * 0.5 + 0.6) * motionNow[1];
+      swayNow += (swayTarget - swayNow) * (1 - Math.exp(-dt * 3.4));
+      var sway = swayNow;
       var squash = 1 + Math.sin(phase + Math.PI / 2) * motionNow[3];
       motion.style.transform = "translate3d(0," + bob.toFixed(2) + "px,0) rotate(" +
         sway.toFixed(2) + "deg) scale(" + (2 - squash).toFixed(4) + "," + squash.toFixed(4) + ")";
@@ -459,19 +504,23 @@
     function playSeq(state) {
       window.clearInterval(seqTimer); seqTimer = null; seqIdx = 0;
       window.clearTimeout(blinkTimer);
+      /* One light path for every device (washing-machine rule):
+         12-16KB frames for all tiers. The old tier-2 animated
+         WebPs were 232-328KB per state and stuttered on swap. */
       motionTarget = PIA_MOTION[state] || [3, 1.6, 0.4, 0.012];
       var seq = PIA_SEQ[state];
-      if (!seq) { showFrame(PIA_FRAME[state], 320); return; }
-      /* Fade lasts most of the frame interval: frames melt into
-         each other instead of cutting. Talk frames blend 150ms so
-         the beak opens gradually, never snaps. */
-      var fade = Math.max(140, Math.min(420, seq[1] * 0.82));
-      showFrame(seq[0][0], fade);
+      if (!seq) { showFrame(PIA_FRAME[state], 160); return; }
+      /* Short melt only (MOTION.md): a long crossfade shows two
+         ghost Pias at once. Body physics carries the smoothness. */
+      var frames = seq[0], interval = seq[1];
+      frames.forEach(preload);
+      var fade = Math.max(80, Math.min(160, seq[1] * 0.32));
+      showFrame(frames[0], fade);
       if (reduced || document.hidden) return;
       seqTimer = window.setInterval(function () {
-        seqIdx = (seqIdx + 1) % seq[0].length;
-        showFrame(seq[0][seqIdx], fade);
-      }, seq[1]);
+        seqIdx = (seqIdx + 1) % frames.length;
+        showFrame(frames[seqIdx], fade);
+      }, interval);
       /* Natural blink layered over calm states: every 2.4-5s,
          130ms close, 160ms open, both crossfaded. */
       if (["idle","listening","coffee","driving","charging"].indexOf(state) !== -1) {
@@ -480,9 +529,9 @@
             if (el.getAttribute("data-pia-state") !== state) return;
             showFrame("blink", 130);
             blinkTimer = window.setTimeout(function () {
-              if (el.getAttribute("data-pia-state") === state) showFrame(seq[0][seqIdx], 160);
+              if (el.getAttribute("data-pia-state") === state) showFrame(seq[0][0], 160);
               blink();
-            }, 190);
+            }, 290);
           }, 2400 + Math.random() * 2600);
         };
         blink();
@@ -497,15 +546,15 @@
     window.piaState = set;
     function base() {
       if (reduced || Date.now() < holdUntil) return;
-      set("talking", 2600);
+      set("talking", 2400);
       baseTimer = window.setTimeout(function () {
         if (Date.now() < holdUntil) return base();
         set("idle");
         baseTimer = window.setTimeout(function () {
           if (Date.now() < holdUntil) return base();
-          set("blink", 220);
-          baseTimer = window.setTimeout(base, 240);
-        }, 3400);
+          set("blink", 350);
+          baseTimer = window.setTimeout(base, 600);
+        }, 5200);
       }, 2700);
     }
     function wake() {
@@ -514,17 +563,19 @@
       idleTimer = window.setTimeout(function () { set("sleepy", 24000); }, 25000);
       sleepTimer = window.setTimeout(function () { set("sleeping", 600000); }, 50000);
     }
+    var lastWake = 0;
     ["pointerdown", "keydown", "scroll"].forEach(function (ev) {
       window.addEventListener(ev, function () {
         var st = el.getAttribute("data-pia-state");
         if (st === "sleeping" || st === "sleepy") { set("waking", 900); window.setTimeout(base, 950); }
-        wake();
+        var now = Date.now();
+        if (now - lastWake > 1000) { lastWake = now; wake(); }
       }, { passive: true });
     });
     el.addEventListener("click", function () {
       clicks += 1;
-      if (clicks % 3 === 0) set("dance", 2600); else set("waving", 1600);
-      window.setTimeout(base, 2700);
+      set("waving", 2200);
+      window.setTimeout(base, 2400);
     });
     document.addEventListener("visibilitychange", function () {
       if (document.hidden) { window.clearInterval(seqTimer); window.clearTimeout(blinkTimer); set("sleeping", 600000); }
@@ -597,6 +648,57 @@
     wake();
   }
 
+
+  /* ---- Download: copy SHA-256, sticky bar on phones ---- */
+  function initDownloadTools() {
+    var meta = document.querySelector(".download-meta code");
+    if (meta && navigator.clipboard) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "copy-hash";
+      btn.textContent = "SHA-256 kopieren / Copy";
+      btn.addEventListener("click", function () {
+        navigator.clipboard.writeText(meta.textContent.trim()).then(function () {
+          btn.textContent = "✓";
+          window.setTimeout(function () { btn.textContent = "SHA-256 kopieren / Copy"; }, 1600);
+        }).catch(function () {});
+      });
+      meta.parentNode.appendChild(btn);
+    }
+    var page = document.body.getAttribute("data-page") || "";
+    if (page === "download" || page === "root") return;
+    try { if (window.sessionStorage.getItem("pia-bar-off")) return; } catch (err) {}
+    var lang = (document.documentElement.lang || "de").slice(0, 2);
+    var bar = document.createElement("div");
+    bar.className = "sticky-download";
+    var link = document.createElement("a");
+    link.href = "/" + lang + "/download/";
+    link.textContent = document.querySelector(".header-download")
+      ? document.querySelector(".header-download").textContent : "Download";
+    var close = document.createElement("button");
+    close.type = "button";
+    close.setAttribute("aria-label", "×");
+    close.textContent = "×";
+    close.addEventListener("click", function () {
+      bar.remove();
+      document.body.classList.remove("has-sticky-download");
+      try { window.sessionStorage.setItem("pia-bar-off", "1"); } catch (err) {}
+    });
+    bar.appendChild(link);
+    bar.appendChild(close);
+    document.body.appendChild(bar);
+    /* Never cover the hero: appear only once it is scrolled past. */
+    var hero = document.querySelector(".hero");
+    function syncBar() {
+      var past = hero ? hero.getBoundingClientRect().bottom < 0
+                      : window.scrollY > 600;
+      bar.classList.toggle("show", past);
+      document.body.classList.toggle("has-sticky-download", past);
+    }
+    window.addEventListener("scroll", syncBar, { passive: true });
+    syncBar();
+  }
+
   function init() {
     maybeRedirectFromRoot();
     bindLangMenu();
@@ -605,6 +707,7 @@
     initCall();
     initPia();
     document.querySelectorAll("[data-game]").forEach(initGame);
+    initDownloadTools();
   }
 
   if (document.readyState === "loading") {

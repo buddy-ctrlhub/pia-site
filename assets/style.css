@@ -166,6 +166,26 @@
   unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
 }
 
+/* Schriften pairs 01-07 accent faces + script coverage (2026-12-31):
+   IBM Plex Sans for Cyrillic/Latin-Ext body, Noto Sans Devanagari for Hindi. */
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/ibm-plex-sans-cyrillic-var.woff2") format("woff2-variations");font-weight:100 700;font-style:normal;font-display:swap;unicode-range:U+0301,U+0400-04FF,U+0490-0491,U+2116}
+@font-face{font-family:"IBM Plex Sans";src:url("fonts/ibm-plex-sans-latin-ext-var.woff2") format("woff2-variations");font-weight:100 700;font-style:normal;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF,U+2020,U+20A0-20BF,U+2116}
+@font-face{font-family:"Noto Sans Devanagari";src:url("fonts/noto-sans-devanagari-var.woff2") format("woff2-variations");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF4,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF}
+@font-face{font-family:"Unbounded";src:url("fonts/unbounded-latin-var.woff2") format("woff2-variations");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Unbounded";src:url("fonts/unbounded-latin-ext-var.woff2") format("woff2-variations");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF,U+2020,U+20A0-20BF,U+2116}
+@font-face{font-family:"Unbounded";src:url("fonts/unbounded-cyrillic-var.woff2") format("woff2-variations");font-weight:200 900;font-style:normal;font-display:swap;unicode-range:U+0301,U+0400-04FF,U+0490-0491,U+2116}
+@font-face{font-family:"Fraunces";src:url("fonts/fraunces-latin-var.woff2") format("woff2-variations");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Fraunces";src:url("fonts/fraunces-latin-ext-var.woff2") format("woff2-variations");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF,U+2020,U+20A0-20BF,U+2116}
+@font-face{font-family:"Cormorant Garamond";src:url("fonts/cormorant-garamond-latin-var.woff2") format("woff2-variations");font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Cormorant Garamond";src:url("fonts/cormorant-garamond-latin-ext-var.woff2") format("woff2-variations");font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF,U+2020,U+20A0-20BF,U+2116}
+@font-face{font-family:"Cormorant Garamond";src:url("fonts/cormorant-garamond-cyrillic-var.woff2") format("woff2-variations");font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0301,U+0400-04FF,U+0490-0491,U+2116}
+@font-face{font-family:"Space Grotesk";src:url("fonts/space-grotesk-latin-var.woff2") format("woff2-variations");font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Space Grotesk";src:url("fonts/space-grotesk-latin-ext-var.woff2") format("woff2-variations");font-weight:300 700;font-style:normal;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF,U+2020,U+20A0-20BF,U+2116}
+@font-face{font-family:"Syne";src:url("fonts/syne-latin-var.woff2") format("woff2-variations");font-weight:400 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Syne";src:url("fonts/syne-latin-ext-var.woff2") format("woff2-variations");font-weight:400 800;font-style:normal;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF,U+2020,U+20A0-20BF,U+2116}
+@font-face{font-family:"Libre Baskerville";src:url("fonts/libre-baskerville-latin-var.woff2") format("woff2-variations");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Libre Baskerville";src:url("fonts/libre-baskerville-latin-ext-var.woff2") format("woff2-variations");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF,U+2020,U+20A0-20BF,U+2116}
+
 /* ---------- Tokens: paper, pine green, butter, hang-up red ---------- */
 :root {
   --paper: #f6efe3;
@@ -182,28 +202,27 @@
   --line: rgba(23, 53, 46, 0.16);
   --wrap: 74rem;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --font-display: "Rubik", var(--font-page, "Rubik"), system-ui, sans-serif;
-  --font-body: "IBM Plex Sans Arabic", "Satoshi", var(--font-page, "Cairo"), system-ui, sans-serif;
-  --font-page: "Cairo";
+  --font-display: "Rubik", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "IBM Plex Sans", "Noto Sans Devanagari", "Satoshi", system-ui, sans-serif;
+  --font-accent: "Bricolage Grotesque", "Tajawal", "Rubik", "Noto Sans Devanagari", system-ui, sans-serif;
 }
 
-/* A different local Arabic face per chapter. Latin stays Bricolage/Satoshi;
-   Arabic glyphs fall through to the page font on their own. */
-body[data-page="home"]        { --font-page: "Cairo"; }
-body[data-page="calls"]       { --font-page: "Almarai"; }
-body[data-page="home-device"] { --font-page: "Tajawal"; }
-body[data-page="connectors"]  { --font-page: "Rubik"; }
-body[data-page="plans"]       { --font-page: "El Messiri"; }
-body[data-page="privacy"]     { --font-page: "Noto Naskh Arabic"; }
-body[data-page="faq"]         { --font-page: "IBM Plex Sans Arabic"; }
-body[data-page="impressum"]   { --font-page: "Lateef"; }
-body[data-page="datenschutz"] { --font-page: "Noto Kufi Arabic"; }
-body[data-page="game"]        { --font-page: "Reem Kufi"; }
-body[data-page="root"]        { --font-page: "El Messiri"; }
+/* One special Schriften pair per page (accent labels only; headings stay
+   Rubik, body stays IBM Plex Sans Arabic). Pairs from
+   buddy-ctrlhub.github.io/schriften: 01 Bricolage/Tajawal, 02 Unbounded/Cairo,
+   03 Fraunces/Almarai, 04 Cormorant/El Messiri, 05 Space Grotesk/Plex Arabic,
+   06 Syne/Reem Kufi, 07 Libre Baskerville/Noto Naskh. */
+body[data-page="home"], body[data-page="root"], body[data-page="quickstart"] { --font-accent: "Bricolage Grotesque", "Tajawal", "Rubik", "Noto Sans Devanagari", sans-serif; }
+body[data-page="platforms"], body[data-page="download"] { --font-accent: "Unbounded", "Cairo", "Rubik", "Noto Sans Devanagari", sans-serif; }
+body[data-page="calls"], body[data-page="line"] { --font-accent: "Fraunces", "Almarai", "Rubik", "Noto Sans Devanagari", sans-serif; }
+body[data-page="plans"] { --font-accent: "Cormorant Garamond", "El Messiri", "Rubik", "Noto Sans Devanagari", sans-serif; }
+body[data-page="home-device"], body[data-page="connectors"], body[data-page="docs"] { --font-accent: "Space Grotesk", "IBM Plex Sans Arabic", "Rubik", "Noto Sans Devanagari", sans-serif; }
+body[data-page="game"], body[data-page="everything"] { --font-accent: "Syne", "Reem Kufi", "Rubik", "Noto Sans Devanagari", sans-serif; }
+body[data-page="faq"], body[data-page="privacy"], body[data-page="datenschutz"], body[data-page="impressum"] { --font-accent: "Libre Baskerville", "Noto Naskh Arabic", "Rubik", "Noto Sans Devanagari", sans-serif; }
 
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
 body { -webkit-tap-highlight-color: transparent; }
 a, button { touch-action: manipulation; }
 body {
@@ -213,7 +232,7 @@ body {
   font-family: var(--font-body);
   font-size: 1.0625rem;
   line-height: 1.65;
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 ::selection { background: var(--butter); color: var(--ink); }
@@ -437,16 +456,17 @@ main, [id] { scroll-margin-top: 8.6rem; }
 .call-stage.is-muted .live-dot { animation: none; opacity: 0.45; }
 .call-stage.is-speaker .voice-dots i { width: 9px; height: 9px; }
 .chapter-progress { height: 6px; border-radius: 999px; background: rgba(246,239,227,0.22); margin-top: 0.7rem; overflow: hidden; }
-.chapter-progress i { display: block; height: 100%; width: 10%; background: var(--butter); border-radius: inherit; transition: width 400ms var(--ease-out); }
-.call-stage[data-chapter="2"] .chapter-progress i { width: 20%; }
-.call-stage[data-chapter="3"] .chapter-progress i { width: 30%; }
-.call-stage[data-chapter="4"] .chapter-progress i { width: 40%; }
-.call-stage[data-chapter="5"] .chapter-progress i { width: 50%; }
-.call-stage[data-chapter="6"] .chapter-progress i { width: 60%; }
-.call-stage[data-chapter="7"] .chapter-progress i { width: 70%; }
-.call-stage[data-chapter="8"] .chapter-progress i { width: 80%; }
-.call-stage[data-chapter="9"] .chapter-progress i { width: 90%; }
-.call-stage[data-chapter="10"] .chapter-progress i { width: 100%; }
+.chapter-progress i { display: block; height: 100%; width: 100%; background: var(--butter); border-radius: inherit; transform: scaleX(0.1); transform-origin: 0 50%; transition: transform 400ms var(--ease-out); }
+[dir="rtl"] .chapter-progress i { transform-origin: 100% 50%; }
+.call-stage[data-chapter="2"] .chapter-progress i { transform: scaleX(0.2); }
+.call-stage[data-chapter="3"] .chapter-progress i { transform: scaleX(0.3); }
+.call-stage[data-chapter="4"] .chapter-progress i { transform: scaleX(0.4); }
+.call-stage[data-chapter="5"] .chapter-progress i { transform: scaleX(0.5); }
+.call-stage[data-chapter="6"] .chapter-progress i { transform: scaleX(0.6); }
+.call-stage[data-chapter="7"] .chapter-progress i { transform: scaleX(0.7); }
+.call-stage[data-chapter="8"] .chapter-progress i { transform: scaleX(0.8); }
+.call-stage[data-chapter="9"] .chapter-progress i { transform: scaleX(0.9); }
+.call-stage[data-chapter="10"] .chapter-progress i { transform: scaleX(1.0); }
 .call-controls {
   display: flex; justify-content: center; align-items: flex-start;
   gap: clamp(0.8rem, 4vw, 1.6rem); margin-top: 1.1rem;
@@ -493,7 +513,7 @@ html.js [data-call-timer] { display: inline; }
 .memory-card {
   aspect-ratio: 3 / 4; min-height: 44px; border-radius: 16px;
   border: 2px solid var(--ink); background: var(--pine); color: var(--paper);
-  font-family: var(--font-page), var(--font-display);
+  font-family: var(--font-accent);
   font-size: clamp(1.5rem, 5vw, 2.3rem); cursor: pointer; display: grid; place-items: center;
   transition: transform 160ms var(--ease-out), background-color 160ms ease;
 }
@@ -562,7 +582,7 @@ html.js [data-call-timer] { display: inline; }
   .ctl svg { width: 50px; height: 50px; padding: 13px; }
   .call-chapter { grid-column: 1 / -1; margin-top: 0.7rem; }
   .chapter-progress { grid-column: 1 / -1; }
-  .lang-menu nav { inset-inline-end: 0; max-width: calc(100vw - 2rem); }
+  .lang-menu nav { inset-inline-end: 0; max-width: min(20rem, 92dvw); }
   .nav-links { display: flex; flex-basis: 100%; flex-direction: column; align-items: stretch; padding-block: 0.6rem; }
   html.js .nav-toggle { display: inline-flex; }
   html.js .nav-links { display: none; }
@@ -754,7 +774,7 @@ html.js [data-call-timer] { display: inline; }
 .pia-avatar[data-pia-state="sick"] .pia-badge::after { content: "+"; }
 .pia-avatar[data-pia-state="birthday"] img { animation: pia-jump 0.85s ease-in-out infinite; }
 .pia-avatar[data-pia-state="birthday"] .pia-badge { opacity: 1; transform: scale(1); }
-.pia-avatar[data-pia-state="birthday"] .pia-badge::after { content: "★"; }
+.pia-avatar[data-pia-state="birthday"] .pia-badge::after { content: ""; }
 .pia-avatar[data-pia-state="gift"] img { animation: pia-wave 1.1s ease-in-out infinite; }
 .pia-avatar[data-pia-state="gift"] .pia-badge { opacity: 1; transform: scale(1); }
 .pia-avatar[data-pia-state="gift"] .pia-badge::after { content: "▦"; }
@@ -835,11 +855,6 @@ html.js [data-call-timer] { display: inline; }
   .pia-badge { transition: none; }
 }
 
-body[data-page="everything"] { --font-page: "Cairo"; }
-body[data-page="docs"]       { --font-page: "IBM Plex Sans Arabic"; }
-body[data-page="quickstart"] { --font-page: "Tajawal"; }
-body[data-page="line"]       { --font-page: "Almarai"; }
-body[data-page="platforms"]  { --font-page: "Rubik"; }
 .doc-hub li { padding: 0; }
 .doc-hub a { display: flex; align-items: center; min-height: 44px; padding: .35rem 0; overflow-wrap: anywhere; }
 .doc-hub a:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
@@ -902,7 +917,7 @@ body[data-page="platforms"]  { --font-page: "Rubik"; }
    sway, breath and squash continuously on requestAnimationFrame. */
 .pia-motion {
   position: absolute; inset: 0; display: block;
-  transform-origin: 50% 92%; will-change: transform;
+  transform-origin: 50% 92%;
 }
 .pia-avatar .pia-layer {
   position: absolute; inset: 0; width: 100%; height: 100%;
@@ -916,4 +931,372 @@ body[data-page="platforms"]  { --font-page: "Rubik"; }
 @media (prefers-reduced-motion: reduce) {
   .pia-avatar .pia-layer { transition: none; }
   .pia-motion { transform: none !important; transition: none; }
+}
+
+/* ============================================================
+   Brand layer (alaa-brand + better-interface, 2026-12-30):
+   the hero is the reference. Every chapter and language now
+   speaks the same visual language as the hero:
+   cream paper, pine green, butter yellow, blush, ink borders,
+   hard paper shadows, pill buttons, Rubik headings,
+   IBM Plex Sans Arabic body. Pia's shape is locked: the
+   pixel dove never changes and never sits in a box.
+   ============================================================ */
+:root {
+  --radius-card: 22px;
+  --radius-stage: 28px;
+  --radius-pill: 999px;
+  --border-brand: 2px solid var(--ink);
+  --shadow-brand: 6px 6px 0 var(--paper-deep);
+  --shadow-brand-sm: 5px 5px 0 var(--paper-deep);
+  --space-section: clamp(1.8rem, 5vw, 3.2rem);
+  --font-display: "Rubik", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "IBM Plex Sans", "Noto Sans Devanagari", "Satoshi", system-ui, sans-serif;
+}
+/* Accent labels wear the page pair; headings/body keep Rubik/Plex. */
+.eyebrow, .hero-kicker, .call-chapter, .turn-who { font-family: var(--font-accent); }
+h1, h2, h3, .brand, .call-name, .notes-h { font-family: var(--font-display); }
+body, .lead, .speech p, .notes li, .btn, .hero-btn { font-family: var(--font-body); }
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { letter-spacing: 0; }
+
+/* Kickers and eyebrows match the hero kicker. */
+.eyebrow, .hero-kicker {
+  display: inline-flex; align-items: center; gap: 0.55rem;
+  font-weight: 700; color: var(--pine-deep);
+}
+
+/* Cards: speech bubbles, notes, language menu, game, download
+   all share the hero card treatment. */
+.speech, .lang-menu nav, .incoming { border: var(--border-brand); box-shadow: var(--shadow-brand); }
+.speech { border-radius: var(--radius-card); border-start-start-radius: 6px; }
+.call-stage { border: var(--border-brand); border-radius: var(--radius-stage); box-shadow: 8px 8px 0 var(--paper-deep); }
+.notes li { border: var(--border-brand); border-radius: 14px; }
+.memory-card { border: var(--border-brand); border-radius: 16px; box-shadow: var(--shadow-brand-sm); }
+.memory-card:active { box-shadow: 2px 2px 0 var(--paper-deep); }
+.download-box { border-radius: var(--radius-card); }
+.doc-hub li { border-radius: 14px; }
+
+/* Buttons: one pill language, hero buttons are the reference. */
+.btn, .hero-btn, .speech-you, .nav-toggle, .lang-menu summary {
+  border: var(--border-brand); border-radius: var(--radius-pill);
+  min-height: 52px; font-weight: 700;
+}
+.btn { background: var(--card); color: var(--ink); box-shadow: var(--shadow-brand-sm); padding: 0.7rem 1.4rem; }
+.btn:hover { background: var(--butter); color: var(--ink); }
+.btn:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--paper-deep); }
+[dir="rtl"] .btn:active { transform: translate(-3px, 3px); }
+.nav-toggle { box-shadow: var(--shadow-brand-sm); }
+.lang-menu summary { min-height: 44px; }
+
+/* Header and footer wear the hero paper and ink rule. */
+.site-header { background: rgba(246, 239, 227, 0.97); border-bottom: var(--border-brand); }
+.site-footer { border-top: var(--border-brand); }
+.nav-links a { min-height: 44px; border-radius: var(--radius-pill); }
+.nav-links a[aria-current="page"] { background: var(--pine); color: var(--card); }
+.site-footer a { min-height: 44px; }
+.brand { letter-spacing: -0.01em; }
+[dir="rtl"] .brand { letter-spacing: 0; }
+
+/* Pia herself: locked shape, transparent, never boxed. */
+.hero-pia, .call-stage .pia-avatar, .incoming .pia-avatar {
+  background: none; border: 0; box-shadow: none;
+}
+.pia-avatar { background: none; border: 0; box-shadow: none; }
+.pia-badge { background: var(--butter); border: var(--border-brand); }
+
+/* better-interface: focus, touch, motion, small screens. */
+:focus-visible { outline: 3px solid var(--pine); outline-offset: 3px; }
+.call-stage :focus-visible, .incoming :focus-visible { outline-color: var(--butter); }
+a, button, summary, [role="button"], .doc-hub a { min-height: 44px; }
+.ctl { min-width: 56px; min-height: 44px; }
+@media (max-width: 24rem) {
+  .hero-actions .hero-btn, .game-bar .btn { flex: 1 1 100%; }
+  .notes ul { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn:hover, .btn:active, .memory-card:hover { transform: none; }
+  .notes li { transform: none; }
+}
+
+/* Freeze fix: JS owns Pia motion; CSS img animations doubled the work. */
+.pia-avatar img, .pia-motion img { animation: none !important; }
+
+/* Header/hero overlap fix (screenshot 2026-12-30): solid sticky
+   header, one clean row on mobile, hero buttons in an even grid. */
+.site-header { background: var(--paper); }
+.site-header .wrap { flex-wrap: nowrap; }
+.brand { flex: none; }
+.nav-toggle, .lang-menu summary { flex: none; white-space: nowrap; }
+@media (max-width: 56rem) {
+  .site-header .wrap { gap: 0.5rem; padding-block: 0.5rem; position: relative; }
+  .brand { font-size: 1.35rem; gap: 0.4rem; }
+  .nav-toggle { padding: 0.45rem 0.95rem; min-height: 44px; }
+  .lang-menu summary { padding: 0.45rem 0.8rem; min-height: 44px; }
+  html.js .nav-links.open {
+    position: absolute; top: calc(100% + 2px); inset-inline: 0; z-index: 55;
+    background: var(--paper); border-bottom: var(--border-brand);
+    padding: 0.6rem 0 0.9rem; gap: 0.3rem;
+  }
+  .hero { padding-top: 1.4rem; gap: 1rem; }
+  .hero h1 { font-size: clamp(2.2rem, 9.5vw, 3rem); }
+  .hero-actions {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; margin-top: 1.25rem;
+  }
+  .hero-actions .hero-btn {
+    width: 100%; min-height: 52px; padding: 0.65rem 0.7rem;
+    font-size: 1rem; text-align: center; line-height: 1.25;
+  }
+  .hero-actions .hero-btn-main { grid-column: 1 / -1; }
+}
+@media (max-width: 22rem) {
+  .brand { font-size: 1.2rem; }
+  .nav-toggle { padding-inline: 0.75rem; }
+  .lang-menu summary { padding-inline: 0.65rem; }
+  .hero-actions { grid-template-columns: 1fr; }
+  .hero-actions .hero-btn-main { grid-column: auto; }
+}
+
+/* Voice line centered under Pia everywhere, RTL and LTR. */
+.voice-dots, .hero-pia .voice-dots, .call-stage .voice-dots {
+  justify-content: center; margin-inline: auto; width: 100%;
+}
+@media (max-width: 56rem) {
+  .call-stage .voice-dots { justify-content: center; }
+}
+
+/* better-interface (jakubkrehel/skills, MIT) applied 2026-12-30.
+   Order: accessibility, layout, writing, typography, colors, ui, motion. */
+/* accessibility: scroll padding so focus never hides under sticky header */
+html { scroll-padding-top: 8.6rem; }
+@media (forced-colors: active) {
+  :focus-visible { outline: 3px solid Highlight; }
+  .live-dot, .voice-dots i { forced-color-adjust: none; }
+}
+/* layout: children may shrink, no clipped controls at 320px */
+.hero-actions .hero-btn, .nav-links a { min-width: 0; overflow-wrap: anywhere; }
+img { max-width: 100%; height: auto; }
+/* typography: pretty wrap, tabular changing numbers */
+p, li { text-wrap: pretty; }
+.call-timer, .moves, .chapter-progress { font-variant-numeric: tabular-nums; }
+/* ui: hover only where hover exists; press scale 0.96 (better-motion) */
+@media (hover: none) {
+  .btn:hover, .hero-btn:hover, .speech-you:hover, .memory-card:hover,
+  .ctl:hover svg, .nav-links a:hover, .lang-menu summary:hover,
+  .lang-menu nav a:hover, .brand:hover, .site-footer a:hover {
+    transform: none;
+  }
+}
+.ctl:active svg, .answer:active { transform: scale(0.96); }
+.end-call:active svg { transform: rotate(135deg) scale(0.96); }
+.btn:active, .hero-btn:active { transform: translate(2px, 2px) scale(0.99); }
+[dir="rtl"] .btn:active, [dir="rtl"] .hero-btn:active { transform: translate(-2px, 2px) scale(0.99); }
+/* motion: transitions only what changes, reduced-motion stops all */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Skills pass 2026-12-30: Pia is pixel art, keep her edges crisp
+   (antislop-pixel); smoothing blurred the locked shape. */
+.pia-avatar img, .pia-avatar .pia-layer { image-rendering: pixelated; }
+@media (prefers-reduced-motion: reduce) {
+  .chapter-progress i { transition: none; }
+}
+
+/* ============================================================
+   Muse-style layer (2026-12-31, Alaa's request): same design
+   idea as ai.meta.com/muse, Pia's own brand. Slim translucent
+   top bar with logo and Download pill, centered huge hero,
+   one big rounded product stage with Pia and a real chat,
+   clean bento cards, soft shadows, lots of air. Multi-page
+   and 8 languages stay. Pia's locked shape never changes.
+   ============================================================ */
+body {
+  background:
+    radial-gradient(60rem 34rem at 85% -10%, rgba(242,201,76,.28), transparent 60%),
+    radial-gradient(52rem 30rem at -10% 8%, rgba(14,107,92,.16), transparent 60%),
+    radial-gradient(46rem 28rem at 50% 108%, rgba(243,217,200,.55), transparent 62%),
+    #fbf7ee;
+}
+.wrap { width: min(100% - 2.5rem, 72rem); }
+
+/* Slim top bar */
+.site-header {
+  background: rgba(251,247,238,.82);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.site-header .wrap { padding-block: .6rem; }
+.brand { font-size: 1.45rem; gap: .6rem; }
+.brand-mark { width: 38px; height: 38px; border-radius: 12px; object-fit: contain; }
+.nav-links a { border: 0; color: var(--muted); font-weight: 600; padding: .45rem .8rem; }
+.nav-links a:hover { border: 0; background: rgba(23,53,46,.07); color: var(--ink); }
+.nav-links a[aria-current="page"] { background: rgba(23,53,46,.09); color: var(--ink); }
+.lang-menu summary { border: 1px solid var(--line); background: #fff; box-shadow: none; }
+.lang-menu summary:hover { background: var(--paper); }
+.lang-menu nav { border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 24px 60px rgba(23,53,46,.18); }
+.header-download {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  min-height: 44px; padding: .55rem 1.25rem; border-radius: 999px;
+  background: var(--ink); color: var(--paper); font-weight: 700; text-decoration: none;
+  transition: transform 160ms var(--ease-out), background-color 160ms ease;
+}
+.header-download:hover { background: var(--pine-deep); color: var(--paper); transform: translateY(-1px); }
+.header-download:active { transform: scale(.97); }
+.nav-toggle { border: 1px solid var(--line); background: #fff; box-shadow: none; min-height: 44px; }
+
+/* Centered hero */
+.hero { display: block; text-align: center; padding-block: clamp(2.6rem,7vw,5rem) clamp(1.6rem,4vw,2.6rem); }
+.hero-text { max-width: 54rem; margin-inline: auto; }
+.hero-kicker {
+  display: inline-flex; padding: .45rem 1rem; border: 1px solid var(--line);
+  border-radius: 999px; background: rgba(255,255,255,.75); color: var(--pine-deep);
+  font-size: .95rem; margin-bottom: 1.3rem;
+}
+.hero h1 { font-size: clamp(2.7rem, 8.5vw, 5.4rem); line-height: 1.02; letter-spacing: -.03em; margin-bottom: .45em; }
+[dir="rtl"] .hero h1 { letter-spacing: 0; line-height: 1.25; }
+.hero .lead { margin-inline: auto; max-width: 40rem; font-size: clamp(1.12rem,2.6vw,1.4rem); color: var(--muted); }
+.hero-actions { justify-content: center; margin-top: 2rem; }
+.hero-btn {
+  border: 1px solid var(--line); background: #fff; box-shadow: none;
+  min-height: 56px; padding: .8rem 1.8rem; font-size: 1.08rem;
+}
+.hero-btn:hover { background: var(--paper); transform: translateY(-2px); }
+.hero-btn:active { transform: scale(.97); box-shadow: none; }
+.hero-btn-main { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.hero-btn-main:hover { background: var(--pine-deep); color: var(--paper); }
+.hero-links { display: flex; justify-content: center; flex-wrap: wrap; gap: .4rem 1.8rem; margin-top: 1.1rem; }
+.hero-links a { display: inline-flex; align-items: center; font-weight: 700; color: var(--pine-deep); }
+
+/* Product stage: one big rounded card, Pia + chat inside */
+.showcase {
+  position: relative; max-width: 62rem; margin: clamp(2.2rem,6vw,3.6rem) auto 0;
+  background: linear-gradient(160deg, #0d5c4e, var(--pine-deep) 55%, #083f35);
+  border-radius: clamp(26px,5vw,40px); color: var(--paper);
+  padding: clamp(1.6rem,5vw,3rem) clamp(1.1rem,5vw,3rem) clamp(1.8rem,5vw,3rem);
+  box-shadow: 0 40px 90px rgba(10,79,67,.35);
+  overflow: hidden;
+}
+.showcase::before {
+  content: ""; position: absolute; inset: auto -20% -55% -20%; height: 70%;
+  background: radial-gradient(closest-side, rgba(242,201,76,.4), transparent);
+  pointer-events: none;
+}
+.showcase-bar { display: flex; gap: .45rem; justify-content: flex-start; margin-bottom: .6rem; position: relative; }
+.showcase-bar i { width: 11px; height: 11px; border-radius: 50%; background: rgba(246,239,227,.35); }
+.showcase-bar i:first-child { background: var(--butter); }
+.pia-hero { width: min(62vw, 280px); height: min(62vw, 280px); position: relative; }
+.hero-status { color: var(--paper); position: relative; }
+.showcase .voice-dots i { background: var(--butter); }
+.showcase-chat {
+  position: relative; display: grid; gap: .7rem; max-width: 34rem;
+  margin: 1.4rem auto 0; text-align: start;
+}
+.bubble {
+  margin: 0; padding: .85rem 1.15rem; border-radius: 22px; line-height: 1.5;
+  font-size: 1.02rem; overflow-wrap: anywhere; max-width: 88%;
+}
+.bubble-you { justify-self: end; background: var(--butter); color: var(--ink); border-end-end-radius: 6px; font-weight: 600; }
+.bubble-pia { justify-self: start; background: rgba(255,250,240,.96); color: var(--ink); border-end-start-radius: 6px; }
+
+/* Chapters become clean bento cards */
+.call-layout { padding-block: clamp(2rem,5vw,3.4rem) 1rem; }
+.transcript > h1 { font-size: clamp(2.2rem,6vw,3.6rem); letter-spacing: -.025em; }
+[dir="rtl"] .transcript > h1 { letter-spacing: 0; }
+.eyebrow {
+  display: inline-flex; padding: .4rem .95rem; border: 1px solid var(--line);
+  border-radius: 999px; background: rgba(255,255,255,.75);
+}
+.turn { grid-template-columns: minmax(0,1fr); margin-bottom: 1.1rem; }
+.turn-who, .turn-time { display: none; }
+.speech {
+  border: 1px solid var(--line); border-radius: 28px; box-shadow: 0 18px 44px rgba(23,53,46,.08);
+  background: #fff; padding: clamp(1.3rem,3.5vw,2rem);
+}
+.speech::before { display: none; }
+.speech h2 { font-size: clamp(1.35rem,3.4vw,1.8rem); }
+.notes ul { gap: 1.1rem; }
+.notes li {
+  border: 1px solid var(--line); border-radius: 24px; background: #fff;
+  box-shadow: 0 18px 44px rgba(23,53,46,.07); transform: none; padding: 1.2rem 1.3rem;
+}
+.notes li:nth-child(odd), .notes li:nth-child(even) { transform: none; }
+.notes li:nth-child(3n+1) { background: #fdf3d7; }
+.notes li:nth-child(3n+2) { background: #e7f2ee; }
+.notes li:nth-child(3n) { background: #fbeee4; }
+@media (hover:hover) { .notes li:hover { transform: translateY(-3px); } }
+.turn-you { grid-template-columns: minmax(0,1fr); }
+.speech-you {
+  justify-self: start; background: var(--ink); color: var(--paper);
+  border: 0; border-radius: 999px; box-shadow: none; padding: .8rem 1.7rem;
+}
+.speech-you:hover { background: var(--pine-deep); color: var(--paper); }
+.speech-you:active { transform: scale(.97); box-shadow: none; }
+.call-stage {
+  border: 0; border-radius: 32px; box-shadow: 0 32px 70px rgba(10,79,67,.32);
+  background: linear-gradient(165deg, #0d5c4e, var(--pine-deep) 60%, #083f35);
+}
+.doc-hub li { background: #fff; }
+.download-box { background: #fff; border: 1px solid var(--line); border-radius: 28px; padding: clamp(1.4rem,4vw,2.2rem); box-shadow: 0 18px 44px rgba(23,53,46,.08); }
+.memory-card { border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 14px 34px rgba(23,53,46,.1); }
+.btn { border: 1px solid var(--line); background: #fff; box-shadow: none; }
+.btn:hover { background: var(--paper); }
+.btn:active { transform: scale(.97); box-shadow: none; }
+.site-footer { border-top: 1px solid var(--line); }
+
+@media (max-width: 56rem) {
+  .header-download { padding-inline: 1rem; }
+  .brand { font-size: 1.3rem; }
+  .brand-mark { width: 34px; height: 34px; }
+  html.js .nav-links.open { background: rgba(251,247,238,.97); border-bottom: 1px solid var(--line); }
+  .hero-actions { display: flex; }
+  .hero-actions .hero-btn { flex: 1 1 12rem; }
+  .bubble { max-width: 94%; }
+}
+@media (max-width: 24rem) {
+  .hero-actions .hero-btn { flex: 1 1 100%; }
+  .header-download { padding-inline: .8rem; }
+  .lang-menu summary { padding-inline: .65rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-btn:hover, .header-download:hover, .notes li:hover { transform: none; }
+}
+
+/* Header fits 320px: brand + menu + language only; Download stays in the
+   menu and as the hero button. Measured: four items need ~337px, the wrap
+   at 320px viewport is 280px. */
+@media (max-width: 30rem) {
+  .header-download { display: none; }
+  .site-header .wrap { gap: 0.4rem; }
+}
+
+/* Download tools: copy hash + sticky phone bar (44px targets) */
+.copy-hash{min-height:44px;margin-inline-start:.5rem;padding:.4rem .9rem;border-radius:999px;border:2px solid var(--ink,#17352e);background:transparent;font:inherit;cursor:pointer}
+.sticky-download{display:none}
+@media (max-width:56rem){
+  .sticky-download{display:flex;gap:.5rem;align-items:center;position:fixed;inset-inline:1rem;bottom:1rem;z-index:40;background:var(--ink,#17352e);border-radius:999px;padding:.35rem;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  .sticky-download a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:700;min-height:44px;line-height:44px}
+  .sticky-download button{min-width:44px;min-height:44px;border-radius:999px;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:1.2rem;cursor:pointer}
+}
+
+/* Round2: desktop nav is one deliberate second row (never a ragged wrap);
+   links stay visible, row scrolls sideways only if a language runs long. */
+@media (min-width:56.01rem){
+  .site-header .wrap{flex-wrap:wrap}
+  .nav-links{order:3;flex-basis:100%;flex-wrap:nowrap;justify-content:center;
+    overflow-x:auto;scrollbar-width:none;padding-block:.15rem}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{white-space:nowrap;padding:.35rem .62rem;font-size:.94rem}
+  html{scroll-padding-top:10.5rem}
+}
+/* Round2: sticky download bar waits below the fold; it must never cover
+   hero Pia on the first screen. JS adds .show after the hero. */
+@media (max-width:56rem){
+  .sticky-download{transform:translateY(180%);transition:transform 240ms ease;visibility:hidden}
+  .sticky-download.show{transform:none;visibility:visible}
+  body.has-sticky-download{padding-bottom:5.5rem}
 }

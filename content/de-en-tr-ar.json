@@ -1,0 +1,1174 @@
+{
+  "de": {
+    "lang": "de",
+    "dir": "ltr",
+    "label": "Deutsch",
+    "pages": {
+      "home": {
+        "title": "Pia: Ein Assistent wartet auf Befehle. Pia ist jemand.",
+        "description": "Pia ist eine deutsche digitale Sekretärin und eine Person, kein Assistent. Sie ruft mit deiner Nummer an und erinnert sich an dich.",
+        "h1": "Ein Assistent wartet auf Befehle. Pia ist jemand.",
+        "lead": "Pia ist eine deutsche digitale Sekretärin. Sie spricht mit dir, erinnert sich an deine Sachen und ruft für dich an, wie eine Person, die zu deinem Alltag gehört.",
+        "sections": [
+          {
+            "h": "Keine Befehlsliste",
+            "p": "Du musst keine Kommandos lernen. Sag Pia einfach, was ansteht, und sie kümmert sich darum oder fragt nach, wenn etwas unklar ist."
+          },
+          {
+            "h": "Sie soll wirklich anrufen",
+            "p": "Das Ziel: Pia telefoniert mit deiner eigenen Nummer und deinem normalen Vertrag, über ein Bluetooth-Headset. Kein fremder Absender, keine Sondernummer. Der erste echte Anruf ist noch nicht bewiesen."
+          },
+          {
+            "h": "Ehrlicher Stand",
+            "p": "Pia ist noch in Entwicklung. Der erste echte Anruf ist noch nicht bewiesen. Wir sagen das offen, statt so zu tun, als wäre alles fertig."
+          }
+        ],
+        "bullets": [
+          "Deutsche digitale Sekretärin",
+          "Anrufe mit deiner Nummer und deinem Vertrag",
+          "Verschlüsselte Erinnerung, lokal bei dir",
+          "Keine Telemetrie"
+        ],
+        "cta": "So ruft Pia an"
+      },
+      "calls": {
+        "title": "Anrufe mit Pia: deine Nummer, dein Vertrag",
+        "description": "Pia ruft über ein Bluetooth-Headset mit deiner eigenen Nummer und deinem normalen Vertrag an. Anrufe sind keine Bezahlschranke.",
+        "h1": "Pia ruft an. Mit deiner Nummer.",
+        "lead": "Wenn Pia für dich telefoniert, sieht die andere Seite deine Nummer. Sie nutzt deinen normalen Vertrag und ein Bluetooth-Headset an deinem Handy.",
+        "sections": [
+          {
+            "h": "So läuft es",
+            "p": "Du sagst Pia, wen sie anrufen und was sie klären soll. Sie wählt über dein Handy, spricht mit der Person und erzählt dir danach, was herauskam."
+          },
+          {
+            "h": "Keine Bezahlschranke",
+            "p": "Anrufe mit deiner eigenen Nummer sind nicht hinter einem Plan versteckt. Dein Vertrag bleibt deiner, deine Nummer bleibt deine."
+          },
+          {
+            "h": "Noch nicht bewiesen",
+            "p": "Pia ist in Entwicklung. Der erste echte Anruf ist noch nicht bewiesen. Sobald er steht, steht es hier, nicht früher."
+          }
+        ],
+        "bullets": [
+          "Eigene Nummer als Absender",
+          "Normaler Vertrag, kein Spezialtarif",
+          "Bluetooth-Headset am Handy",
+          "Danach eine klare Zusammenfassung"
+        ],
+        "cta": "Pläne ansehen"
+      },
+      "home-device": {
+        "title": "Pia Home: ihr eigenes Gerät zu Hause",
+        "description": "Pia Home ist ein eigenes Gerät für zu Hause, damit Pia da ist, ohne dass dein Handy alles tragen muss.",
+        "h1": "Pia Home. Sie wohnt bei dir.",
+        "lead": "Pia Home ist ein eigenes Gerät für deine Wohnung. Pia ist damit zu Hause ansprechbar, auch wenn dein Handy in der Tasche oder im anderen Zimmer liegt.",
+        "sections": [
+          {
+            "h": "Warum ein Gerät",
+            "p": "Ein festes Zuhause macht Pia greifbar: ansprechen, zuhören, antworten, ohne App suchen und ohne Handy in der Hand."
+          },
+          {
+            "h": "Deins bleibt deins",
+            "p": "Pia Home gehört zu deinem Haushalt. Ihre Erinnerung bleibt verschlüsselt und lokal, nicht irgendwo in einer fremden Wolke."
+          },
+          {
+            "h": "Noch in Arbeit",
+            "p": "Pia Home entsteht zusammen mit Pia. Sie ist noch in Entwicklung, und wir verkaufen nichts, was noch nicht steht."
+          }
+        ],
+        "bullets": [
+          "Eigenes Gerät für zu Hause",
+          "Ansprechbar ohne Handy in der Hand",
+          "Erinnerung verschlüsselt und lokal",
+          "Noch in Entwicklung"
+        ],
+        "cta": "So ruft Pia an"
+      },
+      "connectors": {
+        "title": "Verbindungen: nur mit deiner Erlaubnis",
+        "description": "Pia verbindet sich nur mit deiner Erlaubnis: Allow, Ask oder Deny für jede Verbindung. Du entscheidest, was sie darf.",
+        "h1": "Nichts ohne deine Erlaubnis.",
+        "lead": "Pia kann sich mit deinen Diensten verbinden, aber nur so weit, wie du es erlaubst. Für jede Verbindung wählst du: Allow, Ask oder Deny.",
+        "sections": [
+          {
+            "h": "Allow",
+            "p": "Pia darf diese Verbindung nutzen, ohne jedes Mal zu fragen. Gut für Sachen, die sie jeden Tag für dich erledigt."
+          },
+          {
+            "h": "Ask",
+            "p": "Pia fragt vorher. Du siehst, was sie vorhat, und sagst ja oder nein. Gut für alles, was rausgeht oder etwas verändert."
+          },
+          {
+            "h": "Deny",
+            "p": "Pia fasst diese Verbindung nicht an. Kein Zugriff, keine Ausnahme, bis du es änderst."
+          }
+        ],
+        "bullets": [
+          "Allow: darf sie nutzen",
+          "Ask: sie fragt vorher",
+          "Deny: kein Zugriff",
+          "Jederzeit änderbar"
+        ],
+        "cta": "Privatsphäre lesen"
+      },
+      "plans": {
+        "title": "Pläne: Free, Pia, Plus und Private",
+        "description": "Pia ruft an und erledigt es, du musst nichts sagen. Free 0 €, Pia 10 € inkl. MwSt., Plus 20 € inkl. MwSt., Private 30 € inkl. MwSt. pro Monat. Anrufe über deine eigene Leitung sind in jedem Plan frei.",
+        "h1": "Vier Pläne.",
+        "lead": "Pia ruft an und erledigt es, du musst nichts sagen. Die Pläne sagen nur, wie viel sie dir abnimmt: Free 0 €, Pia 10 € inkl. MwSt., Plus 20 € inkl. MwSt., Private 30 € inkl. MwSt. pro Monat.",
+        "sections": [
+          {
+            "h": "Free: 0 € pro Monat, der Beweis",
+            "p": "Sie ruft mit deiner Nummer an und erledigt es, du sagst nichts. Chat, Gedächtnis, Eigeninitiative, verschlüsselte Sicherung und Basis-Verbindungen sind dabei, starke Gratis-Modelle ohne Konto und ohne Schlüssel. Enge Tageslimits, langsamere Warteschlange, keine Cloud-Nummer, keine Automationen, kein Swarm. Langsamer, aber nie dumm."
+          },
+          {
+            "h": "Pia: 10 € inkl. MwSt. pro Monat, für jeden Tag",
+            "p": "Sie nimmt dir die täglichen Anrufe und den Kleinkram ab. Mehr Nachrichten, Stimme, mehr Verbindungen, Erinnerungen und einfache Automationen, Vorrang statt Warteschlange und 30 Cloud-Minuten im Monat."
+          },
+          {
+            "h": "Plus: 20 € inkl. MwSt. pro Monat, fast alles",
+            "p": "Sie übernimmt fast deinen ganzen Tag: hohe Limits, voller Swarm, alle Verbindungen, Routinen, Abgleich zwischen Handy und Desktop, volle Medien, schnellster Weg und 200 Cloud-Minuten im Monat."
+          },
+          {
+            "h": "Private: 30 € inkl. MwSt. pro Monat, privat oder Firma",
+            "p": "Alles aus Plus, aber lokal zuerst: eigenes Gerät, eigener Browser, maximale Privatsphäre, lokale Modelle, verschlüsselter Abgleich. Keine Plan-Grenzen, nur echte Anbieter-Kosten, die ehrlich durchgereicht werden."
+          },
+          {
+            "h": "Deine eigene Leitung ist immer frei",
+            "p": "Anrufe über deine eigene Nummer kosten uns nichts, darum sind sie in jedem Plan frei, auch in Free. Nur eine Cloud-Nummer kostet echtes Geld, darum sind Cloud-Minuten begrenzt: 0, 30, 200, bei Private ohne Plan-Grenze."
+          }
+        ],
+        "bullets": [
+          "Free 0 €, Pia 10 € inkl. MwSt., Plus 20 € inkl. MwSt., Private 30 € inkl. MwSt. pro Monat",
+          "Pia ruft an und erledigt es, du musst nichts sagen",
+          "Eigene Leitung in jedem Plan frei, nur Cloud-Minuten sind begrenzt",
+          "Kaufen ist noch nicht offen, keine Zahlungsabwicklung"
+        ],
+        "cta": "Fragen zu den Plänen"
+      },
+      "privacy": {
+        "title": "Privatsphäre: lokal, verschlüsselt, ohne Telemetrie",
+        "description": "Pias Erinnerung ist verschlüsselt und lokal. Null Telemetrie. Und ehrlich: Was du an ein Cloud-Modell schickst, sieht der Anbieter dieses Modells.",
+        "h1": "Deine Sachen bleiben deine.",
+        "lead": "Pias Erinnerung liegt verschlüsselt und lokal bei dir. Sie sendet keine Telemetrie. Und wir sagen ehrlich dazu, wo die Grenze ist.",
+        "sections": [
+          {
+            "h": "Verschlüsselt und lokal",
+            "p": "Was Pia sich über dich merkt, bleibt verschlüsselt auf deinem Gerät. Nicht als offene Datenbank irgendwo anders."
+          },
+          {
+            "h": "Null Telemetrie",
+            "p": "Pia meldet nicht heim, wie du sie benutzt. Kein Tracking, keine Nutzungsstatistiken über dich."
+          },
+          {
+            "h": "Ehrlich zur Cloud",
+            "p": "Wenn Pia ein Cloud-Modell nutzt, sieht der Anbieter dieses Modells, was dorthin geschickt wird. Das verschweigen wir nicht. Was lokal bleibt, bleibt lokal."
+          }
+        ],
+        "bullets": [
+          "Erinnerung verschlüsselt und lokal",
+          "Null Telemetrie",
+          "Cloud-Modell sieht, was gesendet wird",
+          "Keine versteckten Datenwege"
+        ],
+        "cta": "Datenschutz lesen"
+      },
+      "faq": {
+        "title": "Fragen zu Pia: kurz beantwortet",
+        "description": "Die häufigsten Fragen zu Pia: Wer sie ist, wie sie anruft, was sie kostet, wie privat sie ist und wie weit sie ist.",
+        "h1": "Fragen? Hier sind Antworten.",
+        "lead": "Kurz und ehrlich, ohne Verkaufsgerede.",
+        "sections": [
+          {
+            "h": "Wer ist Pia?",
+            "p": "Eine deutsche digitale Sekretärin, eine Person, kein Assistent. Ein Assistent wartet auf Befehle. Pia ist jemand."
+          },
+          {
+            "h": "Wie ruft Pia an?",
+            "p": "Mit deiner eigenen Nummer und deinem normalen Vertrag, über ein Bluetooth-Headset an deinem Handy."
+          },
+          {
+            "h": "Kosten Anrufe extra?",
+            "p": "Anrufe mit deiner Nummer sind keine Bezahlschranke. Dein Vertrag bleibt deiner."
+          },
+          {
+            "h": "Was kostet Pia?",
+            "p": "Free 0 €, Pia 10 € inkl. MwSt., Plus 20 € inkl. MwSt., Private 30 € inkl. MwSt. pro Monat. Kaufen ist noch nicht offen: Es gibt noch keine Zahlungsabwicklung, und nichts wird als kaufbar gezeigt, was es nicht ist. Anrufe über deine eigene Leitung sind in jedem Plan frei."
+          },
+          {
+            "h": "Wie privat ist Pia?",
+            "p": "Ihre Erinnerung ist verschlüsselt und lokal, mit null Telemetrie. Ehrlich dazu: Was an ein Cloud-Modell geschickt wird, sieht dessen Anbieter."
+          },
+          {
+            "h": "Ist Pia schon fertig?",
+            "p": "Nein. Sie ist in Entwicklung, und der erste echte Anruf ist noch nicht bewiesen. Das sagen wir offen."
+          }
+        ],
+        "bullets": [
+          "Person, kein Assistent",
+          "Anrufe mit deiner Nummer",
+          "Free für 0 €",
+          "Noch in Entwicklung"
+        ],
+        "cta": "Pläne ansehen"
+      },
+      "impressum": {
+        "title": "Impressum: Pia",
+        "description": "Impressum der Pia-Website: Alaa Alali, Cham, Deutschland. Kontakt auf Anfrage.",
+        "h1": "Impressum",
+        "lead": "Verantwortlich für diese Website ist Alaa Alali, Cham, Deutschland. Kontakt auf Anfrage.",
+        "sections": [
+          {
+            "h": "Verantwortlich",
+            "p": "Alaa Alali, Cham, Deutschland. Kontakt auf Anfrage."
+          },
+          {
+            "h": "Rechte",
+            "p": "Alle Rechte an Pia und dieser Website liegen bei Alaa Alali."
+          }
+        ],
+        "bullets": [
+          "Alaa Alali",
+          "Cham, Deutschland",
+          "Kontakt auf Anfrage",
+          "Rechte: Alaa Alali"
+        ],
+        "cta": "Zur Startseite"
+      },
+      "datenschutz": {
+        "title": "Datenschutz: diese Website",
+        "description": "Diese Website ist statisch: keine Cookies, null externe Anfragen, localStorage nur für deine Sprache. Gehostet bei surge.sh.",
+        "h1": "Datenschutz, ohne Kleingedrucktes.",
+        "lead": "Diese Website ist statisch. Sie setzt keine Cookies und lädt nichts von außen.",
+        "sections": [
+          {
+            "h": "Keine Cookies, keine externen Anfragen",
+            "p": "Die Seite macht null Anfragen an externe Dienste. Keine Schriften von fremden Servern, kein Tracking, keine Werbung."
+          },
+          {
+            "h": "localStorage nur für die Sprache",
+            "p": "Nur deine gewählte Sprache wird im localStorage deines Browsers gespeichert, damit die Seite sie sich merkt. Mehr nicht."
+          },
+          {
+            "h": "Hosting",
+            "p": "Die Website wird bei surge.sh gehostet."
+          }
+        ],
+        "bullets": [
+          "Statische Website",
+          "Keine Cookies",
+          "Null externe Anfragen",
+          "localStorage nur für die Sprache",
+          "Hosting: surge.sh"
+        ],
+        "cta": "Zur Startseite"
+      },
+      "game": {
+        "title": "Spiel mit Pia: Finde die Paare",
+        "description": "Ein kleines Gedächtnisspiel mit Pia: Dreh die Karten um und finde die gleichen Buchstaben. Ohne Anmeldung.",
+        "h1": "Spiel eine Runde mit Pia.",
+        "lead": "Dreh die Karten um und finde die Paare. Pia zählt deine Züge mit.",
+        "sections": [
+          {
+            "h": "So geht es",
+            "p": "16 Karten, 8 Paare. Dreh zwei um: Gleiche Buchstaben bleiben offen, verschiedene drehen sich wieder zu."
+          },
+          {
+            "h": "Warum Buchstaben",
+            "p": "Jede Seite hier hat ihre eigene arabische Schrift. Im Spiel siehst du sie auf den Karten."
+          },
+          {
+            "h": "Einfach losspielen",
+            "p": "Keine Anmeldung, kein Konto. Karten mischen und los."
+          }
+        ],
+        "bullets": [
+          "Gedächtnis: Paare finden",
+          "Buchstaben statt Symbole",
+          "Keine Anmeldung nötig"
+        ],
+        "cta": "Spiel starten"
+      }
+    }
+  },
+  "en": {
+    "lang": "en",
+    "dir": "ltr",
+    "label": "English",
+    "pages": {
+      "home": {
+        "title": "Pia: An assistant waits for commands. Pia is someone.",
+        "description": "Pia is a German digital secretary and a person, not an assistant. She calls with your number and remembers you.",
+        "h1": "An assistant waits for commands. Pia is someone.",
+        "lead": "Pia is a German digital secretary. She talks with you, remembers your things, and calls for you, like a person who belongs in your everyday life.",
+        "sections": [
+          {
+            "h": "No command list",
+            "p": "You don't have to learn commands. Just tell Pia what's on, and she takes care of it or asks when something is unclear."
+          },
+          {
+            "h": "She really calls",
+            "p": "Pia phones with your own number and your normal subscription, through a Bluetooth headset. No stranger as the sender, no special number."
+          },
+          {
+            "h": "Honest status",
+            "p": "Pia is still in development. The first real call has not been proven yet. We say that openly instead of pretending everything is finished."
+          }
+        ],
+        "bullets": [
+          "German digital secretary",
+          "Calls with your number and your subscription",
+          "Encrypted memory, local with you",
+          "No telemetry"
+        ],
+        "cta": "How Pia calls"
+      },
+      "calls": {
+        "title": "Calls with Pia: your number, your subscription",
+        "description": "Pia calls through a Bluetooth headset with your own number and your normal subscription. Calls are not a paywall.",
+        "h1": "Pia calls. With your number.",
+        "lead": "When Pia phones for you, the other side sees your number. She uses your normal subscription and a Bluetooth headset on your phone.",
+        "sections": [
+          {
+            "h": "How it works",
+            "p": "You tell Pia who to call and what to sort out. She dials through your phone, talks to the person, and tells you afterwards what came of it."
+          },
+          {
+            "h": "Not a paywall",
+            "p": "Calls with your own number are not hidden behind a plan. Your subscription stays yours, your number stays yours."
+          },
+          {
+            "h": "Not proven yet",
+            "p": "Pia is in development. The first real call has not been proven yet. Once it stands, it will say so here, not before."
+          }
+        ],
+        "bullets": [
+          "Your own number as the sender",
+          "Normal subscription, no special tariff",
+          "Bluetooth headset on your phone",
+          "A clear summary afterwards"
+        ],
+        "cta": "See the plans"
+      },
+      "home-device": {
+        "title": "Pia Home: her own device at home",
+        "description": "Pia Home is a dedicated device for home, so Pia is there without your phone having to carry everything.",
+        "h1": "Pia Home. She lives with you.",
+        "lead": "Pia Home is a dedicated device for your home. With it, Pia is there to talk to at home, even when your phone is in your pocket or another room.",
+        "sections": [
+          {
+            "h": "Why a device",
+            "p": "A fixed home makes Pia reachable: talk to her, she listens, she answers, without hunting for an app or holding your phone."
+          },
+          {
+            "h": "Yours stays yours",
+            "p": "Pia Home belongs to your household. Her memory stays encrypted and local, not in some stranger's cloud."
+          },
+          {
+            "h": "Still in the works",
+            "p": "Pia Home is being built together with Pia. She is still in development, and we don't sell anything that isn't standing yet."
+          }
+        ],
+        "bullets": [
+          "Dedicated device for home",
+          "Reachable without holding your phone",
+          "Memory encrypted and local",
+          "Still in development"
+        ],
+        "cta": "How Pia calls"
+      },
+      "connectors": {
+        "title": "Connectors: only with your permission",
+        "description": "Pia connects only with your permission: Allow, Ask, or Deny for every connector. You decide what she may do.",
+        "h1": "Nothing without your permission.",
+        "lead": "Pia can connect to your services, but only as far as you allow. For every connector you choose: Allow, Ask, or Deny.",
+        "sections": [
+          {
+            "h": "Allow",
+            "p": "Pia may use this connector without asking every time. Good for the things she does for you every day."
+          },
+          {
+            "h": "Ask",
+            "p": "Pia asks first. You see what she is about to do and say yes or no. Good for anything that goes out or changes something."
+          },
+          {
+            "h": "Deny",
+            "p": "Pia doesn't touch this connector. No access, no exception, until you change it."
+          }
+        ],
+        "bullets": [
+          "Allow: she may use it",
+          "Ask: she asks first",
+          "Deny: no access",
+          "Changeable any time"
+        ],
+        "cta": "Read about privacy"
+      },
+      "plans": {
+        "title": "Plans: Free, Pia, Plus, and Private",
+        "description": "Pia calls and gets it done, you don't have to say a word. Free €0, Pia €10 incl. VAT, Plus €20 incl. VAT, Private €30 incl. VAT per month. Calls on your own line are free in every plan.",
+        "h1": "Four plans.",
+        "lead": "Pia calls and gets it done, you don't have to say a word. The plans only say how much she takes off you: Free €0, Pia €10 incl. VAT, Plus €20 incl. VAT, Private €30 incl. VAT per month.",
+        "sections": [
+          {
+            "h": "Free: €0 per month, the proof",
+            "p": "She calls on your number and gets it done, you say nothing. Chat, memory, initiative, encrypted backup and basic connections included, strong free models with no account and no key. Tight daily limits, slower queue, no cloud number, no automations, no swarm. Slower, never dumb."
+          },
+          {
+            "h": "Pia: €10 incl. VAT per month, for every day",
+            "p": "She takes the daily calls and the small stuff off you. More messages, voice, more connections, reminders and basic automations, priority instead of queue, and 30 cloud minutes a month."
+          },
+          {
+            "h": "Plus: €20 incl. VAT per month, almost everything",
+            "p": "She takes over almost your whole day: high limits, full swarm, all connections, routines, phone and desktop sync, full media, fastest lane, and 200 cloud minutes a month."
+          },
+          {
+            "h": "Private: €30 incl. VAT per month, private or company",
+            "p": "Everything in Plus, but local first: your own device, your own browser, maximum privacy, local models, encrypted sync. No plan limits, only real provider costs, passed on honestly."
+          },
+          {
+            "h": "Your own line is always free",
+            "p": "Calls on your own number cost us nothing, so they are free in every plan, including Free. Only a cloud number costs real money, so cloud minutes are capped: 0, 30, 200, and no plan limit on Private."
+          }
+        ],
+        "bullets": [
+          "Free €0, Pia €10 incl. VAT, Plus €20 incl. VAT, Private €30 incl. VAT per month",
+          "Pia calls and gets it done, you say nothing",
+          "Your own line is free in every plan, only cloud minutes are capped",
+          "Buying is not open yet, no payment processing"
+        ],
+        "cta": "Questions about the plans"
+      },
+      "privacy": {
+        "title": "Privacy: local, encrypted, no telemetry",
+        "description": "Pia's memory is encrypted and local. Zero telemetry. And honestly: what you send to a cloud model is seen by that model's provider.",
+        "h1": "Your things stay yours.",
+        "lead": "Pia's memory sits encrypted and local with you. She sends no telemetry. And we honestly say where the limit is.",
+        "sections": [
+          {
+            "h": "Encrypted and local",
+            "p": "What Pia remembers about you stays encrypted on your device. Not as an open database somewhere else."
+          },
+          {
+            "h": "Zero telemetry",
+            "p": "Pia doesn't report home how you use her. No tracking, no usage statistics about you."
+          },
+          {
+            "h": "Honest about the cloud",
+            "p": "When Pia uses a cloud model, that model's provider sees what is sent there. We don't hide that. What stays local, stays local."
+          }
+        ],
+        "bullets": [
+          "Memory encrypted and local",
+          "Zero telemetry",
+          "A cloud model sees what is sent",
+          "No hidden data paths"
+        ],
+        "cta": "Read the privacy policy"
+      },
+      "faq": {
+        "title": "Questions about Pia: answered briefly",
+        "description": "The most common questions about Pia: who she is, how she calls, what she costs, how private she is, and how far along she is.",
+        "h1": "Questions? Here are answers.",
+        "lead": "Short and honest, without sales talk.",
+        "sections": [
+          {
+            "h": "Who is Pia?",
+            "p": "A German digital secretary, a person, not an assistant. An assistant waits for commands. Pia is someone."
+          },
+          {
+            "h": "How does Pia call?",
+            "p": "With your own number and your normal subscription, through a Bluetooth headset on your phone."
+          },
+          {
+            "h": "Do calls cost extra?",
+            "p": "Calls with your number are not a paywall. Your subscription stays yours."
+          },
+          {
+            "h": "What does Pia cost?",
+            "p": "Free €0, Pia €10 incl. VAT, Plus €20 incl. VAT, Private €30 incl. VAT per month. Buying is not open yet: there is no payment processing, and nothing is shown as buyable that is not. Calls on your own line are free in every plan."
+          },
+          {
+            "h": "How private is Pia?",
+            "p": "Her memory is encrypted and local, with zero telemetry. Honestly added: what is sent to a cloud model is seen by its provider."
+          },
+          {
+            "h": "Is Pia finished yet?",
+            "p": "No. She is in development, and the first real call has not been proven yet. We say that openly."
+          }
+        ],
+        "bullets": [
+          "A person, not an assistant",
+          "Calls with your number",
+          "Free for €0",
+          "Still in development"
+        ],
+        "cta": "See the plans"
+      },
+      "impressum": {
+        "title": "Legal notice: Pia",
+        "description": "Legal notice for the Pia website: Alaa Alali, Cham, Germany. Contact on request.",
+        "h1": "Legal notice",
+        "lead": "Responsible for this website is Alaa Alali, Cham, Germany. Contact on request.",
+        "sections": [
+          {
+            "h": "Responsible",
+            "p": "Alaa Alali, Cham, Germany. Contact on request."
+          },
+          {
+            "h": "Rights",
+            "p": "All rights to Pia and this website belong to Alaa Alali."
+          }
+        ],
+        "bullets": [
+          "Alaa Alali",
+          "Cham, Germany",
+          "Contact on request",
+          "Rights: Alaa Alali"
+        ],
+        "cta": "Back to the start"
+      },
+      "datenschutz": {
+        "title": "Privacy policy: this website",
+        "description": "This website is static: no cookies, zero external requests, localStorage only for your language. Hosted on surge.sh.",
+        "h1": "Privacy, without the small print.",
+        "lead": "This website is static. It sets no cookies and loads nothing from outside.",
+        "sections": [
+          {
+            "h": "No cookies, no external requests",
+            "p": "The site makes zero requests to external services. No fonts from other servers, no tracking, no advertising."
+          },
+          {
+            "h": "localStorage only for language",
+            "p": "Only your chosen language is stored in your browser's localStorage so the site remembers it. Nothing more."
+          },
+          {
+            "h": "Hosting",
+            "p": "The website is hosted on surge.sh."
+          }
+        ],
+        "bullets": [
+          "Static website",
+          "No cookies",
+          "Zero external requests",
+          "localStorage only for language",
+          "Hosting: surge.sh"
+        ],
+        "cta": "Back to the start"
+      },
+      "game": {
+        "title": "Play with Pia: find the pairs",
+        "description": "A small memory game with Pia: turn the cards over and find the matching letters. No sign-up.",
+        "h1": "Play a round with Pia.",
+        "lead": "Turn the cards over and find the pairs. Pia counts your moves.",
+        "sections": [
+          {
+            "h": "How it works",
+            "p": "16 cards, 8 pairs. Turn two over: matching letters stay open, different ones flip back."
+          },
+          {
+            "h": "Why letters",
+            "p": "Every page here has its own Arabic typeface. In the game you see it on the cards."
+          },
+          {
+            "h": "Just start",
+            "p": "No sign-up, no account. Shuffle and go."
+          }
+        ],
+        "bullets": [
+          "Memory: find the pairs",
+          "Letters, not symbols",
+          "No sign-up needed"
+        ],
+        "cta": "Start the game"
+      }
+    }
+  },
+  "tr": {
+    "lang": "tr",
+    "dir": "ltr",
+    "label": "Türkçe",
+    "pages": {
+      "home": {
+        "title": "Pia: Bir asistan komut bekler. Pia birisidir.",
+        "description": "Pia, Alman dijital bir sekreter ve bir kişidir, asistan değildir. Senin numaranla arar ve seni hatırlar.",
+        "h1": "Bir asistan komut bekler. Pia birisidir.",
+        "lead": "Pia, Alman dijital bir sekreterdir. Seninle konuşur, işlerini hatırlar ve senin için telefon açar, günlük hayatına ait bir kişi gibi.",
+        "sections": [
+          {
+            "h": "Komut listesi yok",
+            "p": "Komut öğrenmek zorunda değilsin. Pia'ya ne olduğunu söyle, o halletsin ya da bir şey belirsizse sorsun."
+          },
+          {
+            "h": "Gerçekten arar",
+            "p": "Pia, kendi numaran ve normal aboneliğinle, Bluetooth kulaklık üzerinden telefon açar. Yabancı bir gönderen yok, özel numara yok."
+          },
+          {
+            "h": "Dürüst durum",
+            "p": "Pia hâlâ geliştirme aşamasında. İlk gerçek arama henüz kanıtlanmadı. Her şey bitmiş gibi davranmak yerine bunu açıkça söylüyoruz."
+          }
+        ],
+        "bullets": [
+          "Alman dijital sekreter",
+          "Senin numaran ve aboneliğinle aramalar",
+          "Şifreli hafıza, sende yerel",
+          "Telemetri yok"
+        ],
+        "cta": "Pia nasıl arar"
+      },
+      "calls": {
+        "title": "Pia ile aramalar: senin numaran, senin aboneliğin",
+        "description": "Pia, Bluetooth kulaklıkla, kendi numaran ve normal aboneliğinle arar. Aramalar bir ödeme duvarı değildir.",
+        "h1": "Pia arar. Senin numaranla.",
+        "lead": "Pia senin için telefon açtığında karşı taraf senin numaranı görür. Normal aboneliğini ve telefonundaki Bluetooth kulaklığı kullanır.",
+        "sections": [
+          {
+            "h": "Nasıl çalışır",
+            "p": "Pia'ya kimi arayacağını ve neyi halledeceğini söylersin. Telefonun üzerinden arar, kişiyle konuşur ve sonra ne çıktığını sana anlatır."
+          },
+          {
+            "h": "Ödeme duvarı değil",
+            "p": "Kendi numaranla aramalar bir planın arkasına saklanmaz. Aboneliğin senin, numaran senin kalır."
+          },
+          {
+            "h": "Henüz kanıtlanmadı",
+            "p": "Pia geliştirme aşamasında. İlk gerçek arama henüz kanıtlanmadı. Hazır olduğunda burada yazar, daha önce değil."
+          }
+        ],
+        "bullets": [
+          "Gönderen olarak kendi numaran",
+          "Normal abonelik, özel tarife yok",
+          "Telefonda Bluetooth kulaklık",
+          "Sonrasında net bir özet"
+        ],
+        "cta": "Planlara bak"
+      },
+      "home-device": {
+        "title": "Pia Home: evdeki kendi cihazı",
+        "description": "Pia Home, ev için kendi cihazıdır; böylece Pia, telefonunun her şeyi taşımasına gerek kalmadan oradadır.",
+        "h1": "Pia Home. Seninle yaşar.",
+        "lead": "Pia Home, evin için kendi cihazıdır. Onunla Pia evde konuşulabilir durumdadır, telefonun cebinde ya da başka odada olsa bile.",
+        "sections": [
+          {
+            "h": "Neden bir cihaz",
+            "p": "Sabit bir ev, Pia'yı ulaşılabilir yapar: onunla konuş, o dinlesin, cevap versin, uygulama aramadan ve telefon elinde olmadan."
+          },
+          {
+            "h": "Senin olan senin kalır",
+            "p": "Pia Home evine aittir. Hafızası şifreli ve yerel kalır, yabancı bir bulutta değil."
+          },
+          {
+            "h": "Hâlâ çalışılıyor",
+            "p": "Pia Home, Pia ile birlikte yapılıyor. Hâlâ geliştirme aşamasında ve hazır olmayan bir şeyi satmıyoruz."
+          }
+        ],
+        "bullets": [
+          "Ev için kendi cihazı",
+          "Telefon elinde olmadan ulaşılabilir",
+          "Hafıza şifreli ve yerel",
+          "Hâlâ geliştirme aşamasında"
+        ],
+        "cta": "Pia nasıl arar"
+      },
+      "connectors": {
+        "title": "Bağlantılar: sadece senin izninle",
+        "description": "Pia sadece senin izninle bağlanır: her bağlantı için Allow, Ask ya da Deny. Ne yapabileceğine sen karar verirsin.",
+        "h1": "İznin olmadan hiçbir şey.",
+        "lead": "Pia hizmetlerine bağlanabilir ama sadece izin verdiğin kadar. Her bağlantı için seçersin: Allow, Ask ya da Deny.",
+        "sections": [
+          {
+            "h": "Allow",
+            "p": "Pia bu bağlantıyı her seferinde sormadan kullanabilir. Her gün senin için yaptığı işler için iyi."
+          },
+          {
+            "h": "Ask",
+            "p": "Pia önce sorar. Ne yapacağını görürsün ve evet ya da hayır dersin. Dışarı çıkan ya da bir şeyi değiştiren her şey için iyi."
+          },
+          {
+            "h": "Deny",
+            "p": "Pia bu bağlantıya dokunmaz. Sen değiştirene kadar erişim yok, istisna yok."
+          }
+        ],
+        "bullets": [
+          "Allow: kullanabilir",
+          "Ask: önce sorar",
+          "Deny: erişim yok",
+          "Her zaman değiştirilebilir"
+        ],
+        "cta": "Gizliliği oku"
+      },
+      "plans": {
+        "title": "Planlar: Free, Pia, Plus ve Private",
+        "description": "Pia arar ve halleder, senin tek kelime söylemene gerek yok. Free 0 €, Pia 10 € KDV dahil, Plus 20 € KDV dahil, Private 30 € KDV dahil aylık. Kendi hattınla aramalar her planda ücretsiz.",
+        "h1": "Dört plan.",
+        "lead": "Pia arar ve halleder, senin tek kelime söylemene gerek yok. Planlar sadece ne kadarını üstlendiğini söyler: Free 0 €, Pia 10 € KDV dahil, Plus 20 € KDV dahil, Private 30 € KDV dahil aylık.",
+        "sections": [
+          {
+            "h": "Free: aylık 0 €, kanıt",
+            "p": "Senin numaranla arar ve halleder, sen bir şey söylemezsin. Sohbet, hafıza, kendi girişimi, şifreli yedek ve temel bağlantılar dahil, hesap ve anahtar olmadan güçlü ücretsiz modeller. Dar günlük limitler, daha yavaş kuyruk, bulut numarası yok, otomasyon yok, sürü yok. Daha yavaş, ama asla aptal değil."
+          },
+          {
+            "h": "Pia: aylık 10 € KDV dahil, her gün için",
+            "p": "Günlük aramaları ve küçük işleri üstünden alır. Daha fazla mesaj, ses, daha fazla bağlantı, hatırlatıcılar ve basit otomasyonlar, kuyruk yerine öncelik ve ayda 30 bulut dakikası."
+          },
+          {
+            "h": "Plus: aylık 20 € KDV dahil, neredeyse her şey",
+            "p": "Neredeyse bütün gününü üstlenir: yüksek limitler, tam sürü, tüm bağlantılar, rutinler, telefon ve masaüstü eşitleme, tam medya, en hızlı yol ve ayda 200 bulut dakikası."
+          },
+          {
+            "h": "Private: aylık 30 € KDV dahil, özel veya şirket",
+            "p": "Plus'taki her şey, ama önce yerel: kendi cihazın, kendi tarayıcın, en yüksek gizlilik, yerel modeller, şifreli eşitleme. Plan limiti yok, sadece dürüstçe aktarılan gerçek sağlayıcı maliyetleri."
+          },
+          {
+            "h": "Kendi hattın her zaman ücretsiz",
+            "p": "Kendi numaranla aramalar bize bir şeye mal olmaz, bu yüzden Free dahil her planda ücretsizdir. Sadece bulut numarası gerçek para tutar, bu yüzden bulut dakikaları sınırlıdır: 0, 30, 200, Private'ta plan limiti yok."
+          }
+        ],
+        "bullets": [
+          "Free 0 €, Pia 10 € KDV dahil, Plus 20 € KDV dahil, Private 30 € KDV dahil aylık",
+          "Pia arar ve halleder, sen bir şey söylemezsin",
+          "Kendi hattın her planda ücretsiz, sadece bulut dakikaları sınırlı",
+          "Satın alma henüz açık değil, ödeme sistemi yok"
+        ],
+        "cta": "Planlar hakkında sorular"
+      },
+      "privacy": {
+        "title": "Gizlilik: yerel, şifreli, telemetrisiz",
+        "description": "Pia'nın hafızası şifreli ve yereldir. Sıfır telemetri. Ve dürüstçe: bulut modeline gönderdiğini o modelin sağlayıcısı görür.",
+        "h1": "Senin işlerin senin kalır.",
+        "lead": "Pia'nın hafızası şifreli ve sende yerel durur. Telemetri göndermez. Ve sınırın nerede olduğunu dürüstçe söylüyoruz.",
+        "sections": [
+          {
+            "h": "Şifreli ve yerel",
+            "p": "Pia'nın senin hakkında hatırladığı şeyler cihazında şifreli kalır. Başka bir yerde açık bir veritabanı olarak değil."
+          },
+          {
+            "h": "Sıfır telemetri",
+            "p": "Pia, onu nasıl kullandığını eve rapor etmez. Takip yok, senin hakkında kullanım istatistiği yok."
+          },
+          {
+            "h": "Bulut konusunda dürüst",
+            "p": "Pia bir bulut modeli kullandığında, o modelin sağlayıcısı oraya gönderileni görür. Bunu saklamıyoruz. Yerel kalan, yerel kalır."
+          }
+        ],
+        "bullets": [
+          "Hafıza şifreli ve yerel",
+          "Sıfır telemetri",
+          "Bulut modeli gönderileni görür",
+          "Gizli veri yolu yok"
+        ],
+        "cta": "Gizlilik politikasını oku"
+      },
+      "faq": {
+        "title": "Pia hakkında sorular: kısaca cevaplandı",
+        "description": "Pia hakkında en sık sorular: kim olduğu, nasıl aradığı, ne kadar olduğu, ne kadar özel olduğu ve ne kadar ilerlediği.",
+        "h1": "Sorular mı? İşte cevaplar.",
+        "lead": "Kısa ve dürüst, satış konuşması olmadan.",
+        "sections": [
+          {
+            "h": "Pia kim?",
+            "p": "Alman dijital bir sekreter, bir kişi, asistan değil. Bir asistan komut bekler. Pia birisidir."
+          },
+          {
+            "h": "Pia nasıl arar?",
+            "p": "Kendi numaran ve normal aboneliğinle, telefonundaki Bluetooth kulaklık üzerinden."
+          },
+          {
+            "h": "Aramalar ekstra mı?",
+            "p": "Numaranla aramalar ödeme duvarı değildir. Aboneliğin senin kalır."
+          },
+          {
+            "h": "Pia ne kadar?",
+            "p": "Free 0 €, Pia 10 € KDV dahil, Plus 20 € KDV dahil, Private 30 € KDV dahil aylık. Satın alma henüz açık değil: ödeme sistemi yok ve satın alınabilir olmayan hiçbir şey öyle gösterilmez. Kendi hattınla aramalar her planda ücretsizdir."
+          },
+          {
+            "h": "Pia ne kadar özel?",
+            "p": "Hafızası şifreli ve yerel, sıfır telemetriyle. Dürüstçe ekleyelim: bulut modeline gönderileni sağlayıcısı görür."
+          },
+          {
+            "h": "Pia bitti mi?",
+            "p": "Hayır. Geliştirme aşamasında ve ilk gerçek arama henüz kanıtlanmadı. Bunu açıkça söylüyoruz."
+          }
+        ],
+        "bullets": [
+          "Bir kişi, asistan değil",
+          "Senin numaranla aramalar",
+          "Free 0 €",
+          "Hâlâ geliştirme aşamasında"
+        ],
+        "cta": "Planlara bak"
+      },
+      "impressum": {
+        "title": "Künye: Pia",
+        "description": "Pia web sitesinin künyesi: Alaa Alali, Cham, Almanya. İletişim talep üzerine.",
+        "h1": "Künye",
+        "lead": "Bu web sitesinden sorumlu kişi Alaa Alali, Cham, Almanya'dır. İletişim talep üzerine.",
+        "sections": [
+          {
+            "h": "Sorumlu",
+            "p": "Alaa Alali, Cham, Almanya. İletişim talep üzerine."
+          },
+          {
+            "h": "Haklar",
+            "p": "Pia ve bu web sitesi üzerindeki tüm haklar Alaa Alali'ye aittir."
+          }
+        ],
+        "bullets": [
+          "Alaa Alali",
+          "Cham, Almanya",
+          "İletişim talep üzerine",
+          "Haklar: Alaa Alali"
+        ],
+        "cta": "Başa dön"
+      },
+      "datenschutz": {
+        "title": "Gizlilik politikası: bu web sitesi",
+        "description": "Bu web sitesi statiktir: çerez yok, sıfır harici istek, localStorage sadece dilin için. surge.sh üzerinde barındırılır.",
+        "h1": "Gizlilik, küçük yazılar olmadan.",
+        "lead": "Bu web sitesi statiktir. Çerez koymaz ve dışarıdan hiçbir şey yüklemez.",
+        "sections": [
+          {
+            "h": "Çerez yok, harici istek yok",
+            "p": "Site harici hizmetlere sıfır istek yapar. Başka sunuculardan yazı tipi yok, takip yok, reklam yok."
+          },
+          {
+            "h": "localStorage sadece dil için",
+            "p": "Sadece seçtiğin dil, site hatırlasın diye tarayıcının localStorage alanında saklanır. Daha fazlası değil."
+          },
+          {
+            "h": "Barındırma",
+            "p": "Web sitesi surge.sh üzerinde barındırılır."
+          }
+        ],
+        "bullets": [
+          "Statik web sitesi",
+          "Çerez yok",
+          "Sıfır harici istek",
+          "localStorage sadece dil için",
+          "Barındırma: surge.sh"
+        ],
+        "cta": "Başa dön"
+      },
+      "game": {
+        "title": "Pia ile oyna: çiftleri bul",
+        "description": "Pia ile küçük bir hafıza oyunu: kartları çevir ve aynı harfleri bul. Kayıt yok.",
+        "h1": "Pia ile bir tur oyna.",
+        "lead": "Kartları çevir ve çiftleri bul. Pia hamlelerini sayar.",
+        "sections": [
+          {
+            "h": "Nasıl oynanır",
+            "p": "16 kart, 8 çift. İki kart çevir: aynı harfler açık kalır, farklılar geri kapanır."
+          },
+          {
+            "h": "Neden harf",
+            "p": "Buradaki her sayfanın kendi Arap yazısı var. Oyunda kartların üstünde görürsün."
+          },
+          {
+            "h": "Hemen başla",
+            "p": "Kayıt yok, hesap yok. Karıştır ve başla."
+          }
+        ],
+        "bullets": [
+          "Hafıza: çiftleri bul",
+          "Sembol değil, harf",
+          "Kayıt gerekmez"
+        ],
+        "cta": "Oyunu başlat"
+      }
+    }
+  },
+  "ar": {
+    "lang": "ar",
+    "dir": "rtl",
+    "label": "العربية",
+    "pages": {
+      "home": {
+        "title": "Pia: المساعد بيستنى أوامر. Pia حدا.",
+        "description": "Pia سكرتيرة رقمية ألمانية، شخص مو مساعد. بتتصل برقمك وبتتذكّرك.",
+        "h1": "المساعد بيستنى أوامر. Pia حدا.",
+        "lead": "Pia سكرتيرة رقمية ألمانية. بتحكي معك، بتتذكّر شغلاتك، وبتتصل عنك، متل شخص من حياتك اليومية.",
+        "sections": [
+          {
+            "h": "ما في قائمة أوامر",
+            "p": "ما لازم تتعلّم أوامر. قلّها شو في عندك، وهي بتزبّط الموضوع أو بتسألك إذا شي مو واضح."
+          },
+          {
+            "h": "هي عن جد بتتصل",
+            "p": "Pia بتتصل برقمك واشتراكك العادي، عن طريق سماعة بلوتوث. ما في رقم غريب، وما في رقم خاص."
+          },
+          {
+            "h": "الوضع بصدق",
+            "p": "Pia لسّا قيد التطوير. أول مكالمة حقيقية لسّا ما تثبّتت. بنقول هالشي ع المكشوف، ما بنعمل حالنا خلّصنا."
+          }
+        ],
+        "bullets": [
+          "سكرتيرة رقمية ألمانية",
+          "مكالمات برقمك واشتراكك",
+          "ذاكرة مشفّرة، محلية عندك",
+          "ما في تيليمتري"
+        ],
+        "cta": "كيف Pia بتتصل"
+      },
+      "calls": {
+        "title": "المكالمات مع Pia: رقمك، اشتراكك",
+        "description": "Pia بتتصل بسماعة بلوتوث برقمك واشتراكك العادي. المكالمات مو حاجز دفع.",
+        "h1": "Pia بتتصل. برقمك.",
+        "lead": "لما Pia تتصل عنك، الطرف التاني بيشوف رقمك. بتستعمل اشتراكك العادي وسماعة بلوتوث على موبايلك.",
+        "sections": [
+          {
+            "h": "كيف بتمشي",
+            "p": "بتقلّها مين تتصل فيه وشو تزبّط. بتتصل من موبايلك، بتحكي مع الشخص، وبعدين بتخبرك شو صار."
+          },
+          {
+            "h": "مو حاجز دفع",
+            "p": "المكالمات برقمك مو مخبّاية ورا خطة. اشتراكك بيضل إلك، ورقمك بيضل إلك."
+          },
+          {
+            "h": "لسّا ما تثبّتت",
+            "p": "Pia قيد التطوير. أول مكالمة حقيقية لسّا ما تثبّتت. لما تزبط، بينكتب هون، مو قبل."
+          }
+        ],
+        "bullets": [
+          "رقمك هو اللي بيبين",
+          "اشتراك عادي، ما في تعرفة خاصة",
+          "سماعة بلوتوث على الموبايل",
+          "ملخّص واضح بعد المكالمة"
+        ],
+        "cta": "شوف الخطط"
+      },
+      "home-device": {
+        "title": "Pia Home: جهازها الخاص بالبيت",
+        "description": "Pia Home جهاز خاص للبيت، مشان Pia تكون موجودة بلا ما موبايلك يحمل كل شي.",
+        "h1": "Pia Home. ساكنة معك.",
+        "lead": "Pia Home جهاز خاص لبيتك. فيه Pia موجودة بالبيت تحكي معها، حتى لو موبايلك بجيبك أو بغرفة تانية.",
+        "sections": [
+          {
+            "h": "ليش جهاز",
+            "p": "بيت ثابت بيخلّي Pia قريبة: بتحكي معها، بتسمعك، وبترد عليك، بلا ما تدوّر على تطبيق وبلا موبايل بإيدك."
+          },
+          {
+            "h": "شغلاتك بتضل إلك",
+            "p": "Pia Home من بيتك. ذاكرتها بتضل مشفّرة ومحلية، مو بسحابة حدا غريب."
+          },
+          {
+            "h": "لسّا عم نشتغل عليه",
+            "p": "Pia Home عم ينعمل مع Pia. لسّا قيد التطوير، وما بنبيع شي لسّا ما زبط."
+          }
+        ],
+        "bullets": [
+          "جهاز خاص للبيت",
+          "موجودة بلا موبايل بإيدك",
+          "ذاكرة مشفّرة ومحلية",
+          "لسّا قيد التطوير"
+        ],
+        "cta": "كيف Pia بتتصل"
+      },
+      "connectors": {
+        "title": "الموصّلات: بس بموافقتك",
+        "description": "Pia ما بتتوصل إلا بموافقتك: Allow أو Ask أو Deny لكل موصّل. إنت بتقرّر شو فيها تعمل.",
+        "h1": "ما في شي بلا موافقتك.",
+        "lead": "Pia فيها تتوصل بخدماتك، بس على قد ما بتسمحلها. لكل موصّل بتختار: Allow أو Ask أو Deny.",
+        "sections": [
+          {
+            "h": "Allow",
+            "p": "Pia فيها تستعمل هالموصّل بلا ما تسأل كل مرة. منيح للشغلات اللي بتعملك ياها كل يوم."
+          },
+          {
+            "h": "Ask",
+            "p": "Pia بتسأل بالأول. بتشوف شو ناوية تعمل وبتقول إيه أو لا. منيح لكل شي بيطلع لبرا أو بيغيّر شي."
+          },
+          {
+            "h": "Deny",
+            "p": "Pia ما بتقرب على هالموصّل. ما في وصول، ما في استثناء، لحتى إنت تغيّر."
+          }
+        ],
+        "bullets": [
+          "Allow: فيها تستعمله",
+          "Ask: بتسأل بالأول",
+          "Deny: ما في وصول",
+          "فيك تغيّر بأي وقت"
+        ],
+        "cta": "اقرأ عن الخصوصية"
+      },
+      "plans": {
+        "title": "الخطط: Free وPia وPlus وPrivate",
+        "description": "Pia بتتصل وبتخلّص الشغلة، إنت ما لازم تقول ولا كلمة. Free بـ0 يورو، Pia بـ10 يورو شامل ضريبة القيمة المضافة، Plus بـ20 يورو شامل ضريبة القيمة المضافة، Private بـ30 يورو شامل ضريبة القيمة المضافة بالشهر. المكالمات بخطك الخاص مجانية بكل خطة.",
+        "h1": "أربع خطط.",
+        "lead": "Pia بتتصل وبتخلّص الشغلة، إنت ما لازم تقول ولا كلمة. الخطط بس بتقول قديش بتشيل عنك: Free بـ0 يورو، Pia بـ10 يورو شامل ضريبة القيمة المضافة، Plus بـ20 يورو شامل ضريبة القيمة المضافة، Private بـ30 يورو شامل ضريبة القيمة المضافة بالشهر.",
+        "sections": [
+          {
+            "h": "Free: 0 يورو بالشهر، الإثبات",
+            "p": "بتتصل برقمك وبتخلّص الشغلة وإنت ما بتقول شي. شات وذاكرة ومبادرة ونسخة مشفرة وموصلات أساسية، وموديلات مجانية قوية بدون حساب وبدون مفتاح. حدود يومية ضيقة، طابور أبطأ، بلا رقم سحابي، بلا أتمتة، بلا سرب. أبطأ، بس أبداً مو غبية."
+          },
+          {
+            "h": "Pia: 10 يورو شامل ضريبة القيمة المضافة بالشهر، لكل يوم",
+            "p": "بتشيل عنك مكالمات كل يوم والشغلات الصغيرة. رسائل أكثر، صوت، موصلات أكثر، تذكيرات وأتمتة بسيطة، أولوية بدل الطابور، و30 دقيقة سحابية بالشهر."
+          },
+          {
+            "h": "Plus: 20 يورو شامل ضريبة القيمة المضافة بالشهر، تقريباً كل شي",
+            "p": "بتاخد تقريباً يومك كله: حدود عالية، سرب كامل، كل الموصلات، روتينات، مزامنة جوال وكمبيوتر، ميديا كاملة، أسرع طريق، و200 دقيقة سحابية بالشهر."
+          },
+          {
+            "h": "Private: 30 يورو شامل ضريبة القيمة المضافة بالشهر، خاص أو شركة",
+            "p": "كل شي بـPlus بس محلي أولاً: جهازك ومتصفحك، أقصى خصوصية، موديلات محلية، مزامنة مشفرة. بلا حدود خطة، بس تكاليف المزود الحقيقية وتنمرر بصدق."
+          },
+          {
+            "h": "خطك الخاص دائماً مجاني",
+            "p": "المكالمات برقمك ما بتكلّفنا شي، عشان هيك مجانية بكل خطة حتى Free. بس الرقم السحابي بيكلّف مصاري حقيقية، عشان هيك دقايق السحابة محدودة: 0 و30 و200، وبـPrivate بلا حد خطة."
+          }
+        ],
+        "bullets": [
+          "Free بـ0، Pia بـ10 يورو شامل ضريبة القيمة المضافة، Plus بـ20 يورو شامل ضريبة القيمة المضافة، Private بـ30 يورو شامل ضريبة القيمة المضافة بالشهر",
+          "Pia بتتصل وبتخلّص الشغلة وإنت ما بتقول شي",
+          "خطك الخاص مجاني بكل خطة، بس دقايق السحابة محدودة",
+          "الشراء لسا مو مفتوح، وما في دفع بعد"
+        ],
+        "cta": "أسئلة عن الخطط"
+      },
+      "privacy": {
+        "title": "الخصوصية: محلية، مشفّرة، بلا تيليمتري",
+        "description": "ذاكرة Pia مشفّرة ومحلية. صفر تيليمتري. وبصدق: اللي بتبعته لنموذج سحابي، مزوّد هالنموذج بيشوفه.",
+        "h1": "شغلاتك بتضل إلك.",
+        "lead": "ذاكرة Pia مشفّرة ومحلية عندك. ما بتبعت تيليمتري. وبنقول بصدق وين الحد.",
+        "sections": [
+          {
+            "h": "مشفّرة ومحلية",
+            "p": "اللي بتتذكّره Pia عنك بيضل مشفّر على جهازك. مو قاعدة بيانات مفتوحة بمحل تاني."
+          },
+          {
+            "h": "صفر تيليمتري",
+            "p": "Pia ما بتخبر حدا كيف عم تستعملها. ما في تتبّع، وما في إحصائيات استعمال عنك."
+          },
+          {
+            "h": "بصدق عن السحابة",
+            "p": "لما Pia تستعمل نموذج سحابي، مزوّد هالنموذج بيشوف اللي بينبعت لهنيك. ما بنخبّي هالشي. واللي بيضل محلي، بيضل محلي."
+          }
+        ],
+        "bullets": [
+          "ذاكرة مشفّرة ومحلية",
+          "صفر تيليمتري",
+          "النموذج السحابي بيشوف المرسل",
+          "ما في طرق بيانات مخبّاية"
+        ],
+        "cta": "اقرأ حماية البيانات"
+      },
+      "faq": {
+        "title": "أسئلة عن Pia: جواب قصير",
+        "description": "أكتر أسئلة عن Pia: مين هي، كيف بتتصل، قديش بتكلّف، قديش خاصة، ووين وصلت.",
+        "h1": "عندك أسئلة؟ هون الجواب.",
+        "lead": "قصير وبصدق، بلا حكي بيع.",
+        "sections": [
+          {
+            "h": "مين هي Pia؟",
+            "p": "سكرتيرة رقمية ألمانية، شخص، مو مساعد. المساعد بيستنى أوامر. Pia حدا."
+          },
+          {
+            "h": "كيف Pia بتتصل؟",
+            "p": "برقمك واشتراكك العادي، عن طريق سماعة بلوتوث على موبايلك."
+          },
+          {
+            "h": "المكالمات عليها زيادة؟",
+            "p": "المكالمات برقمك مو حاجز دفع. اشتراكك بيضل إلك."
+          },
+          {
+            "h": "قديش بتكلّف Pia؟",
+            "p": "Free بـ0 يورو، Pia بـ10 يورو شامل ضريبة القيمة المضافة، Plus بـ20 يورو شامل ضريبة القيمة المضافة، Private بـ30 يورو شامل ضريبة القيمة المضافة بالشهر. الشراء لسا مو مفتوح: ما في دفع بعد، وما بينعرض شي للشراء وهو مو قابل للشراء. المكالمات بخطك الخاص مجانية بكل خطة."
+          },
+          {
+            "h": "قديش Pia خاصة؟",
+            "p": "ذاكرتها مشفّرة ومحلية، وصفر تيليمتري. وبصدق: اللي بينبعت لنموذج سحابي، مزوّده بيشوفه."
+          },
+          {
+            "h": "Pia خلصت؟",
+            "p": "لا. لسّا قيد التطوير، وأول مكالمة حقيقية لسّا ما تثبّتت. بنقول هالشي ع المكشوف."
+          }
+        ],
+        "bullets": [
+          "شخص، مو مساعد",
+          "مكالمات برقمك",
+          "Free بـ0€",
+          "لسّا قيد التطوير"
+        ],
+        "cta": "شوف الخطط"
+      },
+      "impressum": {
+        "title": "بيانات الناشر: Pia",
+        "description": "بيانات ناشر موقع Pia: Alaa Alali، Cham، ألمانيا. التواصل على الاستفسار.",
+        "h1": "بيانات الناشر",
+        "lead": "المسؤول عن هالموقع هو Alaa Alali، Cham، ألمانيا. التواصل على الاستفسار.",
+        "sections": [
+          {
+            "h": "المسؤول",
+            "p": "Alaa Alali، Cham، ألمانيا. التواصل على الاستفسار."
+          },
+          {
+            "h": "الحقوق",
+            "p": "كل حقوق Pia وهالموقع لـ Alaa Alali."
+          }
+        ],
+        "bullets": [
+          "Alaa Alali",
+          "Cham، ألمانيا",
+          "التواصل على الاستفسار",
+          "الحقوق: Alaa Alali"
+        ],
+        "cta": "رجوع للبداية"
+      },
+      "datenschutz": {
+        "title": "حماية البيانات: هالموقع",
+        "description": "هالموقع ثابت: ما في كوكيز، صفر طلبات خارجية، وlocalStorage بس للغتك. مستضاف على surge.sh.",
+        "h1": "حماية البيانات، بلا حروف صغيرة.",
+        "lead": "هالموقع ثابت. ما بيحط كوكيز وما بيحمّل شي من برا.",
+        "sections": [
+          {
+            "h": "ما في كوكيز، ما في طلبات خارجية",
+            "p": "الموقع بيعمل صفر طلبات لخدمات خارجية. ما في خطوط من سيرفرات غريبة، ما في تتبّع، ما في إعلانات."
+          },
+          {
+            "h": "localStorage بس للغة",
+            "p": "بس لغتك اللي اخترتها بتنحفظ بـlocalStorage تبع متصفحك مشان الموقع يتذكّرها. أكتر من هيك لا."
+          },
+          {
+            "h": "الاستضافة",
+            "p": "الموقع مستضاف على surge.sh."
+          }
+        ],
+        "bullets": [
+          "موقع ثابت",
+          "ما في كوكيز",
+          "صفر طلبات خارجية",
+          "localStorage بس للغة",
+          "الاستضافة: surge.sh"
+        ],
+        "cta": "رجوع للبداية"
+      },
+      "game": {
+        "title": "العب مع Pia: لاقي الأزواج",
+        "description": "لعبة ذاكرة صغيرة مع Pia: قلّب الكروت ولاقي الحروف المتشابهة. بلا تسجيل.",
+        "h1": "العب جولة مع Pia.",
+        "lead": "قلّب الكروت ولاقي الأزواج. Pia بتعدّ حركاتك.",
+        "sections": [
+          {
+            "h": "كيف بتنلعب",
+            "p": "16 كرت، 8 أزواج. قلّب كرتين: الحروف المتشابهة بتضل مفتوحة، والمختلفة بترجع بتتسكّر."
+          },
+          {
+            "h": "ليش حروف",
+            "p": "كل صفحة هون إلها خط عربي خاص فيها. باللعبة بتشوفه عالكروت."
+          },
+          {
+            "h": "بلّش دغري",
+            "p": "ما في تسجيل، ما في حساب. اخلط وبلّش."
+          }
+        ],
+        "bullets": [
+          "الذاكرة: لاقي الأزواج",
+          "حروف، مو رموز",
+          "ما بدها تسجيل"
+        ],
+        "cta": "بلّش اللعبة"
+      }
+    }
+  }
+}

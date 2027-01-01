@@ -1,0 +1,3 @@
+version=0.7.2
+url=https://pia-digital-person.surge.sh/assets/pia-0.7.2.apk
+sha256=d3f29b294ab9d3efa000e02430fd2e51604074c07bde5be59037bd8990af5b3b

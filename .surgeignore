@@ -2,3 +2,8 @@ tools
 content
 assets/README.md
 assets/fonts/FONTS.md
+assets/pia/anim-*.webp
+assets/pia/*.mp4
+assets/pia/*.webm
+assets/pia/*.py
+assets/pia/*.md

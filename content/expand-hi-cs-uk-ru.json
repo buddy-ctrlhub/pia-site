@@ -1,0 +1,1242 @@
+{
+  "hi": {
+    "everything": {
+      "title": "Pia सब कुछ करती है | Pia",
+      "description": "चैट, आवाज़, याददाश्त, पृष्ठभूमि का काम, कनेक्टर, फ़ाइलें, लक्ष्य, विचार, रिमाइंडर, खोज, लेखन और अनुवाद। Pia खुद फ़ोन भी करती है।",
+      "h1": "Pia वह सब करती है जो एक इंसान सहायक करता है",
+      "lead": "स्पष्ट बात: Pia आपकी डिजिटल सेक्रेटरी है। वह चैट करती है, बोलती है, याद रखती है, पृष्ठभूमि में काम करती है, आपके कनेक्शन इस्तेमाल करती है, फ़ाइलें और लक्ष्य संभालती है, और खुद फ़ोन भी करती है। चैट से लेकर सुबह की रिपोर्ट तक, एक ही साथी।",
+      "sections": [
+        {
+          "h": "चैट और आवाज़",
+          "p": "Pia से लिखकर या बोलकर बात करें। वह संदर्भ समझती है, सवाल पूछती है जब कुछ अस्पष्ट हो, और जवाब छोटे या विस्तृत रखती है, जैसा आप चाहें।"
+        },
+        {
+          "h": "याददाश्त जो आपकी है",
+          "p": "Pia आपकी पसंद, लोग और चल रहे काम याद रखती है ताकि आपको हर बार दोहराना न पड़े। याददाश्त एन्क्रिप्टेड रहती है और आप उसे देख, सुधार और मिटा सकते हैं।"
+        },
+        {
+          "h": "पृष्ठभूमि का काम और सुबह की रिपोर्ट",
+          "p": "Pia पृष्ठभूमि में खोज, तुलना और तैयारी करती रहती है। सुबह आपको एक साफ़ रिपोर्ट मिलती है: क्या हुआ, क्या बाकी है, और आज किस पर ध्यान देना है।"
+        },
+        {
+          "h": "कनेक्टर आपकी मंज़ूरी से",
+          "p": "ईमेल, कैलेंडर, फ़ाइलें और अन्य सेवाएँ केवल आपकी मंज़ूरी से जुड़ती हैं। हर संवेदनशील कदम से पहले Pia पूछती है, और आप किसी भी समय पहुँच बंद कर सकते हैं।"
+        },
+        {
+          "h": "फ़ाइलें, लक्ष्य और विचार",
+          "p": "दस्तावेज़ बनाना, व्यवस्थित करना और सारांश निकालना Pia के रोज़ के काम हैं। वह आपके लक्ष्यों की प्रगति रखती है और विचारों को सहेजकर बाद में काम की योजना में बदलती है।"
+        },
+        {
+          "h": "रिमाइंडर, खोज और शोध",
+          "p": "समय पर रिमाइंडर, वेब खोज और स्रोतों के साथ जवाब। Pia अनुमान नहीं लगाती: जहाँ जानकारी अधूरी हो, वह साफ़ बताती है कि क्या पुष्टि बाकी है।"
+        },
+        {
+          "h": "लेखन, अनुवाद और फ़ोन कॉल",
+          "p": "औपचारिक पत्र, ईमेल और अनुवाद कई भाषाओं में। और सबसे बड़ी बात: Pia खुद फ़ोन करती है, बात करती है और परिणाम आपको बताती है। असली हार्डवेयर पर कॉल अभी प्रमाणन के चरण में है, इसलिए हम इसे तैयार कहकर नहीं बेचते।"
+        },
+        {
+          "h": "वैकल्पिक डिवाइस नियंत्रण",
+          "p": "केवल यदि आप चाहें तो Pia आपके फ़ोन को चला सकती है और इंस्टॉल संवाद सहित तत्वों को छू सकती है। यह वैकल्पिक है और डिफ़ॉल्ट रूप से बंद है: इसके बिना भी Pia पूरी है। हर संवेदनशील कदम के लिए आपकी स्पष्ट सहमति और आधिकारिक सिस्टम अनुमतियाँ चाहिए। कुछ भी छिपा नहीं चलता, कोई सुरक्षा नहीं तोड़ी जाती।"
+        }
+      ],
+      "bullets": [
+        "चैट और आवाज़, एक ही बातचीत में",
+        "एन्क्रिप्टेड याददाश्त, आपके नियंत्रण में",
+        "पृष्ठभूमि का काम और सुबह की रिपोर्ट",
+        "कनेक्टर केवल आपकी मंज़ूरी से",
+        "लेखन और अनुवाद, साथ में खुद की फ़ोन कॉल"
+      ],
+      "cta": "Pia से शुरुआत करें"
+    },
+    "docs": {
+      "title": "दस्तावेज़ केंद्र | Pia",
+      "description": "Pia के सभी गाइड एक जगह: शुरुआत, लाइन सेटअप, प्लेटफ़ॉर्म, कनेक्टर, प्लान और गोपनीयता।",
+      "h1": "दस्तावेज़ केंद्र",
+      "lead": "हर गाइड छोटा, स्पष्ट और कदम दर कदम है। जहाँ कोई सुविधा अभी प्रमाणन में है, वहाँ यह साफ़ लिखा है।",
+      "sections": [
+        {
+          "h": "शुरुआत के गाइड",
+          "p": "पहली बार Pia खोलने से लेकर पहली बातचीत और पहला रिमाइंडर तक, हर कदम तस्वीरों और छोटे उदाहरणों के साथ समझाया गया है।"
+        },
+        {
+          "h": "लाइन और कॉल गाइड",
+          "p": "अपनी लाइन जोड़ना, ब्लूटूथ हेडसेट तरीका, अतिरिक्त फ़ोन को गेटवे बनाना और वैकल्पिक SIP सेटअप, सब अलग अलग गाइड में।"
+        },
+        {
+          "h": "प्लेटफ़ॉर्म गाइड",
+          "p": "Android, Windows, Linux, CLI और Pia Home के लिए स्थापना और अपडेट के निर्देश, हर प्लेटफ़ॉर्म की सीमाओं सहित।"
+        },
+        {
+          "h": "कनेक्टर गाइड",
+          "p": "हर कनेक्टर क्या पढ़ सकता है, क्या लिख सकता है और मंज़ूरी कैसे दी या वापस ली जाती है, यह पहले से स्पष्ट है।"
+        },
+        {
+          "h": "गोपनीयता और सुरक्षा",
+          "p": "याददाश्त कहाँ रहती है, एन्क्रिप्शन कैसे काम करता है और डेटा हटाने का तरीका, सरल भाषा में लिखा है।"
+        },
+        {
+          "h": "समस्या समाधान",
+          "p": "कॉल न लगना, आवाज़ न आना या सिंक रुकना जैसी आम समस्याओं के कारण और हल क्रम से दिए गए हैं।"
+        },
+        {
+          "h": "परिवर्तन लॉग",
+          "p": "हर अपडेट में क्या बदला, क्या नया आया और क्या अभी प्रयोग में है, यह तारीख के साथ दर्ज होता है।"
+        }
+      ],
+      "bullets": [
+        "हर गाइड कदम दर कदम",
+        "सीमाएँ पहले से स्पष्ट",
+        "कनेक्टर अनुमतियाँ साफ़ शब्दों में",
+        "समस्या समाधान एक जगह",
+        "परिवर्तन लॉग तारीख के साथ"
+      ],
+      "cta": "गाइड पढ़ना शुरू करें"
+    },
+    "quickstart": {
+      "title": "त्वरित शुरुआत | Pia",
+      "description": "कुछ मिनटों में Pia तैयार: ऐप खोलें, भाषा चुनें, पहला काम दें और चाहें तो अपनी लाइन जोड़ें।",
+      "h1": "त्वरित शुरुआत",
+      "lead": "कोई लंबा सेटअप नहीं। पहले Pia से बात करें, फिर धीरे धीरे सुविधाएँ जोड़ें, अपनी गति से।",
+      "sections": [
+        {
+          "h": "पहला कदम: ऐप खोलें",
+          "p": "Android पर Pia खोलें और अपनी भाषा चुनें। खाता बनाना सरल है और आप बिना कनेक्टर जोड़े भी शुरू कर सकते हैं।"
+        },
+        {
+          "h": "दूसरा कदम: पहला काम दें",
+          "p": "कोई असली छोटा काम दें, जैसे कल का रिमाइंडर या किसी पत्र का मसौदा। Pia परिणाम दिखाती है और पूछती है कि आगे क्या करना है।"
+        },
+        {
+          "h": "तीसरा कदम: याददाश्त तय करें",
+          "p": "बताएँ कि Pia क्या याद रखे और क्या नहीं। आप किसी भी समय याददाश्त देख सकते हैं और एक एक करके मिटा सकते हैं।"
+        },
+        {
+          "h": "चौथा कदम: कनेक्टर जोड़ें",
+          "p": "ईमेल या कैलेंडर तभी जोड़ें जब ज़रूरत हो। हर कनेक्टर के लिए अलग मंज़ूरी मिलती है और पहुँच सीमित रहती है।"
+        },
+        {
+          "h": "पाँचवाँ कदम: सुबह की रिपोर्ट",
+          "p": "चुनें कि रिपोर्ट कब आए और उसमें क्या हो: आज के काम, बाकी जवाब और पृष्ठभूमि काम का सारांश।"
+        },
+        {
+          "h": "छठा कदम: लाइन जोड़ें",
+          "p": "चाहें तो अपनी सामान्य लाइन जोड़ें ताकि Pia आपके नंबर से कॉल कर सके। असली हार्डवेयर पर कॉल अभी प्रमाणन में है, इसलिए यह कदम वैकल्पिक और स्पष्ट रूप से चिह्नित है।"
+        },
+        {
+          "h": "सातवाँ कदम: पहला परीक्षण",
+          "p": "एक छोटा परीक्षण काम चलाएँ और रिपोर्ट देखें। सब ठीक हो तो Pia रोज़ के काम के लिए तैयार है।"
+        }
+      ],
+      "bullets": [
+        "बिना कनेक्टर के भी शुरुआत संभव",
+        "पहला काम कुछ ही मिनटों में",
+        "याददाश्त आपके नियंत्रण में",
+        "लाइन जोड़ना वैकल्पिक",
+        "हर कदम पर स्पष्ट स्थिति"
+      ],
+      "cta": "अभी शुरुआत करें"
+    },
+    "line": {
+      "title": "लाइन सेटअप | Pia",
+      "description": "अपनी सामान्य लाइन से Pia की कॉल: ब्लूटूथ हेडसेट तरीका, अतिरिक्त फ़ोन गेटवे और वैकल्पिक SIP।",
+      "h1": "अपनी लाइन सेट करें",
+      "lead": "Pia आपके अपने नंबर से कॉल करती है, आपके सामान्य सब्सक्रिप्शन पर। कोई अलग कॉलिंग सेवा ज़रूरी नहीं।",
+      "sections": [
+        {
+          "h": "अपना नंबर, अपना सब्सक्रिप्शन",
+          "p": "कॉल आपके नंबर से जाती है ताकि सामने वाला आपको पहचान सके। क्लाउड कॉल मिनट ही प्लान से सीमित होते हैं, अपनी लाइन की कॉल नहीं।"
+        },
+        {
+          "h": "ब्लूटूथ हेडसेट तरीका",
+          "p": "Pia ब्लूटूथ हेडसेट की तरह जुड़ती है और फ़ोन की कॉल में आवाज़ देती व सुनती है। यह तरीका सामान्य फ़ोन पर काम करने के लिए बनाया गया है।"
+        },
+        {
+          "h": "अतिरिक्त फ़ोन गेटवे",
+          "p": "घर पर रखा अतिरिक्त फ़ोन गेटवे बन सकता है। Pia उसे निर्देश देती है, वह कॉल लगाता है, और परिणाम आपको मिलता है।"
+        },
+        {
+          "h": "वैकल्पिक SIP",
+          "p": "जिनके पास SIP खाता है, वे उसे जोड़ सकते हैं। यह विकल्प है, शर्त नहीं, और सेटअप गाइड में कदम दर कदम दिया है।"
+        },
+        {
+          "h": "कॉल से पहले मंज़ूरी",
+          "p": "Pia किसे, क्यों और क्या कहेगी, यह कॉल से पहले आपको दिखता है। आप बदल सकते हैं, रोक सकते हैं या खुद बात कर सकते हैं।"
+        },
+        {
+          "h": "कॉल के बाद रिपोर्ट",
+          "p": "कॉल के बाद सारांश मिलता है: किससे बात हुई, क्या तय हुआ और अगला कदम क्या है। रिकॉर्डिंग केवल आपकी सहमति से होती है।"
+        },
+        {
+          "h": "ईमानदार स्थिति",
+          "p": "असली हार्डवेयर पर कॉल अभी प्रमाणन के चरण में है। जब तक परीक्षण पूरे नहीं होते, हम इसे हर फ़ोन पर तैयार नहीं कहते।"
+        }
+      ],
+      "bullets": [
+        "कॉल आपके अपने नंबर से",
+        "ब्लूटूथ हेडसेट तरीका",
+        "अतिरिक्त फ़ोन गेटवे विकल्प",
+        "SIP केवल वैकल्पिक",
+        "कॉल से पहले आपकी मंज़ूरी"
+      ],
+      "cta": "लाइन गाइड देखें"
+    },
+    "platforms": {
+      "title": "प्लेटफ़ॉर्म | Pia",
+      "description": "Android पहले, फिर Windows, Linux, CLI और Pia Home। हर जगह एक ही Pia, एक ही याददाश्त।",
+      "h1": "Pia हर जगह, Android पहले",
+      "lead": "मोबाइल संस्करण प्राथमिकता है क्योंकि Pia आपकी जेब में रहती है। बाकी प्लेटफ़ॉर्म उसी याददाश्त के साथ जुड़ते हैं।",
+      "sections": [
+        {
+          "h": "Android पहले",
+          "p": "Android पर Pia दोस्त की तरह फ़ोन में रहती है: चैट, आवाज़, रिमाइंडर, फ़ाइलें और पृष्ठभूमि काम। कॉल का हार्डवेयर प्रमाणन चल रहा है।"
+        },
+        {
+          "h": "Windows",
+          "p": "बड़ी स्क्रीन पर दस्तावेज़, लंबा लेखन और फ़ाइल प्रबंधन आसान होता है। बातचीत और याददाश्त फ़ोन के साथ सिंक रहती है।"
+        },
+        {
+          "h": "Linux",
+          "p": "Linux पर Pia हल्की और तेज़ चलती है, स्थानीय काम और निजता पसंद करने वालों के लिए उपयुक्त।"
+        },
+        {
+          "h": "CLI",
+          "p": "कमांड लाइन से Pia को स्क्रिप्ट और स्वचालन में जोड़ें। हर कमांड का परिणाम स्पष्ट और जाँच योग्य होता है।"
+        },
+        {
+          "h": "Pia Home",
+          "p": "घर के लिए समर्पित डिवाइस: हमेशा उपलब्ध, परिवार के साझा काम और अतिरिक्त फ़ोन गेटवे के साथ।"
+        },
+        {
+          "h": "एक याददाश्त, सब जगह",
+          "p": "जहाँ से भी बात करें, Pia संदर्भ याद रखती है। सिंक एन्क्रिप्टेड होता है और आप तय करते हैं कि क्या साझा हो।"
+        },
+        {
+          "h": "अपडेट और सीमाएँ",
+          "p": "हर प्लेटफ़ॉर्म की सीमाएँ दस्तावेज़ में स्पष्ट हैं। जो सुविधा किसी प्लेटफ़ॉर्म पर नहीं है, वह वहाँ दिखाई भी नहीं देती।"
+        }
+      ],
+      "bullets": [
+        "Android प्राथमिकता",
+        "Windows और Linux संस्करण",
+        "CLI स्वचालन के लिए",
+        "Pia Home घर के लिए",
+        "एक एन्क्रिप्टेड याददाश्त"
+      ],
+      "cta": "अपना प्लेटफ़ॉर्म चुनें"
+    },
+    "append": {
+      "calls": [
+        {
+          "h": "क्लीनिक में अपॉइंटमेंट",
+          "p": "Pia क्लीनिक को कॉल करके समय पूछती है, आपके कैलेंडर से मिलाती है और पुष्टि आपको भेजती है। समय न मिले तो विकल्प लाकर देती है।"
+        },
+        {
+          "h": "दुकान से पूछताछ",
+          "p": "किसी सामान की उपलब्धता या मरम्मत की स्थिति पूछने के लिए Pia दुकान को कॉल करती है और जवाब सारांश में देती है।"
+        },
+        {
+          "h": "सरकारी कार्यालय",
+          "p": "कार्यालय के समय, ज़रूरी दस्तावेज़ और अपॉइंटमेंट की जानकारी Pia कॉल करके लाती है, ताकि आप तैयार होकर जाएँ।"
+        },
+        {
+          "h": "याद दिलाना और पुष्टि",
+          "p": "तय समय से पहले Pia पुष्टि कॉल करती है और बदलाव हो तो तुरंत आपको बताती है। असली हार्डवेयर पर कॉल अभी प्रमाणन में है।"
+        }
+      ],
+      "faq": [
+        {
+          "h": "क्या Pia सच में खुद कॉल करती है?",
+          "p": "यही उसका मुख्य काम है और तरीका तैयार है, लेकिन असली हार्डवेयर पर प्रमाणन अभी चल रहा है। हम स्थिति हमेशा स्पष्ट बताते हैं।"
+        },
+        {
+          "h": "क्या मुझे अलग नंबर चाहिए?",
+          "p": "नहीं। Pia आपके अपने नंबर और सामान्य सब्सक्रिप्शन से कॉल करने के लिए बनाई गई है। SIP केवल वैकल्पिक है।"
+        },
+        {
+          "h": "क्या Pia मेरी मंज़ूरी बिना कुछ भेजती है?",
+          "p": "नहीं। कॉल, ईमेल और संवेदनशील कदमों से पहले Pia आपकी मंज़ूरी लेती है।"
+        },
+        {
+          "h": "मेरी याददाश्त कहाँ रहती है?",
+          "p": "याददाश्त एन्क्रिप्टेड रहती है, आप उसे देख और मिटा सकते हैं, और साझा करना आपके नियंत्रण में है।"
+        }
+      ],
+      "connectors": [
+        {
+          "h": "मंज़ूरी हर कनेक्टर के लिए अलग",
+          "p": "ईमेल जोड़ने की मंज़ूरी कैलेंडर की मंज़ूरी नहीं होती। हर सेवा के लिए अलग अनुमति और अलग सीमा है।"
+        },
+        {
+          "h": "पढ़ना और लिखना अलग",
+          "p": "आप केवल पढ़ने की अनुमति दे सकते हैं। भेजना या बदलना हो तो Pia फिर से पूछती है।"
+        },
+        {
+          "h": "किसी भी समय बंद करें",
+          "p": "कनेक्टर एक टैप में बंद होता है और Pia तुरंत उसका उपयोग रोक देती है।"
+        },
+        {
+          "h": "पारदर्शी लॉग",
+          "p": "किस कनेक्टर से क्या पढ़ा या भेजा गया, इसका लॉग आप देख सकते हैं।"
+        }
+      ],
+      "plans": [
+        {
+          "h": "वह आपसे कितना लेती है?",
+          "p": "Free सबूत देता है, Pia रोज़ का काम करती है, Plus लगभग सब कुछ संभालती है, Private वही अधिकतम गोपनीयता से करती है। हर प्लान में चैट, याददाश्त, पहल और एन्क्रिप्टेड बैकअप है।"
+        },
+        {
+          "h": "खरीद पर ईमानदारी",
+          "p": "कीमतें तय हैं, लेकिन खरीद अभी खुली नहीं है। Pia प्री-रिलीज़ (v0) है, कोई भुगतान प्रणाली और कोई खरीद बटन नहीं है।"
+        }
+      ],
+      "privacy": [
+        {
+          "h": "स्थानीय पहले",
+          "p": "जहाँ संभव हो, काम आपके डिवाइस पर होता है। क्लाउड तभी उपयोग होता है जब ज़रूरत हो और आप सहमत हों।"
+        },
+        {
+          "h": "एन्क्रिप्टेड याददाश्त",
+          "p": "याददाश्त एन्क्रिप्टेड रहती है और कुंजियाँ आपके नियंत्रण में रहती हैं।"
+        },
+        {
+          "h": "डेटा आपका है",
+          "p": "निर्यात और पूर्ण हटाना दोनों उपलब्ध हैं, बिना छिपी शर्तों के।"
+        },
+        {
+          "h": "कोई विज्ञापन प्रोफ़ाइल नहीं",
+          "p": "आपका डेटा विज्ञापन के लिए नहीं बेचा जाता और बातचीत विज्ञापन लक्ष्य बनाने में उपयोग नहीं होती।"
+        }
+      ]
+    }
+  },
+  "cs": {
+    "everything": {
+      "title": "Pia umí všechno | Pia",
+      "description": "Chat, hlas, paměť, práce na pozadí, konektory, soubory, cíle, nápady, připomínky, hledání, psaní a překlad. Pia také sama telefonuje.",
+      "h1": "Pia dělá všechno, co dělá lidský asistent",
+      "lead": "Jasně řečeno: Pia je vaše digitální sekretářka. Chatuje, mluví, pamatuje si, pracuje na pozadí, používá vaše propojení, spravuje soubory a cíle a navíc sama telefonuje. Od chatu po ranní zprávu, jeden společník.",
+      "sections": [
+        {
+          "h": "Chat a hlas",
+          "p": "Mluvte s Piou psaním i hlasem. Rozumí kontextu, zeptá se, když je něco nejasné, a odpovídá krátce nebo podrobně podle vás."
+        },
+        {
+          "h": "Paměť, která je vaše",
+          "p": "Pia si pamatuje vaše preference, lidi a rozpracované úkoly, abyste nic nemuseli opakovat. Paměť je šifrovaná a můžete ji prohlížet, opravovat i mazat."
+        },
+        {
+          "h": "Práce na pozadí a ranní zpráva",
+          "p": "Pia na pozadí hledá, porovnává a připravuje. Ráno dostanete přehlednou zprávu: co se stalo, co zbývá a na co se dnes soustředit."
+        },
+        {
+          "h": "Konektory jen s vaším souhlasem",
+          "p": "E-mail, kalendář, soubory a další služby se připojují jen s vaším schválením. Před každým citlivým krokem se Pia zeptá a přístup můžete kdykoli vypnout."
+        },
+        {
+          "h": "Soubory, cíle a nápady",
+          "p": "Tvorba dokumentů, třídění a shrnutí patří k denní práci. Pia sleduje pokrok vašich cílů a nápady ukládá, aby z nich později vznikl plán."
+        },
+        {
+          "h": "Připomínky, hledání a výzkum",
+          "p": "Včasné připomínky, hledání na webu a odpovědi se zdroji. Pia nehádá: kde informace chybí, řekne jasně, co ještě není ověřené."
+        },
+        {
+          "h": "Psaní, překlad a telefonáty",
+          "p": "Formální dopisy, e-maily a překlady do mnoha jazyků. A to hlavní: Pia sama telefonuje, domluví se a výsledek vám oznámí. Hovor na skutečném hardwaru je zatím ve fázi ověřování, proto ho neprodáváme jako hotový."
+        },
+        {
+          "h": "Volitelné ovládání zařízení",
+          "p": "Jen když chcete, Pia může ovládat váš telefon a klepat na prvky včetně instalačního dialogu. Je to volitelné a ve výchozím stavu vypnuté: bez něj je Pia úplná. Každý citlivý krok potřebuje váš viditelný souhlas a oficiální systémová oprávnění. Nic neběží skrytě, žádná ochrana se neobchází."
+        }
+      ],
+      "bullets": [
+        "Chat a hlas v jedné konverzaci",
+        "Šifrovaná paměť pod vaší kontrolou",
+        "Práce na pozadí a ranní zpráva",
+        "Konektory jen s vaším souhlasem",
+        "Psaní a překlad plus vlastní telefonáty"
+      ],
+      "cta": "Začít s Piou"
+    },
+    "docs": {
+      "title": "Centrum dokumentace | Pia",
+      "description": "Všechny návody k Pie na jednom místě: začátek, nastavení linky, platformy, konektory, plány a soukromí.",
+      "h1": "Centrum dokumentace",
+      "lead": "Každý návod je krátký, jasný a krok za krokem. Kde je funkce ještě ve fázi ověřování, je to tam jasně napsané.",
+      "sections": [
+        {
+          "h": "Návody pro začátek",
+          "p": "Od prvního otevření Pii po první konverzaci a první připomínku, každý krok s obrázky a krátkými příklady."
+        },
+        {
+          "h": "Návody k lince a hovorům",
+          "p": "Připojení vlastní linky, metoda Bluetooth sluchátek, náhradní telefon jako brána a volitelné nastavení SIP, vše v samostatných návodech."
+        },
+        {
+          "h": "Návody k platformám",
+          "p": "Instalace a aktualizace pro Android, Windows, Linux, CLI a Pia Home, včetně omezení každé platformy."
+        },
+        {
+          "h": "Návody ke konektorům",
+          "p": "Co každý konektor smí číst, co smí zapisovat a jak se souhlas uděluje nebo odebírá, je jasné předem."
+        },
+        {
+          "h": "Soukromí a bezpečnost",
+          "p": "Kde paměť žije, jak funguje šifrování a jak data smazat, napsané srozumitelným jazykem."
+        },
+        {
+          "h": "Řešení potíží",
+          "p": "Hovor se nespojí, chybí zvuk nebo se zastaví synchronizace: příčiny a řešení jsou seřazené krok za krokem."
+        },
+        {
+          "h": "Přehled změn",
+          "p": "Co se v každé aktualizaci změnilo, co je nového a co je zatím pokusné, je zapsané s datem."
+        }
+      ],
+      "bullets": [
+        "Každý návod krok za krokem",
+        "Omezení jasná předem",
+        "Oprávnění konektorů srozumitelně",
+        "Řešení potíží na jednom místě",
+        "Přehled změn s daty"
+      ],
+      "cta": "Začít číst návody"
+    },
+    "quickstart": {
+      "title": "Rychlý start | Pia",
+      "description": "Pia připravená za pár minut: otevřete aplikaci, vyberte jazyk, zadejte první úkol a chcete-li, připojte vlastní linku.",
+      "h1": "Rychlý start",
+      "lead": "Žádné dlouhé nastavování. Nejdřív si s Piou promluvte, pak funkce přidávejte postupně, vlastním tempem.",
+      "sections": [
+        {
+          "h": "Krok první: otevřete aplikaci",
+          "p": "Otevřete Piu na Androidu a vyberte jazyk. Účet se zakládá jednoduše a začít můžete i bez konektorů."
+        },
+        {
+          "h": "Krok druhý: zadejte první úkol",
+          "p": "Zadejte skutečný malý úkol, třeba připomínku na zítra nebo návrh dopisu. Pia ukáže výsledek a zeptá se, co dál."
+        },
+        {
+          "h": "Krok třetí: nastavte paměť",
+          "p": "Řekněte, co si má Pia pamatovat a co ne. Paměť můžete kdykoli prohlédnout a položky jednotlivě mazat."
+        },
+        {
+          "h": "Krok čtvrtý: připojte konektory",
+          "p": "E-mail nebo kalendář připojte, až když je potřebujete. Každý konektor má vlastní souhlas a omezený přístup."
+        },
+        {
+          "h": "Krok pátý: ranní zpráva",
+          "p": "Vyberte, kdy zpráva chodí a co obsahuje: dnešní úkoly, čekající odpovědi a shrnutí práce na pozadí."
+        },
+        {
+          "h": "Krok šestý: připojte linku",
+          "p": "Chcete-li, připojte vlastní běžnou linku, aby Pia volala z vašeho čísla. Hovor na skutečném hardwaru je zatím ve fázi ověřování, proto je tento krok volitelný a jasně označený."
+        },
+        {
+          "h": "Krok sedmý: první zkouška",
+          "p": "Spusťte malý zkušební úkol a prohlédněte zprávu. Když je vše v pořádku, Pia je připravená na denní práci."
+        }
+      ],
+      "bullets": [
+        "Začátek možný i bez konektorů",
+        "První úkol za pár minut",
+        "Paměť pod vaší kontrolou",
+        "Připojení linky je volitelné",
+        "Jasný stav v každém kroku"
+      ],
+      "cta": "Začít hned"
+    },
+    "line": {
+      "title": "Nastavení linky | Pia",
+      "description": "Hovory Pii z vaší běžné linky: metoda Bluetooth sluchátek, náhradní telefon jako brána a volitelné SIP.",
+      "h1": "Nastavte si vlastní linku",
+      "lead": "Pia volá z vašeho čísla na vašem běžném tarifu. Žádná zvláštní volací služba není potřeba.",
+      "sections": [
+        {
+          "h": "Vaše číslo, váš tarif",
+          "p": "Hovor odchází z vašeho čísla, aby vás druhá strana poznala. Plán omezuje jen minuty cloudových hovorů, ne hovory z vlastní linky."
+        },
+        {
+          "h": "Metoda Bluetooth sluchátek",
+          "p": "Pia se připojí jako Bluetooth sluchátka a v hovoru telefonu mluví i poslouchá. Metoda je navržená pro běžné telefony."
+        },
+        {
+          "h": "Náhradní telefon jako brána",
+          "p": "Telefon odložený doma může sloužit jako brána. Pia mu dá pokyny, on vytočí hovor a výsledek dostanete vy."
+        },
+        {
+          "h": "Volitelné SIP",
+          "p": "Kdo má SIP účet, může ho připojit. Je to možnost, ne podmínka, a návod ji popisuje krok za krokem."
+        },
+        {
+          "h": "Souhlas před hovorem",
+          "p": "Komu Pia zavolá, proč a co řekne, vidíte předem. Můžete to změnit, zastavit nebo mluvit sami."
+        },
+        {
+          "h": "Zpráva po hovoru",
+          "p": "Po hovoru přijde shrnutí: s kým se mluvilo, co se dohodlo a jaký je další krok. Nahrávání jen s vaším souhlasem."
+        },
+        {
+          "h": "Poctivý stav",
+          "p": "Hovor na skutečném hardwaru je zatím ve fázi ověřování. Dokud zkoušky neskončí, netvrdíme, že je hotový na každém telefonu."
+        }
+      ],
+      "bullets": [
+        "Hovory z vašeho čísla",
+        "Metoda Bluetooth sluchátek",
+        "Možnost náhradního telefonu",
+        "SIP jen volitelně",
+        "Váš souhlas před hovorem"
+      ],
+      "cta": "Zobrazit návod k lince"
+    },
+    "platforms": {
+      "title": "Platformy | Pia",
+      "description": "Android první, pak Windows, Linux, CLI a Pia Home. Všude stejná Pia a stejná paměť.",
+      "h1": "Pia všude, Android první",
+      "lead": "Mobilní verze má přednost, protože Pia žije ve vaší kapse. Ostatní platformy sdílejí stejnou paměť.",
+      "sections": [
+        {
+          "h": "Android první",
+          "p": "Na Androidu žije Pia v telefonu jako kamarádka: chat, hlas, připomínky, soubory a práce na pozadí. Ověřování hovorového hardwaru běží."
+        },
+        {
+          "h": "Windows",
+          "p": "Na velké obrazovce se lépe píšou dokumenty a spravují soubory. Konverzace i paměť se synchronizují s telefonem."
+        },
+        {
+          "h": "Linux",
+          "p": "Na Linuxu běží Pia lehce a rychle, vhodná pro místní práci a důraz na soukromí."
+        },
+        {
+          "h": "CLI",
+          "p": "Z příkazové řádky zapojíte Piu do skriptů a automatizace. Výsledek každého příkazu je jasný a ověřitelný."
+        },
+        {
+          "h": "Pia Home",
+          "p": "Zařízení pro domácnost: vždy po ruce, pro sdílené rodinné úkoly a s náhradním telefonem jako bránou."
+        },
+        {
+          "h": "Jedna paměť všude",
+          "p": "Odkudkoli mluvíte, Pia si drží kontext. Synchronizace je šifrovaná a vy rozhodujete, co se sdílí."
+        },
+        {
+          "h": "Aktualizace a omezení",
+          "p": "Omezení každé platformy jsou v dokumentaci jasná. Funkce, která na platformě není, se tam ani nezobrazuje."
+        }
+      ],
+      "bullets": [
+        "Android má přednost",
+        "Verze pro Windows a Linux",
+        "CLI pro automatizaci",
+        "Pia Home pro domácnost",
+        "Jedna šifrovaná paměť"
+      ],
+      "cta": "Vybrat platformu"
+    },
+    "append": {
+      "calls": [
+        {
+          "h": "Termín na klinice",
+          "p": "Pia zavolá na kliniku, zeptá se na volný termín, porovná ho s vaším kalendářem a potvrzení vám pošle. Když termín není, přinese možnosti."
+        },
+        {
+          "h": "Dotaz v obchodě",
+          "p": "Jestli je zboží skladem nebo jak je na tom oprava, Pia zavolá do obchodu a odpověď shrne."
+        },
+        {
+          "h": "Úřad",
+          "p": "Otevírací dobu, potřebné dokumenty a termín návštěvy Pia zjistí telefonicky, abyste šli připravení."
+        },
+        {
+          "h": "Potvrzení a připomenutí",
+          "p": "Před domluveným časem Pia zavolá pro potvrzení a změnu vám hned oznámí. Hovor na skutečném hardwaru je zatím ve fázi ověřování."
+        }
+      ],
+      "faq": [
+        {
+          "h": "Telefonuje Pia opravdu sama?",
+          "p": "To je její hlavní práce a metoda je připravená, ale ověřování na skutečném hardwaru ještě běží. Stav vždy říkáme jasně."
+        },
+        {
+          "h": "Potřebuji zvláštní číslo?",
+          "p": "Ne. Pia je navržená tak, aby volala z vašeho čísla a běžného tarifu. SIP je jen volitelné."
+        },
+        {
+          "h": "Pošle Pia něco bez mého souhlasu?",
+          "p": "Ne. Před hovory, e-maily a citlivými kroky si Pia vyžádá vaše schválení."
+        },
+        {
+          "h": "Kde žije moje paměť?",
+          "p": "Paměť je šifrovaná, můžete ji prohlížet a mazat a sdílení máte pod kontrolou."
+        }
+      ],
+      "connectors": [
+        {
+          "h": "Souhlas zvlášť pro každý konektor",
+          "p": "Souhlas s e-mailem není souhlas s kalendářem. Každá služba má vlastní povolení a vlastní hranice."
+        },
+        {
+          "h": "Čtení a zápis zvlášť",
+          "p": "Můžete povolit jen čtení. Když má Pia něco poslat nebo změnit, zeptá se znovu."
+        },
+        {
+          "h": "Vypnutí kdykoli",
+          "p": "Konektor se vypne jedním klepnutím a Pia ho okamžitě přestane používat."
+        },
+        {
+          "h": "Přehledný záznam",
+          "p": "Co se z kterého konektoru četlo nebo poslalo, si můžete prohlédnout v záznamu."
+        }
+      ],
+      "plans": [
+        {
+          "h": "Kolik toho z vás sejme?",
+          "p": "Free to dokáže, Pia dělá každodenní, Plus převezme skoro všechno, Private totéž s maximálním soukromím. V každém plánu chat, paměť, iniciativa a šifrovaná záloha."
+        },
+        {
+          "h": "Poctivě o nákupu",
+          "p": "Ceny jsou dané, ale nákup ještě není otevřený. Pia je předběžná verze (v0), není zpracování plateb ani tlačítko koupit."
+        }
+      ],
+      "privacy": [
+        {
+          "h": "Nejdřív místně",
+          "p": "Kde to jde, práce běží na vašem zařízení. Cloud se použije jen, když je potřeba a souhlasíte."
+        },
+        {
+          "h": "Šifrovaná paměť",
+          "p": "Paměť je šifrovaná a klíče máte pod kontrolou vy."
+        },
+        {
+          "h": "Data jsou vaše",
+          "p": "Export i úplné smazání jsou dostupné, bez skrytých podmínek."
+        },
+        {
+          "h": "Žádný reklamní profil",
+          "p": "Vaše data se neprodávají pro reklamu a konverzace neslouží k cílení reklamy."
+        }
+      ]
+    }
+  },
+  "uk": {
+    "everything": {
+      "title": "Pia вміє все | Pia",
+      "description": "Чат, голос, памʼять, фонова робота, конектори, файли, цілі, ідеї, нагадування, пошук, письмо і переклад. Pia також сама телефонує.",
+      "h1": "Pia робить усе, що робить помічник-людина",
+      "lead": "Чітко: Pia — ваша цифрова секретарка. Вона спілкується, говорить, пам’ятає, працює у фоні, користується вашими підключеннями, веде файли й цілі, а крім того сама телефонує. Від чату до ранкового звіту, одна супутниця.",
+      "sections": [
+        {
+          "h": "Чат і голос",
+          "p": "Спілкуйтеся з Pia текстом або голосом. Вона розуміє контекст, перепитує, коли щось неясно, і відповідає коротко або докладно, як вам зручно."
+        },
+        {
+          "h": "Памʼять, яка належить вам",
+          "p": "Pia памʼятає ваші вподобання, людей і поточні справи, щоб ви не повторювалися. Памʼять зашифрована, ви можете її переглядати, виправляти і видаляти."
+        },
+        {
+          "h": "Фонова робота і ранковий звіт",
+          "p": "Pia у фоні шукає, порівнює і готує матеріали. Вранці ви отримуєте зрозумілий звіт: що сталося, що лишилося і на чому зосередитися сьогодні."
+        },
+        {
+          "h": "Конектори лише з вашого дозволу",
+          "p": "Пошта, календар, файли та інші служби підключаються лише з вашого схвалення. Перед кожним чутливим кроком Pia запитує, а доступ можна вимкнути будь-коли."
+        },
+        {
+          "h": "Файли, цілі та ідеї",
+          "p": "Створення документів, впорядкування і підсумки є щоденною роботою. Pia відстежує прогрес ваших цілей, а ідеї зберігає, щоб згодом перетворити на план."
+        },
+        {
+          "h": "Нагадування, пошук і дослідження",
+          "p": "Вчасні нагадування, пошук у мережі і відповіді з джерелами. Pia не вгадує: де інформації бракує, вона чітко каже, що ще не підтверджено."
+        },
+        {
+          "h": "Письмо, переклад і дзвінки",
+          "p": "Офіційні листи, електронні повідомлення і переклади багатьма мовами. І головне: Pia сама телефонує, домовляється і повідомляє вам результат. Дзвінок на справжньому обладнанні ще на етапі перевірки, тому ми не продаємо його як готовий."
+        },
+        {
+          "h": "Необов'язкове керування пристроєм",
+          "p": "Лише якщо хочете, Pia може керувати вашим телефоном і натискати елементи, включно з діалогом встановлення. Це необов'язково і вимкнено за замовчуванням: без цього Pia повна. Кожен чутливий крок потребує вашої видимої згоди та офіційних системних дозволів. Нічого не працює приховано, жоден захист не обходиться."
+        }
+      ],
+      "bullets": [
+        "Чат і голос в одній розмові",
+        "Зашифрована памʼять під вашим контролем",
+        "Фонова робота і ранковий звіт",
+        "Конектори лише з вашого дозволу",
+        "Письмо і переклад плюс власні дзвінки"
+      ],
+      "cta": "Почати з Pia"
+    },
+    "docs": {
+      "title": "Центр документації | Pia",
+      "description": "Усі посібники Pia в одному місці: початок, налаштування лінії, платформи, конектори, плани і приватність.",
+      "h1": "Центр документації",
+      "lead": "Кожен посібник короткий, зрозумілий і покроковий. Де функція ще на етапі перевірки, це там чітко написано.",
+      "sections": [
+        {
+          "h": "Посібники для початку",
+          "p": "Від першого відкриття Pia до першої розмови і першого нагадування, кожен крок із зображеннями і короткими прикладами."
+        },
+        {
+          "h": "Посібники про лінію і дзвінки",
+          "p": "Підключення власної лінії, метод Bluetooth-гарнітури, запасний телефон як шлюз і необовʼязкове налаштування SIP, усе в окремих посібниках."
+        },
+        {
+          "h": "Посібники про платформи",
+          "p": "Встановлення і оновлення для Android, Windows, Linux, CLI і Pia Home, разом з обмеженнями кожної платформи."
+        },
+        {
+          "h": "Посібники про конектори",
+          "p": "Що кожен конектор може читати, що може записувати і як надається або відкликається дозвіл, зрозуміло заздалегідь."
+        },
+        {
+          "h": "Приватність і безпека",
+          "p": "Де зберігається памʼять, як працює шифрування і як видалити дані, написано простою мовою."
+        },
+        {
+          "h": "Вирішення проблем",
+          "p": "Дзвінок не зʼєднується, немає звуку або зупинилася синхронізація: причини і рішення подано по кроках."
+        },
+        {
+          "h": "Журнал змін",
+          "p": "Що змінилося в кожному оновленні, що нове і що ще експериментальне, записано з датою."
+        }
+      ],
+      "bullets": [
+        "Кожен посібник покроковий",
+        "Обмеження зрозумілі заздалегідь",
+        "Дозволи конекторів простою мовою",
+        "Вирішення проблем в одному місці",
+        "Журнал змін із датами"
+      ],
+      "cta": "Почати читати посібники"
+    },
+    "quickstart": {
+      "title": "Швидкий старт | Pia",
+      "description": "Pia готова за кілька хвилин: відкрийте застосунок, оберіть мову, дайте перше завдання і, якщо хочете, підключіть власну лінію.",
+      "h1": "Швидкий старт",
+      "lead": "Жодного довгого налаштування. Спочатку поговоріть із Pia, потім додавайте функції поступово, у власному темпі.",
+      "sections": [
+        {
+          "h": "Крок перший: відкрийте застосунок",
+          "p": "Відкрийте Pia на Android і оберіть мову. Обліковий запис створюється просто, почати можна і без конекторів."
+        },
+        {
+          "h": "Крок другий: дайте перше завдання",
+          "p": "Дайте справжнє мале завдання, наприклад нагадування на завтра або чернетку листа. Pia покаже результат і запитає, що далі."
+        },
+        {
+          "h": "Крок третій: налаштуйте памʼять",
+          "p": "Скажіть, що Pia має памʼятати, а що ні. Памʼять можна переглядати будь-коли і видаляти по пунктах."
+        },
+        {
+          "h": "Крок четвертий: підключіть конектори",
+          "p": "Пошту або календар підключайте, коли вони потрібні. Кожен конектор має окремий дозвіл і обмежений доступ."
+        },
+        {
+          "h": "Крок пʼятий: ранковий звіт",
+          "p": "Оберіть, коли звіт надходить і що містить: справи на сьогодні, очікувані відповіді і підсумок фонової роботи."
+        },
+        {
+          "h": "Крок шостий: підключіть лінію",
+          "p": "Якщо хочете, підключіть власну звичайну лінію, щоб Pia телефонувала з вашого номера. Дзвінок на справжньому обладнанні ще на етапі перевірки, тому цей крок необовʼязковий і чітко позначений."
+        },
+        {
+          "h": "Крок сьомий: перша перевірка",
+          "p": "Запустіть мале тестове завдання і перегляньте звіт. Якщо все гаразд, Pia готова до щоденної роботи."
+        }
+      ],
+      "bullets": [
+        "Початок можливий і без конекторів",
+        "Перше завдання за кілька хвилин",
+        "Памʼять під вашим контролем",
+        "Підключення лінії необовʼязкове",
+        "Чіткий стан на кожному кроці"
+      ],
+      "cta": "Почати зараз"
+    },
+    "line": {
+      "title": "Налаштування лінії | Pia",
+      "description": "Дзвінки Pia з вашої звичайної лінії: метод Bluetooth-гарнітури, запасний телефон як шлюз і необовʼязковий SIP.",
+      "h1": "Налаштуйте власну лінію",
+      "lead": "Pia телефонує з вашого номера на вашому звичайному тарифі. Окрема служба дзвінків не потрібна.",
+      "sections": [
+        {
+          "h": "Ваш номер, ваш тариф",
+          "p": "Дзвінок іде з вашого номера, щоб співрозмовник вас впізнав. План обмежує лише хвилини хмарних дзвінків, а не дзвінки з власної лінії."
+        },
+        {
+          "h": "Метод Bluetooth-гарнітури",
+          "p": "Pia підключається як Bluetooth-гарнітура і в дзвінку телефона говорить та слухає. Метод створено для звичайних телефонів."
+        },
+        {
+          "h": "Запасний телефон як шлюз",
+          "p": "Телефон, що лежить удома, може стати шлюзом. Pia дає йому вказівки, він набирає номер, а результат отримуєте ви."
+        },
+        {
+          "h": "Необовʼязковий SIP",
+          "p": "Хто має SIP-обліковий запис, може його підключити. Це можливість, а не умова, і посібник описує її покроково."
+        },
+        {
+          "h": "Дозвіл перед дзвінком",
+          "p": "Кому Pia зателефонує, навіщо і що скаже, ви бачите заздалегідь. Можна змінити, зупинити або поговорити самому."
+        },
+        {
+          "h": "Звіт після дзвінка",
+          "p": "Після дзвінка надходить підсумок: з ким говорили, що домовилися і який наступний крок. Запис лише з вашого дозволу."
+        },
+        {
+          "h": "Чесний стан",
+          "p": "Дзвінок на справжньому обладнанні ще на етапі перевірки. Поки випробування не завершено, ми не стверджуємо, що він готовий на кожному телефоні."
+        }
+      ],
+      "bullets": [
+        "Дзвінки з вашого номера",
+        "Метод Bluetooth-гарнітури",
+        "Можливість запасного телефона",
+        "SIP лише за бажанням",
+        "Ваш дозвіл перед дзвінком"
+      ],
+      "cta": "Переглянути посібник про лінію"
+    },
+    "platforms": {
+      "title": "Платформи | Pia",
+      "description": "Android перший, потім Windows, Linux, CLI і Pia Home. Скрізь та сама Pia і та сама памʼять.",
+      "h1": "Pia скрізь, Android перший",
+      "lead": "Мобільна версія у пріоритеті, бо Pia живе у вашій кишені. Інші платформи ділять ту саму памʼять.",
+      "sections": [
+        {
+          "h": "Android перший",
+          "p": "На Android Pia живе в телефоні як подруга: чат, голос, нагадування, файли і фонова робота. Перевірка обладнання для дзвінків триває."
+        },
+        {
+          "h": "Windows",
+          "p": "На великому екрані зручніше писати документи і керувати файлами. Розмова і памʼять синхронізуються з телефоном."
+        },
+        {
+          "h": "Linux",
+          "p": "На Linux Pia працює легко і швидко, підходить для локальної роботи і уваги до приватності."
+        },
+        {
+          "h": "CLI",
+          "p": "З командного рядка Pia вбудовується у скрипти й автоматизацію. Результат кожної команди чіткий і перевірюваний."
+        },
+        {
+          "h": "Pia Home",
+          "p": "Пристрій для дому: завжди поруч, для спільних родинних справ і з запасним телефоном як шлюзом."
+        },
+        {
+          "h": "Одна памʼять скрізь",
+          "p": "Звідки б ви не говорили, Pia тримає контекст. Синхронізація зашифрована, а що ділиться, вирішуєте ви."
+        },
+        {
+          "h": "Оновлення й обмеження",
+          "p": "Обмеження кожної платформи чітко вказані в документації. Функції, якої на платформі немає, там і не показують."
+        }
+      ],
+      "bullets": [
+        "Android у пріоритеті",
+        "Версії для Windows і Linux",
+        "CLI для автоматизації",
+        "Pia Home для дому",
+        "Одна зашифрована памʼять"
+      ],
+      "cta": "Обрати платформу"
+    },
+    "append": {
+      "calls": [
+        {
+          "h": "Запис у клініці",
+          "p": "Pia телефонує до клініки, запитує вільний час, звіряє з вашим календарем і надсилає вам підтвердження. Якщо часу немає, приносить варіанти."
+        },
+        {
+          "h": "Запит у крамниці",
+          "p": "Чи є товар у наявності або як просувається ремонт, Pia телефонує до крамниці і підсумовує відповідь."
+        },
+        {
+          "h": "Державна установа",
+          "p": "Години роботи, потрібні документи і час візиту Pia зʼясовує телефоном, щоб ви йшли підготовленими."
+        },
+        {
+          "h": "Підтвердження і нагадування",
+          "p": "Перед домовленим часом Pia телефонує для підтвердження і одразу повідомляє про зміну. Дзвінок на справжньому обладнанні ще на етапі перевірки."
+        }
+      ],
+      "faq": [
+        {
+          "h": "Чи справді Pia телефонує сама?",
+          "p": "Це її головна робота і метод готовий, але перевірка на справжньому обладнанні ще триває. Стан ми завжди кажемо чітко."
+        },
+        {
+          "h": "Чи потрібен мені окремий номер?",
+          "p": "Ні. Pia створена телефонувати з вашого номера і звичайного тарифу. SIP лише необовʼязковий."
+        },
+        {
+          "h": "Чи надішле Pia щось без мого дозволу?",
+          "p": "Ні. Перед дзвінками, листами і чутливими кроками Pia просить ваше схвалення."
+        },
+        {
+          "h": "Де зберігається моя памʼять?",
+          "p": "Памʼять зашифрована, ви можете її переглядати і видаляти, а спільний доступ під вашим контролем."
+        }
+      ],
+      "connectors": [
+        {
+          "h": "Дозвіл окремо для кожного конектора",
+          "p": "Дозвіл на пошту не є дозволом на календар. Кожна служба має окремий дозвіл і окремі межі."
+        },
+        {
+          "h": "Читання і запис окремо",
+          "p": "Можна дозволити лише читання. Коли Pia має щось надіслати або змінити, вона запитує знову."
+        },
+        {
+          "h": "Вимкнення будь-коли",
+          "p": "Конектор вимикається одним дотиком, і Pia одразу перестає ним користуватися."
+        },
+        {
+          "h": "Прозорий журнал",
+          "p": "Що з якого конектора читалося або надсилалося, можна переглянути в журналі."
+        }
+      ],
+      "plans": [
+        {
+          "h": "Скільки вона з вас знімає?",
+          "p": "Free доводить, Pia робить щоденне, Plus бере майже все, Private те саме з максимальною приватністю. У кожному плані чат, пам’ять, ініціатива і зашифрована копія."
+        },
+        {
+          "h": "Чесно про купівлю",
+          "p": "Ціни визначені, але купівля ще не відкрита. Pia — попередня версія (v0), обробки платежів і кнопки купівлі немає."
+        }
+      ],
+      "privacy": [
+        {
+          "h": "Спочатку локально",
+          "p": "Де можливо, робота відбувається на вашому пристрої. Хмара використовується лише, коли потрібно і ви згодні."
+        },
+        {
+          "h": "Зашифрована памʼять",
+          "p": "Памʼять зашифрована, а ключі під вашим контролем."
+        },
+        {
+          "h": "Дані належать вам",
+          "p": "Експорт і повне видалення доступні, без прихованих умов."
+        },
+        {
+          "h": "Жодного рекламного профілю",
+          "p": "Ваші дані не продаються для реклами, а розмови не служать для рекламного націлювання."
+        }
+      ]
+    }
+  },
+  "ru": {
+    "everything": {
+      "title": "Pia умеет всё | Pia",
+      "description": "Чат, голос, память, фоновая работа, коннекторы, файлы, цели, идеи, напоминания, поиск, письмо и перевод. Pia также сама звонит.",
+      "h1": "Pia делает всё, что делает помощник-человек",
+      "lead": "Чётко: Pia — ваш цифровой секретарь. Она общается, говорит, помнит, работает в фоне, использует ваши подключения, ведёт файлы и цели, а кроме того сама звонит. От чата до утреннего отчёта, одна спутница.",
+      "sections": [
+        {
+          "h": "Чат и голос",
+          "p": "Общайтесь с Pia текстом или голосом. Она понимает контекст, переспрашивает, когда что-то неясно, и отвечает кратко или подробно, как вам удобно."
+        },
+        {
+          "h": "Память, которая принадлежит вам",
+          "p": "Pia помнит ваши предпочтения, людей и текущие дела, чтобы вы не повторялись. Память зашифрована, вы можете её просматривать, исправлять и удалять."
+        },
+        {
+          "h": "Фоновая работа и утренний отчёт",
+          "p": "Pia в фоне ищет, сравнивает и готовит материалы. Утром вы получаете понятный отчёт: что произошло, что осталось и на чём сосредоточиться сегодня."
+        },
+        {
+          "h": "Коннекторы только с вашего разрешения",
+          "p": "Почта, календарь, файлы и другие службы подключаются только с вашего одобрения. Перед каждым чувствительным шагом Pia спрашивает, а доступ можно выключить в любой момент."
+        },
+        {
+          "h": "Файлы, цели и идеи",
+          "p": "Создание документов, наведение порядка и итоги являются ежедневной работой. Pia отслеживает прогресс ваших целей, а идеи сохраняет, чтобы позже превратить в план."
+        },
+        {
+          "h": "Напоминания, поиск и исследования",
+          "p": "Своевременные напоминания, поиск в сети и ответы с источниками. Pia не угадывает: где информации не хватает, она чётко говорит, что ещё не подтверждено."
+        },
+        {
+          "h": "Письмо, перевод и звонки",
+          "p": "Официальные письма, электронные сообщения и переводы на многие языки. И главное: Pia сама звонит, договаривается и сообщает вам результат. Звонок на настоящем оборудовании ещё на этапе проверки, поэтому мы не продаём его как готовый."
+        },
+        {
+          "h": "Необязательное управление устройством",
+          "p": "Только если вы хотите, Pia может управлять вашим телефоном и нажимать элементы, включая диалог установки. Это необязательно и выключено по умолчанию: без этого Pia полная. Каждый чувствительный шаг требует вашего видимого согласия и официальных системных разрешений. Ничего не работает скрыто, никакая защита не обходится."
+        }
+      ],
+      "bullets": [
+        "Чат и голос в одной беседе",
+        "Зашифрованная память под вашим контролем",
+        "Фоновая работа и утренний отчёт",
+        "Коннекторы только с вашего разрешения",
+        "Письмо и перевод плюс собственные звонки"
+      ],
+      "cta": "Начать с Pia"
+    },
+    "docs": {
+      "title": "Центр документации | Pia",
+      "description": "Все руководства Pia в одном месте: начало, настройка линии, платформы, коннекторы, планы и приватность.",
+      "h1": "Центр документации",
+      "lead": "Каждое руководство короткое, понятное и пошаговое. Где функция ещё на этапе проверки, это там чётко написано.",
+      "sections": [
+        {
+          "h": "Руководства для начала",
+          "p": "От первого открытия Pia до первой беседы и первого напоминания, каждый шаг с изображениями и короткими примерами."
+        },
+        {
+          "h": "Руководства о линии и звонках",
+          "p": "Подключение собственной линии, метод Bluetooth-гарнитуры, запасной телефон как шлюз и необязательная настройка SIP, всё в отдельных руководствах."
+        },
+        {
+          "h": "Руководства о платформах",
+          "p": "Установка и обновления для Android, Windows, Linux, CLI и Pia Home, вместе с ограничениями каждой платформы."
+        },
+        {
+          "h": "Руководства о коннекторах",
+          "p": "Что каждый коннектор может читать, что может записывать и как выдаётся или отзывается разрешение, понятно заранее."
+        },
+        {
+          "h": "Приватность и безопасность",
+          "p": "Где хранится память, как работает шифрование и как удалить данные, написано простым языком."
+        },
+        {
+          "h": "Решение проблем",
+          "p": "Звонок не соединяется, нет звука или остановилась синхронизация: причины и решения даны по шагам."
+        },
+        {
+          "h": "Журнал изменений",
+          "p": "Что изменилось в каждом обновлении, что нового и что ещё экспериментально, записано с датой."
+        }
+      ],
+      "bullets": [
+        "Каждое руководство пошаговое",
+        "Ограничения понятны заранее",
+        "Разрешения коннекторов простым языком",
+        "Решение проблем в одном месте",
+        "Журнал изменений с датами"
+      ],
+      "cta": "Начать читать руководства"
+    },
+    "quickstart": {
+      "title": "Быстрый старт | Pia",
+      "description": "Pia готова за несколько минут: откройте приложение, выберите язык, дайте первое задание и, если хотите, подключите собственную линию.",
+      "h1": "Быстрый старт",
+      "lead": "Никакой долгой настройки. Сначала поговорите с Pia, потом добавляйте функции постепенно, в собственном темпе.",
+      "sections": [
+        {
+          "h": "Шаг первый: откройте приложение",
+          "p": "Откройте Pia на Android и выберите язык. Учётная запись создаётся просто, начать можно и без коннекторов."
+        },
+        {
+          "h": "Шаг второй: дайте первое задание",
+          "p": "Дайте настоящее малое задание, например напоминание на завтра или черновик письма. Pia покажет результат и спросит, что дальше."
+        },
+        {
+          "h": "Шаг третий: настройте память",
+          "p": "Скажите, что Pia должна помнить, а что нет. Память можно просматривать в любой момент и удалять по пунктам."
+        },
+        {
+          "h": "Шаг четвёртый: подключите коннекторы",
+          "p": "Почту или календарь подключайте, когда они нужны. У каждого коннектора отдельное разрешение и ограниченный доступ."
+        },
+        {
+          "h": "Шаг пятый: утренний отчёт",
+          "p": "Выберите, когда отчёт приходит и что содержит: дела на сегодня, ожидаемые ответы и итог фоновой работы."
+        },
+        {
+          "h": "Шаг шестой: подключите линию",
+          "p": "Если хотите, подключите собственную обычную линию, чтобы Pia звонила с вашего номера. Звонок на настоящем оборудовании ещё на этапе проверки, поэтому этот шаг необязательный и чётко помечен."
+        },
+        {
+          "h": "Шаг седьмой: первая проверка",
+          "p": "Запустите малое тестовое задание и просмотрите отчёт. Если всё в порядке, Pia готова к ежедневной работе."
+        }
+      ],
+      "bullets": [
+        "Начало возможно и без коннекторов",
+        "Первое задание за несколько минут",
+        "Память под вашим контролем",
+        "Подключение линии необязательно",
+        "Чёткий статус на каждом шаге"
+      ],
+      "cta": "Начать сейчас"
+    },
+    "line": {
+      "title": "Настройка линии | Pia",
+      "description": "Звонки Pia с вашей обычной линии: метод Bluetooth-гарнитуры, запасной телефон как шлюз и необязательный SIP.",
+      "h1": "Настройте собственную линию",
+      "lead": "Pia звонит с вашего номера на вашем обычном тарифе. Отдельная служба звонков не нужна.",
+      "sections": [
+        {
+          "h": "Ваш номер, ваш тариф",
+          "p": "Звонок идёт с вашего номера, чтобы собеседник вас узнал. План ограничивает только минуты облачных звонков, а не звонки с собственной линии."
+        },
+        {
+          "h": "Метод Bluetooth-гарнитуры",
+          "p": "Pia подключается как Bluetooth-гарнитура и в звонке телефона говорит и слушает. Метод создан для обычных телефонов."
+        },
+        {
+          "h": "Запасной телефон как шлюз",
+          "p": "Телефон, лежащий дома, может стать шлюзом. Pia даёт ему указания, он набирает номер, а результат получаете вы."
+        },
+        {
+          "h": "Необязательный SIP",
+          "p": "У кого есть SIP-учётная запись, тот может её подключить. Это возможность, а не условие, и руководство описывает её по шагам."
+        },
+        {
+          "h": "Разрешение перед звонком",
+          "p": "Кому Pia позвонит, зачем и что скажет, вы видите заранее. Можно изменить, остановить или поговорить самому."
+        },
+        {
+          "h": "Отчёт после звонка",
+          "p": "После звонка приходит итог: с кем говорили, о чём договорились и какой следующий шаг. Запись только с вашего разрешения."
+        },
+        {
+          "h": "Честный статус",
+          "p": "Звонок на настоящем оборудовании ещё на этапе проверки. Пока испытания не завершены, мы не утверждаем, что он готов на каждом телефоне."
+        }
+      ],
+      "bullets": [
+        "Звонки с вашего номера",
+        "Метод Bluetooth-гарнитуры",
+        "Возможность запасного телефона",
+        "SIP только по желанию",
+        "Ваше разрешение перед звонком"
+      ],
+      "cta": "Посмотреть руководство о линии"
+    },
+    "platforms": {
+      "title": "Платформы | Pia",
+      "description": "Android первый, потом Windows, Linux, CLI и Pia Home. Везде та же Pia и та же память.",
+      "h1": "Pia везде, Android первый",
+      "lead": "Мобильная версия в приоритете, потому что Pia живёт в вашем кармане. Другие платформы делят ту же память.",
+      "sections": [
+        {
+          "h": "Android первый",
+          "p": "На Android Pia живёт в телефоне как подруга: чат, голос, напоминания, файлы и фоновая работа. Проверка оборудования для звонков идёт."
+        },
+        {
+          "h": "Windows",
+          "p": "На большом экране удобнее писать документы и управлять файлами. Беседа и память синхронизируются с телефоном."
+        },
+        {
+          "h": "Linux",
+          "p": "На Linux Pia работает легко и быстро, подходит для локальной работы и внимания к приватности."
+        },
+        {
+          "h": "CLI",
+          "p": "Из командной строки Pia встраивается в скрипты и автоматизацию. Результат каждой команды чёткий и проверяемый."
+        },
+        {
+          "h": "Pia Home",
+          "p": "Устройство для дома: всегда рядом, для общих семейных дел и с запасным телефоном как шлюзом."
+        },
+        {
+          "h": "Одна память везде",
+          "p": "Откуда бы вы ни говорили, Pia держит контекст. Синхронизация зашифрована, а что делится, решаете вы."
+        },
+        {
+          "h": "Обновления и ограничения",
+          "p": "Ограничения каждой платформы чётко указаны в документации. Функцию, которой на платформе нет, там и не показывают."
+        }
+      ],
+      "bullets": [
+        "Android в приоритете",
+        "Версии для Windows и Linux",
+        "CLI для автоматизации",
+        "Pia Home для дома",
+        "Одна зашифрованная память"
+      ],
+      "cta": "Выбрать платформу"
+    },
+    "append": {
+      "calls": [
+        {
+          "h": "Запись в клинике",
+          "p": "Pia звонит в клинику, спрашивает свободное время, сверяет с вашим календарём и присылает вам подтверждение. Если времени нет, приносит варианты."
+        },
+        {
+          "h": "Запрос в магазине",
+          "p": "Есть ли товар в наличии или как идёт ремонт, Pia звонит в магазин и подводит итог ответа."
+        },
+        {
+          "h": "Государственное учреждение",
+          "p": "Часы работы, нужные документы и время визита Pia выясняет по телефону, чтобы вы шли подготовленными."
+        },
+        {
+          "h": "Подтверждение и напоминание",
+          "p": "Перед договорённым временем Pia звонит для подтверждения и сразу сообщает об изменении. Звонок на настоящем оборудовании ещё на этапе проверки."
+        }
+      ],
+      "faq": [
+        {
+          "h": "Правда ли Pia звонит сама?",
+          "p": "Это её главная работа и метод готов, но проверка на настоящем оборудовании ещё идёт. Статус мы всегда говорим чётко."
+        },
+        {
+          "h": "Нужен ли мне отдельный номер?",
+          "p": "Нет. Pia создана звонить с вашего номера и обычного тарифа. SIP только необязательный."
+        },
+        {
+          "h": "Отправит ли Pia что-то без моего разрешения?",
+          "p": "Нет. Перед звонками, письмами и чувствительными шагами Pia просит ваше одобрение."
+        },
+        {
+          "h": "Где хранится моя память?",
+          "p": "Память зашифрована, вы можете её просматривать и удалять, а общий доступ под вашим контролем."
+        }
+      ],
+      "connectors": [
+        {
+          "h": "Разрешение отдельно для каждого коннектора",
+          "p": "Разрешение на почту не является разрешением на календарь. У каждой службы отдельное разрешение и отдельные границы."
+        },
+        {
+          "h": "Чтение и запись отдельно",
+          "p": "Можно разрешить только чтение. Когда Pia должна что-то отправить или изменить, она спрашивает снова."
+        },
+        {
+          "h": "Выключение в любой момент",
+          "p": "Коннектор выключается одним касанием, и Pia сразу перестаёт им пользоваться."
+        },
+        {
+          "h": "Прозрачный журнал",
+          "p": "Что с какого коннектора читалось или отправлялось, можно посмотреть в журнале."
+        }
+      ],
+      "plans": [
+        {
+          "h": "Сколько она с вас снимает?",
+          "p": "Free доказывает, Pia делает повседневное, Plus берёт почти всё, Private то же с максимальной приватностью. В каждом плане чат, память, инициатива и зашифрованная копия."
+        },
+        {
+          "h": "Честно о покупке",
+          "p": "Цены определены, но покупка ещё не открыта. Pia — предварительная версия (v0), обработки платежей и кнопки покупки нет."
+        }
+      ],
+      "privacy": [
+        {
+          "h": "Сначала локально",
+          "p": "Где возможно, работа происходит на вашем устройстве. Облако используется только, когда нужно и вы согласны."
+        },
+        {
+          "h": "Зашифрованная память",
+          "p": "Память зашифрована, а ключи под вашим контролем."
+        },
+        {
+          "h": "Данные принадлежат вам",
+          "p": "Экспорт и полное удаление доступны, без скрытых условий."
+        },
+        {
+          "h": "Никакого рекламного профиля",
+          "p": "Ваши данные не продаются для рекламы, а беседы не служат для рекламного нацеливания."
+        }
+      ]
+    }
+  }
+}
